@@ -110,5 +110,58 @@
       "Video",
       "Multilingual"
     ]
+  },
+  "ai-tools-general/suno-ai-music-generation": {
+    "sourceSha": "4ece39ea43c378f7b73ecf4bce38802be852cc52",
+    "title": "Creating Background Music with Suno: Specify Instrumentation, Tempo and Space",
+    "description": "Compare instrumental music drafts using musical variables, then check the mix and usage rights.",
+    "tags": [
+      "Suno",
+      "Music generation",
+      "Editing",
+      "Copyright"
+    ]
+  },
+  "ai-tools-general/google-lyria-3-pro-music": {
+    "sourceSha": "02e237f7bc181b5ecebff5ee938d2cd1d295dfda",
+    "title": "Planning Musical Structure with Lyria 3 Pro",
+    "description": "Describe musical sections and compare generated tracks against a video timeline.",
+    "tags": [
+      "Lyria",
+      "Google",
+      "Music generation",
+      "Structure"
+    ]
+  },
+  "ai-tools-general/elevenlabs-tts-voice-clone": {
+    "sourceSha": "b2dd0087967c72c0bb6bafb65c3887af1ab9a8d3",
+    "title": "ElevenLabs Voice Cloning and Preset Speech: A Podcast Opening Workflow",
+    "description": "Compare authorized voice samples and preset text-to-speech, review pronunciation and confirm consent.",
+    "tags": [
+      "ElevenLabs",
+      "Text-to-speech",
+      "Voice",
+      "Consent"
+    ]
+  },
+  "ai-history/dartmouth-conference-1956": {
+    "sourceSha": "3690952cbba60f719f3c6a8306e1d386c3393294",
+    "title": "The 1956 Dartmouth Project and the Naming of Artificial Intelligence",
+    "description": "Trace the 1955 proposal, the competing research traditions and the significance of the 1956 gathering.",
+    "tags": [
+      "AI history",
+      "Dartmouth",
+      "Artificial intelligence"
+    ]
+  },
+  "ai-history/backpropagation-revolution": {
+    "sourceSha": "8a8cce1ee76ecba13c055aed58f964e905a925f0",
+    "title": "The Development of Backpropagation: From Early Work to the 1986 Neural Network Paper",
+    "description": "Understand gradient computation in multilayer networks, its historical development and limitations.",
+    "tags": [
+      "AI history",
+      "Backpropagation",
+      "Neural networks"
+    ]
   }
 }
