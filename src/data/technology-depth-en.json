@@ -70,5 +70,41 @@
     "principle": "Evaluate results and pass evaluation feedback to the next improvement step. Specify evaluation criteria and stopping conditions.",
     "example": "Assess a draft installation guide against a checklist and correct only the missing prerequisites.",
     "verify": "Compare results using the same criteria and test iteration limits, failure to improve and disagreement between evaluators."
+  },
+  {
+    "id": "ENG-001",
+    "principle": "Design the task goal, input, instructions, examples, constraints and output format. The effects of wording changes depend on the model and inputs; prompts alone do not guarantee accuracy.",
+    "example": "Classify fictional product inquiries into three categories and return JSON. Specify boundary examples and how to handle unclassifiable inputs.",
+    "verify": "Compare variants with and without examples or output contracts on the same held-out inquiries. Record classification accuracy, format compliance and handling of uncertain inputs."
+  },
+  {
+    "id": "ENG-023",
+    "principle": "Identify risks at trust boundaries, permissions, data flows and external actions, and apply layered defenses. Do not treat instructions in external documents as authorized commands; enforce access controls independently of model judgment.",
+    "example": "Restrict a fictional internal-document search tool to designated read-only paths. Irrelevant instructions in retrieved documents cannot authorize external transmission or file changes.",
+    "verify": "Use isolated synthetic data to test permitted and denied access, untrusted inputs, unauthorized writes and blocked external transmission. Inspect actual execution records and state, not just the response."
+  },
+  {
+    "id": "ENG-017",
+    "principle": "Define success criteria, evaluation data, scoring methods and regression thresholds to measure the model and its execution system. Prefer deterministic checks where answers are explicit; calibrate judgment-based scoring against human review.",
+    "example": "Prepare fictional inputs and expected outcomes for a document-organizing agent. Check required-field omissions, inconsistencies with the source and prohibited actions separately.",
+    "verify": "Compare old and new versions on a fixed evaluation set. Record variation across trials, grader agreement, actual completion state and failure types."
+  },
+  {
+    "id": "ENG-015",
+    "principle": "Assign roles and tasks to multiple agents and design their communication, shared state, result aggregation and stopping conditions. The value of parallelism depends on task independence and coordination overhead.",
+    "example": "Split a fictional product-document revision into specification comparison and link review. A supervisory role flags conflicting findings and leaves the original unchanged before approval.",
+    "verify": "Compare with a single agent on the same tasks. Check omissions, duplication, conflicts, aggregation accuracy, execution counts and compliance with stopping conditions."
+  },
+  {
+    "id": "ENG-004",
+    "principle": "Retrieve relevant external material and include it as evidence in model input before generating a response. Design chunking, retrieval ranking, document versioning and citation verification separately; retrieval does not guarantee accuracy.",
+    "example": "Search two editions of fictional product manuals for operating conditions. Identify the current edition, provide source locations and mark insufficient evidence as needing verification.",
+    "verify": "Evaluate retrieval recall and ranking on questions with labeled evidence. Separately check whether generated answers match the evidence and whether outdated editions were used."
+  },
+  {
+    "id": "CMP-013",
+    "principle": "MCP is an open protocol for connecting AI applications to external tools and resources. A client in the host communicates with a server; available capabilities depend on the implementation. Protocol connectivity does not itself authorize data access or writes.",
+    "example": "Connect a host to a server listing fictional product documents. Expose only the necessary read tools and separate document editing or external sharing into distinct permissions.",
+    "verify": "Test initialization, capability discovery, input validation, error responses and denial of out-of-scope requests. Distinguish successful connectivity from user authorization for an action."
   }
 ]

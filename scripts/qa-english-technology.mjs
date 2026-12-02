@@ -12,13 +12,14 @@ assert.ok(html('en/blog/aerini/what-is-llm').includes('content="noindex"'));asse
 console.log('B3 English registry and SEO contract PASS: 288 concepts');
 
 const depth=JSON.parse(read('src/data/technology-depth-en.json'));
-assert.deepEqual(depth.map(d=>d.id),['ENG-002','ENG-009','CMP-009','CMP-017','REP-001','REP-002','ENG-010','ENG-011','ENG-012','PAT-001','PAT-005','PAT-012']);
-assert.equal((h.match(/data-depth-en=/g)||[]).length,12);
+assert.deepEqual(depth.map(d=>d.id),['ENG-002','ENG-009','CMP-009','CMP-017','REP-001','REP-002','ENG-010','ENG-011','ENG-012','PAT-001','PAT-005','PAT-012','ENG-001','ENG-023','ENG-017','ENG-015','ENG-004','CMP-013']);
+assert.equal((h.match(/data-depth-en=/g)||[]).length,18);
+assert.equal((html('technology').match(/data-depth-id=/g)||[]).length,18);
 const sourceDepth=JSON.parse(read('src/data/technology-depth.json'));
 assert.deepEqual(depth.map(d=>d.id),sourceDepth.map(d=>d.id));
 for(const d of depth)for(const key of ['principle','example','verify'])assert.ok(d[key]&&!/[가-힣]/.test(d[key]),d.id);
 const manifest=JSON.parse(read('src/data/blog-translations-en.json'));
-assert.equal(Object.keys(manifest).length,10);
+assert.equal(Object.keys(manifest).length,15);
 // Compare complete <loc> entries, not URL prefixes (the blog index is a prefix of every article).
 const sitemapFiles=readdirSync('dist').filter(name=>/^sitemap-\d+\.xml$/.test(name));
 assert.ok(sitemapFiles.length>0,'sitemap files');
@@ -36,4 +37,4 @@ for(const [id,m] of Object.entries(manifest)){
 }
 const walk=dir=>readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(dir+'/'+e.name):e.name==='index.html'?[dir+'/index.html']:[]);
 for(const file of walk('dist/en/blog')){const id=file.slice('dist/en/blog/'.length,-'/index.html'.length);if(Object.hasOwn(manifest,id))continue;const x=read(file);assert.ok(x.includes('content="noindex"'),file);assert.ok(!x.includes('hreflang='),file);const koPath=id===''||file==='dist/en/blog/index.html'?'blog':'blog/'+id;assert.ok(x.includes('rel="canonical" href="https://sreborn.net/'+koPath+'/"'),file+' Korean canonical');assert.ok(!sitemapUrls.has('https://sreborn.net/en/'+koPath+'/'),file+' sitemap exclusion');}
-console.log('B3 batch 03: twelve depth translations, ten article translations, untranslated routes protected');
+console.log('B3 batch 04: eighteen depth translations, fifteen article translations, untranslated routes protected');
