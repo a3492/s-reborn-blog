@@ -19,16 +19,21 @@ assert.deepEqual(depth.map(d=>d.id),sourceDepth.map(d=>d.id));
 for(const d of depth)for(const key of ['principle','example','verify'])assert.ok(d[key]&&!/[가-힣]/.test(d[key]),d.id);
 const manifest=JSON.parse(read('src/data/blog-translations-en.json'));
 assert.equal(Object.keys(manifest).length,10);
-const sitemap=read('dist/sitemap-0.xml');
+// Compare complete <loc> entries, not URL prefixes (the blog index is a prefix of every article).
+const sitemapFiles=readdirSync('dist').filter(name=>/^sitemap-\d+\.xml$/.test(name));
+assert.ok(sitemapFiles.length>0,'sitemap files');
+const sitemapUrls=new Set(sitemapFiles.flatMap(name=>[...read('dist/'+name).matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map(match=>match[1])));
+assert.ok(sitemapUrls.has('https://sreborn.net/en/technology/'),'technology sitemap inclusion');
+assert.ok(!sitemapUrls.has('https://sreborn.net/en/blog/'),'untranslated blog index sitemap exclusion');
 for(const [id,m] of Object.entries(manifest)){
  const source=read('src/content/blog/'+id+'.md');
  assert.equal(createHash('sha1').update('blob '+Buffer.byteLength(source)+String.fromCharCode(0)+source).digest('hex'),m.sourceSha,id+' source revision');
  const body=read('src/translations/en/'+id+'.md');assert.ok(body.length>1000&&!/[가-힣]/.test(body),id+' English body');
  for(const path of ['blog/'+id,'en/blog/'+id]){
- const x=html(path);assert.equal((x.match(/hreflang=/g)||[]).length,3,path);assert.ok(x.includes('rel="canonical" href="https://sreborn.net/'+path+'/"'));assert.ok(!x.includes('content="noindex"'),path);assert.ok(sitemap.includes('https://sreborn.net/'+path+'/'),path);
+ const x=html(path);assert.equal((x.match(/hreflang=/g)||[]).length,3,path);assert.ok(x.includes('rel="canonical" href="https://sreborn.net/'+path+'/"'));assert.ok(!x.includes('content="noindex"'),path);assert.ok(sitemapUrls.has('https://sreborn.net/'+path+'/'),path);
  }
  const x=html('en/blog/'+id);assert.ok(x.includes('lang="en"')&&!x.includes('data-untranslated-notice'));assert.ok(x.includes(m.title.replaceAll('&','&amp;')),id);
 }
 const walk=dir=>readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(dir+'/'+e.name):e.name==='index.html'?[dir+'/index.html']:[]);
-for(const file of walk('dist/en/blog')){const id=file.slice('dist/en/blog/'.length,-'/index.html'.length);if(Object.hasOwn(manifest,id))continue;const x=read(file);assert.ok(x.includes('content="noindex"'),file);assert.ok(!x.includes('hreflang='),file);const koPath=id===''||file==='dist/en/blog/index.html'?'blog':'blog/'+id;assert.ok(x.includes('rel="canonical" href="https://sreborn.net/'+koPath+'/"'),file+' Korean canonical');assert.ok(!sitemap.includes('https://sreborn.net/en/'+koPath+'/'),file+' sitemap exclusion');}
+for(const file of walk('dist/en/blog')){const id=file.slice('dist/en/blog/'.length,-'/index.html'.length);if(Object.hasOwn(manifest,id))continue;const x=read(file);assert.ok(x.includes('content="noindex"'),file);assert.ok(!x.includes('hreflang='),file);const koPath=id===''||file==='dist/en/blog/index.html'?'blog':'blog/'+id;assert.ok(x.includes('rel="canonical" href="https://sreborn.net/'+koPath+'/"'),file+' Korean canonical');assert.ok(!sitemapUrls.has('https://sreborn.net/en/'+koPath+'/'),file+' sitemap exclusion');}
 console.log('B3 batch 03: twelve depth translations, ten article translations, untranslated routes protected');
