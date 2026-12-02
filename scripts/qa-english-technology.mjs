@@ -12,10 +12,13 @@ assert.ok(html('en/blog/aerini/what-is-llm').includes('content="noindex"'));asse
 console.log('B3 English registry and SEO contract PASS: 288 concepts');
 
 const depth=JSON.parse(read('src/data/technology-depth-en.json'));
-assert.deepEqual(depth.map(d=>d.id),['ENG-002','ENG-009','CMP-009','CMP-017','REP-001','REP-002']);
-assert.equal((h.match(/data-depth-en=/g)||[]).length,6);
+assert.deepEqual(depth.map(d=>d.id),['ENG-002','ENG-009','CMP-009','CMP-017','REP-001','REP-002','ENG-010','ENG-011','ENG-012','PAT-001','PAT-005','PAT-012']);
+assert.equal((h.match(/data-depth-en=/g)||[]).length,12);
+const sourceDepth=JSON.parse(read('src/data/technology-depth.json'));
+assert.deepEqual(depth.map(d=>d.id),sourceDepth.map(d=>d.id));
+for(const d of depth)for(const key of ['principle','example','verify'])assert.ok(d[key]&&!/[가-힣]/.test(d[key]),d.id);
 const manifest=JSON.parse(read('src/data/blog-translations-en.json'));
-assert.equal(Object.keys(manifest).length,5);
+assert.equal(Object.keys(manifest).length,10);
 const sitemap=read('dist/sitemap-0.xml');
 for(const [id,m] of Object.entries(manifest)){
  const source=read('src/content/blog/'+id+'.md');
@@ -27,5 +30,5 @@ for(const [id,m] of Object.entries(manifest)){
  const x=html('en/blog/'+id);assert.ok(x.includes('lang="en"')&&!x.includes('data-untranslated-notice'));assert.ok(x.includes(m.title.replaceAll('&','&amp;')),id);
 }
 const walk=dir=>readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(dir+'/'+e.name):e.name==='index.html'?[dir+'/index.html']:[]);
-for(const file of walk('dist/en/blog')){const id=file.slice('dist/en/blog/'.length,-'/index.html'.length);if(Object.hasOwn(manifest,id))continue;const x=read(file);assert.ok(x.includes('content="noindex"'),file);assert.ok(!x.includes('hreflang='),file);}
-console.log('B3 batch 02: six depth translations, five article translations, untranslated routes protected');
+for(const file of walk('dist/en/blog')){const id=file.slice('dist/en/blog/'.length,-'/index.html'.length);if(Object.hasOwn(manifest,id))continue;const x=read(file);assert.ok(x.includes('content="noindex"'),file);assert.ok(!x.includes('hreflang='),file);const koPath=id===''||file==='dist/en/blog/index.html'?'blog':'blog/'+id;assert.ok(x.includes('rel="canonical" href="https://sreborn.net/'+koPath+'/"'),file+' Korean canonical');assert.ok(!sitemap.includes('https://sreborn.net/en/'+koPath+'/'),file+' sitemap exclusion');}
+console.log('B3 batch 03: twelve depth translations, ten article translations, untranslated routes protected');

@@ -34,5 +34,41 @@
     "principle": "Markdown instructions describing how supported coding agents work on a project. Unlike a human-facing README, discovery scope and priority vary by tool.",
     "example": "Document install and test commands, conventions, validation criteria and related documents. Add subproject instructions where supported.",
     "verify": "Check correct test commands and scope in new tasks. Check for mismatches between instructions and CI."
+  },
+  {
+    "id": "ENG-010",
+    "principle": "Design the model to read tool results and select its next action. Unlike a fixed-sequence workflow, its execution path may vary.",
+    "example": "Classify a fictional product inquiry, use a manual-search tool, and refer it to a person when the required evidence is unavailable.",
+    "verify": "Check action logs and termination for ordinary inquiries, failed searches and requests outside permitted scope."
+  },
+  {
+    "id": "ENG-011",
+    "principle": "Divide work into explicit stages and dependencies, specifying the inputs, outputs and failure conditions for each stage.",
+    "example": "Separate the stages of drafting a product description, checking its evidence, proofreading and approval.",
+    "verify": "Inject missing inputs, stage failures and rejected approvals to confirm that subsequent stages do not run incorrectly."
+  },
+  {
+    "id": "ENG-012",
+    "principle": "Coordinate the order of multiple models, tools and tasks and the collection of their results. Choose fixed branches or dynamic task decomposition according to the problem.",
+    "example": "Distribute a software change request across documentation, testing and code review, then integrate the review results.",
+    "verify": "Record and compare branching accuracy, missing results, duplicate execution and stopping behavior on failure."
+  },
+  {
+    "id": "PAT-001",
+    "principle": "Use the output of one stage as the input to the next. Check format and supporting evidence between stages.",
+    "example": "Summarize a product description, check terminology standards and then write the final wording.",
+    "verify": "Verify each stage's output contract and fidelity to the source; check whether errors propagate to subsequent stages."
+  },
+  {
+    "id": "PAT-005",
+    "principle": "Classify input and route it to a suitable model or specialized processing flow. Provide a fallback for classification errors.",
+    "example": "Separate fictional document requests into basic proofreading and technical review and send each to the relevant handler.",
+    "verify": "Evaluate routing accuracy and fallback behavior using labeled examples, boundary cases and inputs that cannot be classified."
+  },
+  {
+    "id": "PAT-012",
+    "principle": "Evaluate results and pass evaluation feedback to the next improvement step. Specify evaluation criteria and stopping conditions.",
+    "example": "Assess a draft installation guide against a checklist and correct only the missing prerequisites.",
+    "verify": "Compare results using the same criteria and test iteration limits, failure to improve and disagreement between evaluators."
   }
 ]

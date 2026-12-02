@@ -56,5 +56,59 @@
       "Research",
       "RAG"
     ]
+  },
+  "ai-tools-general/runway-gen-video-overview": {
+    "sourceSha": "613dc2b0c4fdb5e7eff5c2c0ead148e562d2afde",
+    "title": "Creating an Opening Shot with Runway Image-to-Video: Separate Composition and Motion",
+    "description": "Use a storyboard image as the first frame and compare camera movement with rainfall separately.",
+    "tags": [
+      "Runway",
+      "Video",
+      "Editing"
+    ]
+  },
+  "ai-tools-general/midjourney-image-prompt-workflow": {
+    "sourceSha": "34c5e8b927dbe10030a696fb8f95dfbfe86a8bb3",
+    "title": "Matching Thumbnail Styles with Midjourney Style Reference",
+    "description": "Keep color and texture consistent across thumbnails and compare different subjects with the same style reference.",
+    "tags": [
+      "Midjourney",
+      "Images",
+      "Prompts",
+      "Design"
+    ]
+  },
+  "ai-tools-general/seedance-bytedance-video-model": {
+    "sourceSha": "3379c46b9b1ea0c75411457bc96b9c9eb4ecafdd",
+    "title": "From a Vague Creative Direction to a Reference-Based Video Workflow with Seedance",
+    "description": "Use reference clips to communicate a short-form video concept and combine generated hooks with conventional editing.",
+    "tags": [
+      "Seedance",
+      "ByteDance",
+      "Video",
+      "Short-form"
+    ]
+  },
+  "ai-tools-general/perplexity-ai-search-research": {
+    "sourceSha": "3b34d896e23aff2dcf42abe566673f8b814dc856",
+    "title": "Finding Research Sources with Perplexity: From Footnote to Original Document",
+    "description": "Open candidate sources and verify context, edition and table location before using a citation.",
+    "tags": [
+      "Perplexity",
+      "Search",
+      "Research",
+      "Sources"
+    ]
+  },
+  "ai-tools-general/heygen-ai-avatar-video": {
+    "sourceSha": "1eb32832c44ac6ee6eba09bfdee9f4f0c66446ab",
+    "title": "Creating a First Avatar Video with HeyGen: Script Structure and Review",
+    "description": "Break a product demonstration script into readable phrases, review the avatar and finalize the source-language version before translation.",
+    "tags": [
+      "HeyGen",
+      "Avatar",
+      "Video",
+      "Multilingual"
+    ]
   }
 }

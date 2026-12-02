@@ -26,7 +26,7 @@ const legacy = {
 		{navigation && <BlogSidebar model={navigation} counts={counts} isEn />}
 		<section class="blog-content" aria-labelledby="blog-content-title">
 			<div class="blog-content-hd">
-				<h1 class="blog-content-title" id="blog-content-title">AI LAB</h1><p lang="en">Five articles have English translations; other articles remain in Korean. <a href="/en/technology/">Browse the English technology encyclopedia.</a></p>
+				<h1 class="blog-content-title" id="blog-content-title">AI LAB</h1><p lang="en">{Object.keys(manifest).length} articles have English translations; other articles remain in Korean. <a href="/en/technology/">Browse the English technology encyclopedia.</a></p>
 				<span class="blog-content-count" id="blog-content-count">{total}</span>
 			</div>
 			<div class="blog-card-grid">
