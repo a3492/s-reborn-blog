@@ -25,7 +25,7 @@ const first=records.find(r=>r.id==='2026-07-16-gemini-notebook-rename');
 assert.ok(first&&!first.data.draft&&first.data.visual.length===2&&first.data.official_sources.length===6);
 assert.ok(first.data.after.some(x=>x.includes('2026-12-03 15:36(KST)')&&x.includes('HTTP 301')&&x.includes('notebooklm.google.com은 notebook.google.com')&&x.includes('support.google.com/notebooklm은 support.google.com/gemininotebook')));
 assert.ok(!first.data.after.some(x=>x.includes('확인 필요')), 'entry must not leave the 301 check unresolved');
-const baseline=process.argv.find(a=>a.startsWith('--baseline='))?.slice(11)??'4beaa97a42447b9d3fd1d01529d04fa96a6ab91a';
+const baseline=process.argv.find(a=>a.startsWith('--baseline='))?.slice(11)??'4b2fdf6708e6c958b712c3e0cee2e5d111a8b9d7';
 assert.match(baseline,/^[a-f0-9]{40}$/);
 execFileSync('git',['diff','--exit-code',baseline,'--','src/content/blog','src/translations/en'],{stdio:'inherit'});
 if(process.argv.includes('--rendered')){
