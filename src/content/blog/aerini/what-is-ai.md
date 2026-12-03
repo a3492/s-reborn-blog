@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "general"
+audiences: ["general","learner","educator"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: "AI가 뭐예요?"
 date: 2026-03-31
 updatedDate: 2026-11-22

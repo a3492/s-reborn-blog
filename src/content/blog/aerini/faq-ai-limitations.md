@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","educator"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI가 절대 못하는 게 뭔가요?"
 date: 2026-03-31
 category: aerini

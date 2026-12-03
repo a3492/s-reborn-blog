@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","researcher"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "영어가 약해도 AI로 영어 논문을 읽을 수 있나요?"
 date: 2026-04-01
 category: aerini

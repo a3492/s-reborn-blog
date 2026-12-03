@@ -19,10 +19,12 @@ for(const d of depth){assert.ok(ids.has(d.id));for(const key of ['principle','ex
 assert.ok(read('src/pages/technology/index.astro').includes('data-depth-id'));
 console.log(JSON.stringify({technologyDepth:depth.length,status:'pass'}));
 
-/* Classification pilot: verify exactly 30 blog and 20 registry records, preserve legacy schema. */
+/* Classification: minimum counts, valid fields on every classified item, pilot items still present. */
 const pilotRegistry=JSON.parse(read('src/data/technology-registry.json'));
+const pilotTechIds=["ENG-001","ENG-002","ENG-004","ENG-009","ENG-017","ENG-023","CMP-001","CMP-007","CMP-009","CMP-013","CMP-033","REP-001","REP-002","RUN-007","RUN-016","PAT-001","PAT-012","ENG-001-T01","ENG-017-T05","ENG-017-T08"];
 const pilotTech=pilotRegistry.entries.filter(e=>e.difficulty_level!==undefined);
-assert.equal(pilotTech.length,20,'technology pilot count');
+assert.ok(pilotTech.length>=20,'technology classified minimum');
+for(const id of pilotTechIds)assert.ok(pilotTech.some(e=>e.id===id),'pilot technology still classified '+id);
 const pilotAudience=new Set(["general","patient","physician","medical_staff","clinic_manager","professional","developer","researcher","educator","learner"]);
 const pilotGoals=new Set(["understand","compare","apply","solve","implement","optimize","verify"]);
 const pilotFreshness=new Set(["evergreen","version_dependent","timely","historical"]);
@@ -51,12 +53,12 @@ for(const row of csv){
  if(data?.difficulty_level===undefined)continue;
  const id=file.replace(/\.mdx?$/,'');
  validatePilot(data,id);
- if(id!=='aerini/history-word-ai')assert.equal(data.classification_status,'needs_review',id);
+ if(pilotBlogIds.includes(id)&&id!=='aerini/history-word-ai')assert.equal(data.classification_status,'needs_review',id);
  pilotBlog.push(id);
  for(const pre of data.prerequisites)assert.ok(pre.startsWith('blog:')&&csv.some(r=>r.split(',')[0].replace(/\.mdx?$/,'')===pre.slice(5)),id+' prerequisite '+pre);
 }
-assert.deepEqual(pilotBlog.sort(),pilotBlogIds.sort(),'exact blog pilot set');
-assert.equal(pilotBlog.length,30);
+assert.ok(pilotBlog.length>=30,'blog classified minimum');
+for(const id of pilotBlogIds)assert.ok(pilotBlog.includes(id),'pilot blog still classified '+id);
 for(const e of pilotTech)for(const pre of e.prerequisites)assert.ok(pre.startsWith('tech:')&&ids.has(pre.slice(5)),e.id+' prerequisite '+pre);
 const classSrc=read('src/components/ContentClassification.astro');
 assert.ok(classSrc.includes("data.classification_status!=='needs_review'"),'hide audience while needs_review');

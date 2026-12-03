@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","researcher"]
+learning_goals: ["understand","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI 안전성(Safety)이 뭐예요?"
 date: 2026-03-31
 category: aerini

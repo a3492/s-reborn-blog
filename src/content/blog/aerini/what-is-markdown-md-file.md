@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","professional"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "MD 파일이 뭐예요? — 마크다운, AI 시대의 ‘읽히는 글’"
 date: 2026-04-05
 category: aerini

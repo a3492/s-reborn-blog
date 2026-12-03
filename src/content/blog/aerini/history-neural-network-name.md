@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "learner"
+audiences: ["learner","physician","general"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: '왜 "신경망"이라고 부를까 — 뇌 구조에서 온 이름'
 date: 2026-04-01
 category: aerini

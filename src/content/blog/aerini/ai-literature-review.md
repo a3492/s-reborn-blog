@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "researcher"
+audiences: ["researcher","physician","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "AI로 문헌 검토 계획 세우기"
 date: 2026-04-01
 category: aerini

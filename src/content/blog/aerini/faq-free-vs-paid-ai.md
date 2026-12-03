@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","learner"]
+learning_goals: ["compare"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "무료 AI로 충분한가요, 아니면 유료를 써야 하나요?"
 date: 2026-04-01
 category: aerini

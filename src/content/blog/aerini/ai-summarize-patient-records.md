@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "장기 입원 환자 기록, AI로 5분 만에 요약하기"
 date: 2026-03-31
 category: aerini

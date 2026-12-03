@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "clinic_manager"
+audiences: ["clinic_manager","physician","professional"]
+learning_goals: ["understand","apply"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "우리 병원에 AI를 도입하려면 어디서부터 시작해야 하나요?"
 date: 2026-04-01
 category: aerini

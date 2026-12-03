@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","medical_staff"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI 오류가 발생하면 누가 책임지나요?"
 date: 2026-03-31
 category: aerini

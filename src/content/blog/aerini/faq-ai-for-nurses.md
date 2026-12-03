@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "medical_staff"
+audiences: ["medical_staff","physician","learner"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "의사 말고 간호사, 약사도 AI를 쓸 수 있나요?"
 date: 2026-03-31
 category: aerini

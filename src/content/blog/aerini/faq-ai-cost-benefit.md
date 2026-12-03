@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","learner"]
+learning_goals: ["understand","compare"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI 유료 구독이 효과가 있나요? 돈이 아깝지 않나요?"
 date: 2026-03-31
 category: aerini

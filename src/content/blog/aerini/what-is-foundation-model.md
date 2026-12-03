@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","researcher","developer"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-llm"]
+classification_status: "needs_review"
 title: "Foundation Model(파운데이션 모델)이 뭐예요?"
 date: 2026-03-31
 category: aerini

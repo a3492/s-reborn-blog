@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","general"]
+learning_goals: ["understand","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-llm"]
+classification_status: "needs_review"
 title: "AI 환각(Hallucination)이 뭐예요?"
 date: 2026-03-31
 category: aerini

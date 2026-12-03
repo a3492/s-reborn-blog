@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "general"
+audiences: ["general","learner","researcher"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: '"Attention is All You Need" — 8페이지짜리 논문이 세상을 바꿨다'
 date: 2026-04-01
 category: aerini

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","medical_staff"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI가 틀린 의료 정보를 줬는데 실제로 환자에게 영향을 주면 어떻게 되나요?"
 date: 2026-04-01
 category: aerini
