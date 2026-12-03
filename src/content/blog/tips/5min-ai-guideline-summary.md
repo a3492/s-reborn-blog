@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","researcher"]
+learning_goals: ["apply","compare"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/ai-guideline-summary"]
+classification_status: "needs_review"
 title: "5분 안에: 새로운 의료 가이드라인을 AI로 정리하기"
 date: 2026-03-29
 category: tips

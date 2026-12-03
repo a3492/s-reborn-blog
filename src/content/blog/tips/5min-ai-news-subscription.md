@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","researcher","learner"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "5분 안에: 의료 AI 최신 뉴스 자동 구독 설정"
 date: 2026-03-29
 category: tips

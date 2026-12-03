@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "researcher"
+audiences: ["researcher","physician","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/claude-paper-summary"]
+classification_status: "needs_review"
 title: "5분 안에: 논문 초록을 AI로 요약하기"
 date: 2026-03-29
 category: tips

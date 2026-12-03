@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "developer"
+audiences: ["developer","learner","professional"]
+learning_goals: ["compare","apply"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:orchestration/what-is-orchestration"]
+classification_status: "auto_classified"
 title: "AI 워크플로우 패턴 5가지 — 상황에 맞는 설계 고르기"
 date: 2026-04-01
 updatedDate: 2026-11-22

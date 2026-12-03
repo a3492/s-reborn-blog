@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","educator"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "환자 교육 자료 프롬프트 — 10분 만에 맞춤 설명문 만들기"
 date: 2026-03-30
 category: prompt-engineering

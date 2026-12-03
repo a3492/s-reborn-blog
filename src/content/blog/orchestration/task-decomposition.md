@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["apply","solve"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "태스크 분해 — '다 해줘'가 실패하는 이유"
 date: 2026-04-01
 category: orchestration

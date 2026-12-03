@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","developer","professional"]
+learning_goals: ["understand","apply"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:ai-agents/what-is-ai-agent"]
+classification_status: "auto_classified"
 title: "도위의 AI 미니 아카데미 2026 — Hermes 실습형 강연 마스터 아카이브"
 description: "2026년 11월 8일, AI 에이전트 개념·엔지니어링의 발전·Hermes 설치와 실행·오케스트레이션 확장을 하나의 실습 스토리로 연결한 3시간 강연 운영안."
 date: 2026-11-02

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","developer"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "제약 조건 프롬프팅 — AI 출력의 범위를 좁히는 기술"
 date: 2026-03-30
 category: prompt-engineering

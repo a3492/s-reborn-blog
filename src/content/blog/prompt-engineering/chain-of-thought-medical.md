@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","developer"]
+learning_goals: ["apply","solve"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-chain-of-thought"]
+classification_status: "needs_review"
 title: "Chain-of-Thought 프롬프팅 — 진단 추론 과정을 AI와 함께 밟는 법"
 date: 2026-03-31
 category: prompt-engineering

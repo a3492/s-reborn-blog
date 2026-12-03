@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","clinic_manager"]
+learning_goals: ["optimize","apply"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "오케스트레이션 비용 최적화 — 월 1,500만 원 청구서를 받기 전에"
 date: 2026-04-01
 category: orchestration

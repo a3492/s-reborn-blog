@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "researcher"
+audiences: ["researcher","physician","learner"]
+learning_goals: ["apply","implement"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:medical-data-science/r-vs-python-for-doctors"]
+classification_status: "needs_review"
 title: "의료 데이터 시각화 — 논문 Figure 수준 그래프 만들기"
 date: 2026-03-31
 category: medical-data-science

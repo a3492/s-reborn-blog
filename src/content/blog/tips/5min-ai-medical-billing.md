@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","clinic_manager"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "prompt"
+prerequisites: ["blog:doctor-ai/icd-coding-ai"]
+classification_status: "needs_review"
 title: "5분 안에: 진단코드 입력 AI로 빠르게 하기"
 date: 2026-03-29
 category: tips

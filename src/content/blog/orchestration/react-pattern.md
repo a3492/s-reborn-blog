@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","apply"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:ai-agents/what-is-ai-agent"]
+classification_status: "needs_review"
 title: "ReAct 패턴 — 생각(추론)과 행동(툴)을 한 루프에 묶기"
 date: 2026-04-01
 category: orchestration

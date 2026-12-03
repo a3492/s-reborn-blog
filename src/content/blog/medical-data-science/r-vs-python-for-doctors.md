@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","researcher","developer"]
+learning_goals: ["compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:doctor-dev/python-basics-for-doctors"]
+classification_status: "needs_review"
 title: "R vs Python — 의사가 선택하는 기준"
 date: 2026-03-31
 category: medical-data-science

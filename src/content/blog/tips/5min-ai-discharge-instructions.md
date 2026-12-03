@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/ai-discharge-summary"]
+classification_status: "needs_review"
 title: "5분 안에: 퇴원 환자용 생활지도를 AI로 만들기"
 date: 2026-03-29
 category: tips

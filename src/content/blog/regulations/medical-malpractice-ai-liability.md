@@ -1,4 +1,12 @@
 ---
+difficulty_level: 7
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","professional"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:regulations/korean-medical-law-ai"]
+classification_status: "needs_review"
 title: "의료 사고와 AI: 책임은 누가 질까?"
 date: 2026-03-29
 category: "regulations"

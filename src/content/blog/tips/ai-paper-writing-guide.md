@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "researcher"
+audiences: ["researcher","physician","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:clinical-research/ai-paper-writing"]
+classification_status: "needs_review"
 title: "AI로 의학 논문 쓰는 법 — 전공의를 위한 단계별 가이드"
 date: 2026-03-29
 category: tips

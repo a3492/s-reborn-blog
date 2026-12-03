@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","educator"]
+learning_goals: ["apply","compare"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "역할 설정 프롬프팅 — AI를 전공의에서 교수로 바꾸는 법"
 date: 2026-03-31
 category: prompt-engineering

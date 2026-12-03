@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:harness-engineering/what-is-harness-engineering"]
+classification_status: "needs_review"
 title: "프롬프트 인젝션 — AI를 해킹하는 가장 쉬운 방법"
 date: 2026-04-01
 category: harness-engineering

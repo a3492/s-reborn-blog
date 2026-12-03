@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","developer","physician"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:harness-engineering/why-harness-name"]
+classification_status: "needs_review"
 title: "하네스 엔지니어링이란 무엇인가 — AI를 마구 없이 달리게 두지 않는 법"
 date: 2026-04-01
 category: harness-engineering

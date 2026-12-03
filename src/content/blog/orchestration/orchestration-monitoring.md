@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "developer"
+audiences: ["developer","physician","clinic_manager"]
+learning_goals: ["verify","optimize"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:harness-engineering/eval-design"]
+classification_status: "needs_review"
 title: "오케스트레이션 모니터링 — AI가 조용히 나빠지고 있을 때 어떻게 아는가"
 date: 2026-04-01
 category: orchestration

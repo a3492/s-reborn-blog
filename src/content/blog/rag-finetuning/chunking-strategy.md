@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-rag"]
+classification_status: "needs_review"
 title: "청킹 전략 — 문서를 어떻게 잘라야 RAG가 잘 작동하는가"
 date: 2026-04-01
 category: rag-finetuning

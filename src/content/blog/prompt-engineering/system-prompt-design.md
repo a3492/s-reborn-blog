@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","developer","clinic_manager"]
+learning_goals: ["apply","implement"]
+freshness_type: "version_dependent"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-system-prompt"]
+classification_status: "needs_review"
 title: "시스템 프롬프트 설계 — 병원 전용 AI 어시스턴트 만들기"
 date: 2026-03-31
 category: prompt-engineering

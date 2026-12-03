@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","clinic_manager"]
+learning_goals: ["apply","optimize"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:harness-engineering/what-is-harness-engineering"]
+classification_status: "needs_review"
 title: "AI 비용 예측 — 청구서를 받기 전에 미리 아는 방법"
 date: 2026-04-02
 category: harness-engineering

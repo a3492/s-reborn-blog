@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","educator"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/ai-patient-education"]
+classification_status: "needs_review"
 title: "5분 안에: 환자 설명을 AI로 쉽게 만들기"
 date: 2026-03-29
 category: tips

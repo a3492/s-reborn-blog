@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-rag","blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "에이전틱 RAG — 한 번 검색으로 부족할 때"
 date: 2026-04-01
 category: orchestration

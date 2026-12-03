@@ -1,4 +1,12 @@
 ---
+difficulty_level: 8
+primary_audience: "researcher"
+audiences: ["researcher","physician"]
+learning_goals: ["implement","verify"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:medical-data-science/logistic-regression-medical"]
+classification_status: "needs_review"
 title: "성향점수 매칭 — 관찰 연구에서 인과관계를 추론하는 법"
 date: 2026-03-31
 category: medical-data-science

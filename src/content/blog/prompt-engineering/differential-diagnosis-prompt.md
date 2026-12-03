@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["apply","solve"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "감별진단 프롬프트 완전 가이드 — 외래에서 바로 쓰는 템플릿"
 date: 2026-03-30
 category: prompt-engineering

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","developer","clinic_manager"]
+learning_goals: ["understand","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "Human-in-the-Loop — Air Canada 챗봇 소송이 의료 AI에 주는 교훈"
 date: 2026-04-01
 category: orchestration

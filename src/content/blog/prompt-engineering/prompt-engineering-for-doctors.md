@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","medical_staff"]
+learning_goals: ["understand","apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt-engineering"]
+classification_status: "needs_review"
 title: "프롬프트 엔지니어링 기초 — 의사를 위한 실전 가이드"
 date: 2026-03-14
 category: prompt-engineering

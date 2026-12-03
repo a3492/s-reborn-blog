@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "physician"
+audiences: ["physician","researcher","clinic_manager"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:faq/is-ai-diagnosis-legal"]
+classification_status: "needs_review"
 title: "의료기기 허가 프로세스: AI는 어디에 걸리나?"
 date: 2026-03-29
 category: "regulations"

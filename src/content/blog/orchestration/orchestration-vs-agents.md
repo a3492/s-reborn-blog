@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","developer","physician"]
+learning_goals: ["understand","compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:ai-agents/what-is-ai-agent","blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "오케스트레이션 vs 에이전트 — 지휘자와 연주자의 차이"
 date: 2026-04-01
 category: orchestration

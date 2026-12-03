@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","developer"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-hallucination"]
+classification_status: "needs_review"
 title: "할루시네이션과의 전쟁 — RAG가 탄생한 진짜 이유"
 date: 2026-04-01
 category: rag-finetuning

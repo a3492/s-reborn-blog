@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","researcher"]
+learning_goals: ["compare","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:faq/medical-ai-accuracy-percentage"]
+classification_status: "needs_review"
 title: "어느 AI가 가장 정확한가? ChatGPT? Claude? Gemini?"
 date: "2026-03-29"
 category: "faq"

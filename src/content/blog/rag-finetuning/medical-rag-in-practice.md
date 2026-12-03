@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","clinic_manager"]
+learning_goals: ["apply","implement"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-rag"]
+classification_status: "needs_review"
 title: "의료 RAG 실전 — 진료 가이드라인을 AI에 연결하기"
 date: 2026-04-01
 category: rag-finetuning

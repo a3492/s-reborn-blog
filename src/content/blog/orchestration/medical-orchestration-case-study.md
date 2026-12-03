@@ -1,4 +1,12 @@
 ---
+difficulty_level: 7
+primary_audience: "physician"
+audiences: ["physician","developer","medical_staff"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "의료 오케스트레이션 케이스 스터디 — 회진 준비 30분을 3분으로"
 date: 2026-04-01
 category: orchestration

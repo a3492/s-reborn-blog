@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","medical_staff"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:regulations/korean-medical-law-ai"]
+classification_status: "needs_review"
 title: "의료 AI 사용할 때 환자 동의서는?"
 date: "2026-03-29"
 category: "faq"
