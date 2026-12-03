@@ -1,4 +1,12 @@
 ---
+difficulty_level: 7
+primary_audience: "developer"
+audiences: ["developer","physician"]
+learning_goals: ["implement"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:aerini/what-is-embedding","blog:doctor-dev/git-for-doctors"]
+classification_status: "needs_review"
 title: "RAG 시스템 만들기 — 내 병원 프로토콜을 AI에 연결하는 법"
 date: 2026-03-31
 category: doctor-dev

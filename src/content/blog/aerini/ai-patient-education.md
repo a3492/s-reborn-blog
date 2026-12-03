@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff"]
+learning_goals: ["apply","solve"]
+freshness_type: "version_dependent"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "AI로 환자 교육 자료 1분 만에 만들기"
 date: 2026-03-31
 category: aerini

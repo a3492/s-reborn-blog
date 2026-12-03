@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "컨텍스트 엔지니어링이란 — 프롬프트를 넘어서는 AI 활용의 다음 단계"
 date: 2026-03-30
 category: context-engineering

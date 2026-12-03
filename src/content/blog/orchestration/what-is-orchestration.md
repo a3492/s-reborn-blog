@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "professional"
+audiences: ["professional","clinic_manager","developer"]
+learning_goals: ["understand","apply"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "오케스트레이션이란 무엇인가 — AI·도구·사람의 작업 순서 설계"
 date: 2026-04-01
 updatedDate: 2026-11-22

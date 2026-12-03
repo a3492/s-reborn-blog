@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BlogSidebar from '../../../components/BlogSidebar.astro';
 import FormattedDate from '../../../components/FormattedDate.astro';
+import ContentClassification from '../../../components/ContentClassification.astro';
 import { CATEGORIES, MENU_GROUPS, SITE_DESCRIPTION } from '../../../consts';
 import { buildCrumbs } from '../../../data/breadcrumbs';
 import { cellOf, countTopics, taxonomyLinkForCell, topicOf } from '../../../data/taxonomy';
@@ -40,6 +41,7 @@ const legacy = {
 							<p class="blog-card-meta">
 								{label && <span class="blog-card-cat">{label}</span>}
 								{label && <span aria-hidden="true"> · </span>}
+								<ContentClassification data={post.data} isEn />
 								<span class="blog-card-date"><FormattedDate date={post.data.date} /></span>
 							</p>
 							{description && <p class="blog-card-desc">{description}</p>}

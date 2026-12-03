@@ -6,6 +6,7 @@ import { getCollection } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
+import ContentClassification from '../components/ContentClassification.astro';
 import LectureDraftBadge from '../components/LectureDraftBadge.astro';
 import Topbar from '../components/Topbar.astro';
 import PostStats from '../components/PostStats.astro';
@@ -94,6 +95,7 @@ const coursePart = part && {
 								{updatedDate && <FormattedDate date={updatedDate} updated lang={lang} />}
 							</div>
 							<h1>{displayTitle}</h1>
+							<ContentClassification data={Astro.props} detail isEn={isEn && translated} />
 							{isEn && !translated && <p lang="en" data-untranslated-notice>English translation not available. This article contains the Korean original. <a href={`/blog/${postId ?? slug}/`}>Read Korean original</a>.</p>}
 							<PostStats slug={slug} />
 							<hr />

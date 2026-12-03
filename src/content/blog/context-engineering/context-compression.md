@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["optimize","compare"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:context-engineering/what-is-context-engineering"]
+classification_status: "needs_review"
 title: "컨텍스트 압축 기법 — 적은 토큰으로 더 많은 정보 전달"
 date: 2026-03-30
 category: context-engineering

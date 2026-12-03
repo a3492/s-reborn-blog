@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "physician"
+audiences: ["physician","patient","medical_staff"]
+learning_goals: ["understand","solve"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "환자들이 AI로 스스로 진단하는 게 위험하지 않나요?"
 date: 2026-03-31
 category: aerini

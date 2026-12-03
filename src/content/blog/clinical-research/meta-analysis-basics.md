@@ -1,4 +1,12 @@
 ---
+difficulty_level: 9
+primary_audience: "researcher"
+audiences: ["researcher","physician"]
+learning_goals: ["verify","implement"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: []
+classification_status: "needs_review"
 title: "메타분석 기초 — Forest Plot 직접 만들고 해석하기"
 date: 2026-03-31
 category: clinical-research

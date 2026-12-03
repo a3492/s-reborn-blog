@@ -1,4 +1,12 @@
 ---
+difficulty_level: 1
+primary_audience: "general"
+audiences: ["general","learner","educator"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: '"인공지능"이라는 단어는 누가, 언제 만들었나'
 date: 2026-04-01
 category: aerini
