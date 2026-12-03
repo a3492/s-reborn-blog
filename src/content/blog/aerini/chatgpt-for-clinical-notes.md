@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: ["blog:aerini/how-to-start-chatgpt"]
+classification_status: "needs_review"
 title: "ChatGPT로 진료기록 5분 만에 작성하기"
 date: 2026-03-31
 category: aerini

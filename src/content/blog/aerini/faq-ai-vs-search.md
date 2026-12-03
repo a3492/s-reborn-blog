@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","general"]
+learning_goals: ["compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI가 구글보다 뭐가 나은가요?"
 date: 2026-03-31
 category: aerini

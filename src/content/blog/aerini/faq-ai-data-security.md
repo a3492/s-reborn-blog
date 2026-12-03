@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","medical_staff"]
+learning_goals: ["understand","apply"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI에 환자 정보를 입력하면 개인정보 유출 아닌가요?"
 date: 2026-03-31
 category: aerini

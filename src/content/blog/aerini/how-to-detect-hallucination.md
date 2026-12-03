@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","researcher"]
+learning_goals: ["verify","apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI 환각 걸러내는 실전 방법 5가지"
 date: 2026-03-31
 category: aerini

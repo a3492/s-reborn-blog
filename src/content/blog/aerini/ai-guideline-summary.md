@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "AI로 진료 가이드라인 10분 만에 정리하기"
 date: 2026-03-31
 category: aerini

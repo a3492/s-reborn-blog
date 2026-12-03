@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "learner"
+audiences: ["learner","physician","general"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: '"프롬프트"라는 단어는 어디서 왔나'
 date: 2026-04-01
 category: aerini

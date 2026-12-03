@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","medical_staff"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI를 환자 진료에 써도 법적으로 괜찮나요?"
 date: 2026-03-31
 category: aerini

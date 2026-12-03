@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","developer","physician"]
+learning_goals: ["understand"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-llm"]
+classification_status: "needs_review"
 title: "API가 뭐예요? — AI를 내 시스템에 연결하는 방법"
 date: 2026-03-31
 category: aerini

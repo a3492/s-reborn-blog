@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","educator"]
+learning_goals: ["understand","apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "프롬프트 용어 사전 — 제로샷부터 CoT까지"
 date: 2026-04-01
 category: aerini

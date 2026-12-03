@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","professional"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "옵시디언이 뭐예요? — 마크다운 폴더를 ‘두 번째 뇌’로 바꾸는 법"
 date: 2026-04-05
 category: aerini

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "general"
+audiences: ["general","learner","physician"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "ChatGPT 탄생까지 — AI 70년 역사를 5분에"
 date: 2026-04-01
 category: aerini

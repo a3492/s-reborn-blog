@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","researcher","physician"]
+learning_goals: ["understand","compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "머신러닝 vs 딥러닝 — 용어 차이 완전 정복"
 date: 2026-04-01
 category: aerini

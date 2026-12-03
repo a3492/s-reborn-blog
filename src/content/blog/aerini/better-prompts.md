@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","educator"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "프롬프트 한 줄 바꿔서 결과 10배 향상시키기"
 date: 2026-03-31
 category: aerini

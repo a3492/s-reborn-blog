@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","general"]
+learning_goals: ["compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI와 의사 — 각자 잘하는 게 뭐가 다른가요?"
 date: 2026-03-31
 category: aerini

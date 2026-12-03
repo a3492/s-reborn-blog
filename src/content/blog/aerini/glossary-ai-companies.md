@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "learner"
+audiences: ["learner","physician","clinic_manager"]
+learning_goals: ["compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "OpenAI, Anthropic, Google — 회사마다 용어가 다르다"
 date: 2026-04-01
 category: aerini
