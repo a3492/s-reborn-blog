@@ -2506,175 +2506,643 @@
       "id": "REP-018",
       "group": "설정·환경",
       "name": "config.toml",
-      "definition": "도구별 TOML 설정 예"
+      "definition": "도구별 TOML 설정 예",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-010"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-019",
       "group": "설정·환경",
       "name": "MCP Server Config",
-      "definition": "서버 연결 설정"
+      "definition": "서버 연결 설정",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:CMP-013",
+        "tech:REP-017"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-020",
       "group": "설정·환경",
       "name": "Hook Config",
-      "definition": "이벤트 처리 설정"
+      "definition": "이벤트 처리 설정",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:CMP-017",
+        "tech:REP-017"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-021",
       "group": "설정·환경",
       "name": ".env.example",
-      "definition": "환경 변수 예시"
+      "definition": "환경 변수 예시",
+      "difficulty_level": 2,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:CMP-046"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-022",
       "group": "설정·환경",
       "name": ".gitignore",
-      "definition": "추적 제외 규칙"
+      "definition": "추적 제외 규칙",
+      "difficulty_level": 2,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-033"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-023",
       "group": "설정·환경",
       "name": "Dockerfile",
-      "definition": "컨테이너 이미지 정의"
+      "definition": "컨테이너 이미지 정의",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-019"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-024",
       "group": "설정·환경",
       "name": "Lockfile",
-      "definition": "의존성 버전 고정"
+      "definition": "의존성 버전 고정",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-012"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-025",
       "group": "데이터·검증",
       "name": "Schema",
-      "definition": "데이터 구조 정의"
+      "definition": "데이터 구조 정의",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:CMP-007"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-026",
       "group": "데이터·검증",
       "name": "Migration",
-      "definition": "데이터베이스 변경 이력"
+      "definition": "데이터베이스 변경 이력",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-025",
+        "tech:RUN-021"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-027",
       "group": "데이터·검증",
       "name": "Test Suite",
-      "definition": "테스트 묶음"
+      "definition": "테스트 묶음",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:CMP-050"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-028",
       "group": "데이터·검증",
       "name": "Fixture File",
-      "definition": "테스트 입력 자료"
+      "definition": "테스트 입력 자료",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:CMP-050",
+        "tech:REP-027"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-029",
       "group": "데이터·검증",
       "name": "Eval Dataset File",
-      "definition": "평가 데이터 파일"
+      "definition": "평가 데이터 파일",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:CMP-049"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-030",
       "group": "데이터·검증",
       "name": "Contract Test",
-      "definition": "인터페이스 계약 검사"
+      "definition": "인터페이스 계약 검사",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "verify"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-025",
+        "tech:REP-027"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-031",
       "group": "데이터·검증",
       "name": "CI Workflow",
-      "definition": "자동 검증 흐름"
+      "definition": "자동 검증 흐름",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-027"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-032",
       "group": "데이터·검증",
       "name": "Build Artifact",
-      "definition": "빌드 결과물"
+      "definition": "빌드 결과물",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-031"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-033",
       "group": "버전·배포",
       "name": "Git Repository",
-      "definition": "버전 관리 저장소"
+      "definition": "버전 관리 저장소",
+      "difficulty_level": 3,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-034",
       "group": "버전·배포",
       "name": "Branch",
-      "definition": "독립 변경 흐름"
+      "definition": "독립 변경 흐름",
+      "difficulty_level": 3,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-033"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-035",
       "group": "버전·배포",
       "name": "Worktree",
-      "definition": "별도 작업 디렉터리"
+      "definition": "별도 작업 디렉터리",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-034"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-036",
       "group": "버전·배포",
       "name": "Commit",
-      "definition": "변경 기록"
+      "definition": "변경 기록",
+      "difficulty_level": 2,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-033"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-037",
       "group": "버전·배포",
       "name": "Pull Request",
-      "definition": "변경 검토 요청"
+      "definition": "변경 검토 요청",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-034"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-038",
       "group": "버전·배포",
       "name": "Changelog",
-      "definition": "변경 사항 기록"
+      "definition": "변경 사항 기록",
+      "difficulty_level": 2,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-036"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-039",
       "group": "버전·배포",
       "name": "Release",
-      "definition": "배포 버전"
+      "definition": "배포 버전",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-036"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "REP-040",
       "group": "버전·배포",
       "name": "Deployment Config",
-      "definition": "환경별 배포 설정"
+      "definition": "환경별 배포 설정",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-017",
+        "tech:REP-039"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-001",
       "group": "모델·에이전트",
       "name": "LLM API",
-      "definition": "모델 호출 인터페이스"
+      "definition": "모델 호출 인터페이스",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:CMP-023"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-002",
       "group": "모델·에이전트",
       "name": "ChatGPT",
-      "definition": "대화·작업 환경"
+      "definition": "대화·작업 환경",
+      "difficulty_level": 2,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "general"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:CMP-003"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-003",
       "group": "모델·에이전트",
       "name": "Claude Code",
-      "definition": "코딩 에이전트 환경"
+      "definition": "코딩 에이전트 환경",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-001",
+        "tech:REP-001"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-004",
       "group": "모델·에이전트",
       "name": "Codex CLI",
-      "definition": "터미널 코딩 에이전트"
+      "definition": "터미널 코딩 에이전트",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-010",
+        "tech:RUN-001"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-005",
       "group": "모델·에이전트",
       "name": "Gemini CLI",
-      "definition": "터미널 AI 환경"
+      "definition": "터미널 AI 환경",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-010",
+        "tech:REP-003"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-006",
       "group": "모델·에이전트",
       "name": "Cursor",
-      "definition": "AI 코드 편집 환경"
+      "definition": "AI 코드 편집 환경",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-009",
+        "tech:REP-004"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-007",
@@ -2701,49 +3169,172 @@
       "id": "RUN-008",
       "group": "모델·에이전트",
       "name": "OpenAI Agents SDK",
-      "definition": "에이전트 개발 SDK"
+      "definition": "에이전트 개발 SDK",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-001",
+        "tech:ENG-010"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-009",
       "group": "개발·관리",
       "name": "IDE",
-      "definition": "통합 개발 환경"
+      "definition": "통합 개발 환경",
+      "difficulty_level": 2,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-010",
       "group": "개발·관리",
       "name": "Terminal",
-      "definition": "명령 실행 인터페이스"
+      "definition": "명령 실행 인터페이스",
+      "difficulty_level": 2,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-011",
       "group": "개발·관리",
       "name": "Shell",
-      "definition": "명령 해석기"
+      "definition": "명령 해석기",
+      "difficulty_level": 3,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-010"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-012",
       "group": "개발·관리",
       "name": "tmux",
-      "definition": "터미널 멀티플렉서"
+      "definition": "터미널 멀티플렉서",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-010"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-013",
       "group": "개발·관리",
       "name": "cmux",
-      "definition": "터미널 작업 관리 도구"
+      "definition": "터미널 작업 관리 도구",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-012"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-014",
       "group": "개발·관리",
       "name": "GitHub",
-      "definition": "코드 협업 환경"
+      "definition": "코드 협업 환경",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-033"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-015",
       "group": "개발·관리",
       "name": "Hugging Face",
-      "definition": "모델·데이터셋·앱 플랫폼"
+      "definition": "모델·데이터셋·앱 플랫폼",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-001"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-016",
@@ -2770,49 +3361,173 @@
       "id": "RUN-017",
       "group": "저장·배포",
       "name": "Local Runtime",
-      "definition": "로컬 실행 환경"
+      "definition": "로컬 실행 환경",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-010"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-018",
       "group": "저장·배포",
       "name": "Cloud Runtime",
-      "definition": "원격 실행 환경"
+      "definition": "원격 실행 환경",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-017"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-019",
       "group": "저장·배포",
       "name": "Container Runtime",
-      "definition": "컨테이너 실행 환경"
+      "definition": "컨테이너 실행 환경",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-017"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-020",
       "group": "저장·배포",
       "name": "Serverless",
-      "definition": "관리형 함수 실행 환경"
+      "definition": "관리형 함수 실행 환경",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-018"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-021",
       "group": "저장·배포",
       "name": "Database",
-      "definition": "구조화 데이터 저장소"
+      "definition": "구조화 데이터 저장소",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-025"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-022",
       "group": "저장·배포",
       "name": "Object Storage",
-      "definition": "파일 객체 저장"
+      "definition": "파일 객체 저장",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-021"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-023",
       "group": "저장·배포",
       "name": "Notion",
-      "definition": "문서·지식 관리"
+      "definition": "문서·지식 관리",
+      "difficulty_level": 2,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [],
+      "classification_status": "auto_classified"
     },
     {
       "id": "RUN-024",
       "group": "저장·배포",
       "name": "Obsidian",
-      "definition": "로컬 마크다운 지식 관리"
+      "definition": "로컬 마크다운 지식 관리",
+      "difficulty_level": 3,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "version_dependent",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:RUN-023"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-001",
@@ -2841,61 +3556,228 @@
       "id": "PAT-002",
       "group": "실행 흐름",
       "name": "Sequential Workflow",
-      "definition": "순차 실행"
+      "definition": "순차 실행",
+      "difficulty_level": 4,
+      "primary_audience": "professional",
+      "audiences": [
+        "professional",
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-011"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-003",
       "group": "실행 흐름",
       "name": "Parallel Fan-out/Fan-in",
-      "definition": "병렬 분배·결과 합류"
+      "definition": "병렬 분배·결과 합류",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:PAT-002"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-004",
       "group": "실행 흐름",
       "name": "Conditional Branch",
-      "definition": "조건 분기"
+      "definition": "조건 분기",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:PAT-002"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-005",
       "group": "실행 흐름",
       "name": "Model Routing",
-      "definition": "모델 선택 흐름"
+      "definition": "모델 선택 흐름",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:PAT-004",
+        "tech:CMP-028"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-006",
       "group": "실행 흐름",
       "name": "DAG",
-      "definition": "비순환 의존 그래프"
+      "definition": "비순환 의존 그래프",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:PAT-002"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-007",
       "group": "실행 흐름",
       "name": "State Machine",
-      "definition": "상태·전이 기반 실행"
+      "definition": "상태·전이 기반 실행",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:PAT-004",
+        "tech:CMP-032"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-008",
       "group": "실행 흐름",
       "name": "Event-driven Architecture",
-      "definition": "이벤트 기반 실행"
+      "definition": "이벤트 기반 실행",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:CMP-022",
+        "tech:PAT-004"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-009",
       "group": "에이전트 협업",
       "name": "Planner-Executor",
-      "definition": "계획·실행 분리"
+      "definition": "계획·실행 분리",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-010",
+        "tech:PAT-002"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-010",
       "group": "에이전트 협업",
       "name": "Supervisor-Worker",
-      "definition": "감독자·작업자 분업"
+      "definition": "감독자·작업자 분업",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-015",
+        "tech:CMP-027"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-011",
       "group": "에이전트 협업",
       "name": "Orchestrator-Workers",
-      "definition": "동적 작업 분해·조율"
+      "definition": "동적 작업 분해·조율",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-012",
+        "tech:ENG-015"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-012",
@@ -2923,121 +3805,457 @@
       "id": "PAT-013",
       "group": "에이전트 협업",
       "name": "ReAct",
-      "definition": "추론·행동·관찰 반복"
+      "definition": "추론·행동·관찰 반복",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-010",
+        "tech:ENG-013"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-014",
       "group": "에이전트 협업",
       "name": "Reflection Loop",
-      "definition": "결과 검토·재수행"
+      "definition": "결과 검토·재수행",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-013",
+        "tech:ENG-019"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-015",
       "group": "에이전트 협업",
       "name": "Blackboard",
-      "definition": "공유 작업 상태 중심 협업"
+      "definition": "공유 작업 상태 중심 협업",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-015"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-016",
       "group": "에이전트 협업",
       "name": "Human Approval Pattern",
-      "definition": "승인 기반 진행"
+      "definition": "승인 기반 진행",
+      "difficulty_level": 5,
+      "primary_audience": "professional",
+      "audiences": [
+        "professional",
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "verify"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-027"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-017",
       "group": "지식·컨텍스트",
       "name": "Naive RAG",
-      "definition": "기본 검색·생성"
+      "definition": "기본 검색·생성",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-002",
+        "tech:CMP-037"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-018",
       "group": "지식·컨텍스트",
       "name": "Hybrid Retrieval",
-      "definition": "키워드·벡터 등 결합 검색"
+      "definition": "키워드·벡터 등 결합 검색",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand",
+        "optimize"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:PAT-017",
+        "tech:ENG-007"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-019",
       "group": "지식·컨텍스트",
       "name": "GraphRAG",
-      "definition": "그래프 활용 검색 증강"
+      "definition": "그래프 활용 검색 증강",
+      "difficulty_level": 7,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:PAT-017",
+        "tech:ENG-006"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-020",
       "group": "지식·컨텍스트",
       "name": "Query Decomposition",
-      "definition": "질문 분해 검색"
+      "definition": "질문 분해 검색",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:PAT-017",
+        "tech:ENG-001"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-021",
       "group": "지식·컨텍스트",
       "name": "Agentic Retrieval",
-      "definition": "에이전트 주도 검색"
+      "definition": "에이전트 주도 검색",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:PAT-017",
+        "tech:ENG-010"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-022",
       "group": "지식·컨텍스트",
       "name": "Progressive Disclosure",
-      "definition": "필요한 지식 단계적 제공"
+      "definition": "필요한 지식 단계적 제공",
+      "difficulty_level": 4,
+      "primary_audience": "professional",
+      "audiences": [
+        "professional",
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-002"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-023",
       "group": "지식·컨텍스트",
       "name": "Hierarchical Memory",
-      "definition": "계층형 기억"
+      "definition": "계층형 기억",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-003"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-024",
       "group": "지식·컨텍스트",
       "name": "Context Isolation",
-      "definition": "작업별 정보 분리"
+      "definition": "작업별 정보 분리",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-002",
+        "tech:ENG-023"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-025",
       "group": "신뢰성·운영",
       "name": "Durable Execution",
-      "definition": "중단 후 상태 기반 재개"
+      "definition": "중단 후 상태 기반 재개",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "verify"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-020",
+        "tech:CMP-031"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-026",
       "group": "신뢰성·운영",
       "name": "Queue-based Workers",
-      "definition": "대기열 기반 작업자"
+      "definition": "대기열 기반 작업자",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:CMP-022",
+        "tech:PAT-003"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-027",
       "group": "신뢰성·운영",
       "name": "Saga",
-      "definition": "분산 작업 보상 처리"
+      "definition": "분산 작업 보상 처리",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "verify"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:PAT-002",
+        "tech:ENG-020"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-028",
       "group": "신뢰성·운영",
       "name": "Bulkhead",
-      "definition": "장애 전파 격리"
+      "definition": "장애 전파 격리",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-020"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-029",
       "group": "신뢰성·운영",
       "name": "Canary Deployment",
-      "definition": "일부 대상 먼저 배포"
+      "definition": "일부 대상 먼저 배포",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:REP-039",
+        "tech:ENG-020"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-030",
       "group": "신뢰성·운영",
       "name": "Shadow Evaluation",
-      "definition": "운영 영향 없는 비교 평가"
+      "definition": "운영 영향 없는 비교 평가",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand",
+        "verify"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-017",
+        "tech:PAT-029"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-031",
       "group": "신뢰성·운영",
       "name": "Least Privilege",
-      "definition": "최소 권한 적용"
+      "definition": "최소 권한 적용",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "verify"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-023",
+        "tech:CMP-041"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "PAT-032",
       "group": "신뢰성·운영",
       "name": "Human Escalation",
-      "definition": "위험·불확실 상황 인간 전환"
+      "definition": "위험·불확실 상황 인간 전환",
+      "difficulty_level": 4,
+      "primary_audience": "professional",
+      "audiences": [
+        "professional",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-027",
+        "tech:PAT-016"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T01",
@@ -3062,151 +4280,563 @@
       "id": "ENG-001-T02",
       "parent": "ENG-001",
       "name": "Few-shot",
-      "definition": "소수 예시 제공"
+      "definition": "소수 예시 제공",
+      "difficulty_level": 3,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T03",
       "parent": "ENG-001",
       "name": "Role Prompting",
-      "definition": "역할과 관점 지정"
+      "definition": "역할과 관점 지정",
+      "difficulty_level": 2,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "general"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T04",
       "parent": "ENG-001",
       "name": "Constraint Prompting",
-      "definition": "조건과 제한 명시"
+      "definition": "조건과 제한 명시",
+      "difficulty_level": 3,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T05",
       "parent": "ENG-001",
       "name": "Delimiters",
-      "definition": "입력과 지시 구분"
+      "definition": "입력과 지시 구분",
+      "difficulty_level": 2,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T06",
       "parent": "ENG-001",
       "name": "Output Contract",
-      "definition": "출력 형식·필수 항목 합의"
+      "definition": "출력 형식·필수 항목 합의",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001",
+        "tech:CMP-007"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T07",
       "parent": "ENG-001",
       "name": "Counterexample",
-      "definition": "잘못된 결과 예시 제공"
+      "definition": "잘못된 결과 예시 제공",
+      "difficulty_level": 3,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001-T02"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T08",
       "parent": "ENG-001",
       "name": "Prompt Decomposition",
-      "definition": "복합 요청 분할"
+      "definition": "복합 요청 분할",
+      "difficulty_level": 4,
+      "primary_audience": "professional",
+      "audiences": [
+        "professional",
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001",
+        "tech:PAT-001"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T09",
       "parent": "ENG-001",
       "name": "Prompt Versioning",
-      "definition": "문구 변경 이력 관리"
+      "definition": "문구 변경 이력 관리",
+      "difficulty_level": 3,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T10",
       "parent": "ENG-001",
       "name": "Prompt Ablation",
-      "definition": "요소 제거 후 효과 비교"
+      "definition": "요소 제거 후 효과 비교",
+      "difficulty_level": 6,
+      "primary_audience": "researcher",
+      "audiences": [
+        "researcher",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand",
+        "verify"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001",
+        "tech:ENG-017"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T11",
       "parent": "ENG-001",
       "name": "Prompt A/B Test",
-      "definition": "동일 조건에서 두 문구 비교"
+      "definition": "동일 조건에서 두 문구 비교",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand",
+        "verify"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001",
+        "tech:ENG-017"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T12",
       "parent": "ENG-001",
       "name": "Example Selection",
-      "definition": "대표 예시 선별"
+      "definition": "대표 예시 선별",
+      "difficulty_level": 4,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001-T02"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T13",
       "parent": "ENG-001",
       "name": "Self-consistency",
-      "definition": "여러 샘플의 최종 답을 집계하는 추론 기법"
+      "definition": "여러 샘플의 최종 답을 집계하는 추론 기법",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand",
+        "verify"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001",
+        "tech:ENG-030"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T14",
       "parent": "ENG-001",
       "name": "Prompt Optimization",
-      "definition": "평가를 이용한 문구 개선"
+      "definition": "평가를 이용한 문구 개선",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand",
+        "optimize"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001",
+        "tech:ENG-017"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T15",
       "parent": "ENG-001",
       "name": "Rubric Prompting",
-      "definition": "판정 기준 명시"
+      "definition": "판정 기준 명시",
+      "difficulty_level": 4,
+      "primary_audience": "professional",
+      "audiences": [
+        "professional",
+        "educator",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-001-T16",
       "parent": "ENG-001",
       "name": "Grounding Instruction",
-      "definition": "제공 근거 범위 명시"
+      "definition": "제공 근거 범위 명시",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-001"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-002-T01",
       "parent": "ENG-002",
       "name": "Context Budgeting",
-      "definition": "입력 토큰 예산 할당"
+      "definition": "입력 토큰 예산 할당",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-002",
+        "tech:CMP-033"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-002-T02",
       "parent": "ENG-002",
       "name": "Context Pruning",
-      "definition": "관련 없는 정보 제거"
+      "definition": "관련 없는 정보 제거",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-002"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-002-T03",
       "parent": "ENG-002",
       "name": "Context Summarization",
-      "definition": "핵심 정보 요약"
+      "definition": "핵심 정보 요약",
+      "difficulty_level": 4,
+      "primary_audience": "learner",
+      "audiences": [
+        "learner",
+        "developer"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-002"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-002-T04",
       "parent": "ENG-002",
       "name": "Context Ordering",
-      "definition": "정보 배치 순서 설계"
+      "definition": "정보 배치 순서 설계",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-002"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-002-T05",
       "parent": "ENG-002",
       "name": "Context Provenance",
-      "definition": "출처와 신뢰 경계 기록"
+      "definition": "출처와 신뢰 경계 기록",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "professional"
+      ],
+      "learning_goals": [
+        "understand",
+        "verify"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-002",
+        "tech:ENG-023"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-002-T06",
       "parent": "ENG-002",
       "name": "Context Refresh",
-      "definition": "오래된 자료 갱신"
+      "definition": "오래된 자료 갱신",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-002"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-002-T07",
       "parent": "ENG-002",
       "name": "Just-in-time Context",
-      "definition": "필요 시 맥락 불러오기"
+      "definition": "필요 시 맥락 불러오기",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-002",
+        "tech:CMP-010"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-002-T08",
       "parent": "ENG-002",
       "name": "Context Window Overflow",
-      "definition": "입력 한도 초과 처리"
+      "definition": "입력 한도 초과 처리",
+      "difficulty_level": 5,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-002",
+        "tech:CMP-033"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-004-T01",
       "parent": "ENG-004",
       "name": "Chunking",
-      "definition": "문서 분할"
+      "definition": "문서 분할",
+      "difficulty_level": 4,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "learner"
+      ],
+      "learning_goals": [
+        "understand",
+        "apply"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-004"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-004-T02",
       "parent": "ENG-004",
       "name": "BM25",
-      "definition": "단어 빈도와 문서 길이 등을 고려하는 어휘 기반 검색 순위 기법"
+      "definition": "단어 빈도와 문서 길이 등을 고려하는 어휘 기반 검색 순위 기법",
+      "difficulty_level": 6,
+      "primary_audience": "developer",
+      "audiences": [
+        "developer",
+        "researcher"
+      ],
+      "learning_goals": [
+        "understand"
+      ],
+      "freshness_type": "evergreen",
+      "practice_type": "reading",
+      "prerequisites": [
+        "tech:ENG-004",
+        "tech:ENG-007"
+      ],
+      "classification_status": "auto_classified"
     },
     {
       "id": "ENG-004-T03",
