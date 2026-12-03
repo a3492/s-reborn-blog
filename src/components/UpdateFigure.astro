@@ -1,5 +1,5 @@
 ---
-interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' }
+interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' }
 const {kind}=Astro.props;
 ---
 {kind==='gemini-notebook-rename' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
@@ -16,7 +16,7 @@ const {kind}=Astro.props;
 <text x="26" y="204" font-size="15">notebook.google.com</text>
 </svg>
 <figcaption>직접 제작한 개념도. 기존 공유 링크의 자동 연결은 Google 발표 기준이며, 독립 연구 제품이라는 성격은 유지됩니다.</figcaption>
-</figure> : <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+</figure> : kind==='gemini-notebook-sync' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
 <svg viewBox="0 0 420 306" role="img" aria-label="Gemini Notebook과 Gemini 앱은 소스를 동기화하지만 각각의 응답 근거와 Studio 산출물 기능은 다르다.">
 <rect class="editorial-box" x="30" y="10" width="360" height="53" rx="8"/>
 <text x="210" y="32" text-anchor="middle" font-size="17">동기화되는 노트북 소스</text>
@@ -35,7 +35,88 @@ const {kind}=Astro.props;
 <text class="editorial-note" x="314" y="213" text-anchor="middle" font-size="14">프로젝트 · 대화</text><text x="314" y="236" text-anchor="middle" font-size="14">Notebook Studio</text><text x="314" y="256" text-anchor="middle" font-size="14">산출물 생성은 별도</text>
 </svg>
 <figcaption>직접 제작한 개념도. 소스의 동기화는 두 제품의 모든 기능이 같다는 뜻이 아닙니다. 제공 범위는 공식 도움말을 확인하세요.</figcaption>
-</figure>}
+</figure>
+ : kind==='claude-science-access' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="Claude Science 접근이 독립 앱에서 웹과 데스크톱 Claude 안으로 이동하며 독립 앱 접근은 종료된다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="78" rx="8"/>
+<text class="editorial-note" x="26" y="33" font-size="14">변경 전</text>
+<text x="26" y="56" font-size="18">독립 Claude Science 앱</text>
+<text x="26" y="76" font-size="14">베타 접근 경로</text>
+<path class="editorial-accent" d="M210 94v38m-8-8 8 8 8-8"/>
+<text class="editorial-note" x="225" y="116" font-size="13">접근 경로 이동</text>
+<rect class="editorial-box" x="12" y="140" width="396" height="78" rx="8"/>
+<text class="editorial-note" x="26" y="161" font-size="14">변경 후</text>
+<text x="26" y="184" font-size="18">웹 · 데스크톱 Claude 안</text>
+<text x="26" y="204" font-size="14">독립 앱 접근은 종료</text>
+</svg>
+<figcaption>직접 제작한 개념도. 독립 앱 접근이 종료되는 구체적 시점은 공식 항목에 명시되어 있지 않습니다.</figcaption>
+</figure>
+ : kind==='claude-science-surfaces' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 200" role="img" aria-label="Claude Science 접근 화면은 웹과 Claude 데스크톱 앱 두 곳이고 독립 앱은 포함되지 않는다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="46" rx="8"/>
+<text x="210" y="41" text-anchor="middle" font-size="17">Claude Science (베타)</text>
+<path class="editorial-accent" d="M105 62v28m-5-7 5 7 5-7 M315 62v28m-5-7 5 7 5-7"/>
+<rect class="editorial-box" x="12" y="96" width="196" height="46" rx="8"/><rect class="editorial-box" x="212" y="96" width="196" height="46" rx="8"/>
+<text x="110" y="125" text-anchor="middle" font-size="15">웹 Claude</text><text x="310" y="125" text-anchor="middle" font-size="15">Claude 데스크톱 앱</text>
+<path class="editorial-rule" d="M12 160h396"/>
+<text class="editorial-note" x="210" y="184" text-anchor="middle" font-size="14">독립 Claude Science 앱 접근: 종료</text>
+</svg>
+<figcaption>직접 제작한 개념도. 공식 항목은 접근 방식 변경만 안내하며 기능 범위의 변화는 다루지 않습니다.</figcaption>
+</figure>
+ : kind==='meet-hardware-agenda' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 250" role="img" aria-label="Meet 하드웨어 홈 화면에 새 일정 카드가 표시되며 카드에는 일정 정보와 녹화 스트리밍 표시와 회의 제공자가 보이고 빈 회의실에는 지금 예약 버튼이 나타난다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="130" rx="8"/>
+<text class="editorial-note" x="26" y="33" font-size="14">일정 카드 (오늘의 회의)</text>
+<text x="26" y="62" font-size="15">· 회의 제목 · 시간 · 주최자</text>
+<text x="26" y="86" font-size="15">· 녹화 · 스트리밍 표시 (참여 전)</text>
+<text x="26" y="110" font-size="15">· 화상회의 제공자 표시</text>
+<text class="editorial-note" x="26" y="132" font-size="13">Meet · Zoom · Teams · Webex</text>
+<rect class="editorial-box" x="12" y="156" width="396" height="80" rx="8"/>
+<text class="editorial-note" x="26" y="178" font-size="14">회의실이 비어 있을 때</text>
+<rect class="editorial-box" x="26" y="188" width="110" height="34" rx="17"/><text x="81" y="211" text-anchor="middle" font-size="15">Book now</text>
+</svg>
+<figcaption>직접 제작한 개념도. 실제 화면 배치와 디자인은 공식 안내를 확인하세요.</figcaption>
+</figure>
+ : kind==='meet-translate-latency' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="Meet 실시간 번역 모델이 Gemini 4 Live Translate로 업그레이드되어 번역 시작 대기가 3초 초과에서 2초 미만으로 줄었다고 안내됐다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="78" rx="8"/>
+<text class="editorial-note" x="26" y="33" font-size="14">변경 전</text>
+<text x="26" y="56" font-size="18">번역 시작까지 대기</text>
+<text x="26" y="76" font-size="14">일반적으로 3초 이상</text>
+<path class="editorial-accent" d="M210 94v38m-8-8 8 8 8-8"/>
+<text class="editorial-note" x="225" y="116" font-size="13">모델 업그레이드</text>
+<rect class="editorial-box" x="12" y="140" width="396" height="78" rx="8"/>
+<text class="editorial-note" x="26" y="161" font-size="14">변경 후</text>
+<text x="26" y="184" font-size="18">Gemini 4 Live Translate</text>
+<text x="26" y="204" font-size="14">2초 미만 (Google 안내)</text>
+</svg>
+<figcaption>직접 제작한 개념도. 시간은 Google 공지의 안내 수치이며 사용 환경에 따라 다를 수 있습니다.</figcaption>
+</figure>
+ : kind==='chatgpt-dots-availability' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="ChatGPT dots 제공 대상이 지원 지역의 Plus 이용자와 EEA 영국 스위스의 Pro 이용자까지 포함된다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="78" rx="8"/>
+<text class="editorial-note" x="26" y="33" font-size="14">2026-12-02 공지</text>
+<text x="26" y="58" font-size="17">Plus: 지원 지역 (만 18세 이상)</text>
+<text class="editorial-note" x="26" y="78" font-size="13">제공 확대</text>
+<rect class="editorial-box" x="12" y="104" width="396" height="78" rx="8"/>
+<text class="editorial-note" x="26" y="125" font-size="14">추가 대상</text>
+<text x="26" y="150" font-size="17">Pro: EEA · 영국 · 스위스 (만 18세 이상)</text>
+<text class="editorial-note" x="26" y="170" font-size="13">지역과 플랜은 이 공지 기준</text>
+<text class="editorial-note" x="210" y="214" text-anchor="middle" font-size="13">실제 이용 가능 여부는 계정·지역에 따라 다를 수 있음</text>
+</svg>
+<figcaption>직접 제작한 개념도. 제공 범위는 공식 릴리스 노트의 문구를 기준으로 하며 이후 바뀔 수 있습니다.</figcaption>
+</figure>
+ : kind==='chatgpt-dots-activity' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="dot의 Activity view에서는 dot이 진행 중인 일과 완료한 일과 배경에서 지켜보는 일을 볼 수 있다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="206" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">dot · Activity view</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">진행 중</text><text x="26" y="98" font-size="15">지금 하고 있는 일</text>
+<text class="editorial-note" x="26" y="130" font-size="14">완료</text><text x="26" y="150" font-size="15">이미 끝낸 일</text>
+<text class="editorial-note" x="26" y="182" font-size="14">지켜보는 중</text><text x="26" y="202" font-size="15">배경에서 살피는 일</text>
+</svg>
+<figcaption>직접 제작한 개념도. 실제 화면 구성은 공식 안내를 확인하세요.</figcaption>
+</figure> : null}
 <style>
 .editorial-figure{--figure-accent:var(--site-mint-text);margin:1.25rem 0;padding:.65rem 0;border-block:1px solid var(--site-border);color:var(--site-text);background:var(--site-bg)}
 .editorial-figure svg{display:block;width:100%;max-width:32rem;height:auto;font:inherit;fill:currentColor}

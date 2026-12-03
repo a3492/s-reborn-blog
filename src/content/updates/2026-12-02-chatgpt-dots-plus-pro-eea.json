@@ -1,0 +1,35 @@
+{
+  "title": "ChatGPT dots, Plus 지원 지역과 Pro의 EEA·영국·스위스로 제공 확대 — Activity view 추가",
+  "description": "OpenAI의 2026년 12월 2일 ChatGPT 릴리스 노트를 기준으로 제공 대상 확대와 dot의 Activity view 내용을 정리합니다.",
+  "date": "2026-12-04",
+  "officialDate": "2026-12-02",
+  "tool": "ChatGPT",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "이번 릴리스 노트는 dots의 제공 대상을 Plus(지원 지역)와 EEA·영국·스위스의 Pro까지 넓히는 내용입니다. 이전의 제공 범위 세부는 이 항목에 적혀 있지 않습니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 2일 OpenAI는 dots를 지원 지역의 만 18세 이상 ChatGPT Plus 이용자에게 제공하고, 만 18세 이상 Pro 이용자는 EEA·영국·스위스에서도 쓸 수 있게 됐다고 밝혔습니다. [1]",
+    "dot은 대화 사이에도 계속 일할 수 있는 ChatGPT의 선제적 어시스턴트로 설명됩니다. 함께 제공되는 Activity view에서는 dot이 지금 하고 있는 일, 이미 끝낸 일, 배경에서 지켜보는 일을 볼 수 있습니다. 시작은 데스크톱 브라우저의 chatgpt.com/dots 또는 ChatGPT 데스크톱·모바일 앱에서 한다고 안내했습니다. [1]"
+  ],
+  "impact": [
+    "Plus 이용자는 지원 지역과 연령 조건을 충족하면 dot을 사용할 수 있습니다. 계정이나 지역에 따라 표시 시점이 다를 수 있으므로 앱에서 직접 확인하세요. [1]",
+    "dot에 업무를 맡기더라도 무엇을 하고 있는지 Activity view로 확인하는 습관이 필요합니다. 개인정보나 환자 정보 등 민감한 자료를 맡길 때는 소속 기관 규정과 OpenAI의 최신 안내를 먼저 확인하세요."
+  ],
+  "official_sources": [
+    {
+      "title": "OpenAI Help Center — ChatGPT release notes (Dots are now available on Plus in supported regions and on Pro in the EEA, UK, and Switzerland)",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-02"
+    }
+  ],
+  "visual": [
+    "chatgpt-dots-availability",
+    "chatgpt-dots-activity"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
