@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","medical_staff","clinic_manager"]
+learning_goals: ["understand"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "진단 코드화 AI: ICD-10 자동 추천"
 description: "진단명을 자동으로 진단 코드로 변환"
 date: 2026-03-29

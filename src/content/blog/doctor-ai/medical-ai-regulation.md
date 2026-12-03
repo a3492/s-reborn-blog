@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","researcher"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 AI와 규제: 어떤 AI는 의료기기이고 어떤 AI는 아닐까?"
 description: "의료기기로 분류되는 AI와 그렇지 않은 AI의 기준"
 date: 2026-03-29

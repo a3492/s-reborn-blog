@@ -1,4 +1,12 @@
 ---
+difficulty_level: 7
+primary_audience: "researcher"
+audiences: ["researcher","physician","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "RCT 설계에서 AI 활용 — 설계부터 무작위 배정까지"
 date: 2026-03-31
 category: clinical-research

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","medical_staff","researcher"]
+learning_goals: ["understand"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 영상 분석 AI: X선, CT, MRI 진단 보조"
 description: "의료 영상을 분석하는 AI 도구와 임상 활용"
 date: 2026-03-29

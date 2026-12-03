@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "응급실 케이스: 급성 복통 환자, AI는 어떻게 도와줄까?"
 description: "응급실 상황에서 AI를 활용한 감별진단"
 date: 2026-03-29

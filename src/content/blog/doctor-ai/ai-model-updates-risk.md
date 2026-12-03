@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","developer","learner"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI 모델 업데이트의 위험성: 새 버전이 항상 더 좋을까?"
 description: "AI 모델 버전 변경 시 주의사항"
 date: 2026-03-29

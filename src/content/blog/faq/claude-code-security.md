@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:faq/claude-code-what-is-it"]
+classification_status: "needs_review"
 title: "Claude Code를 쓸 때 내 코드가 Anthropic에 저장되나요?"
 date: "2026-04-05"
 category: "faq"

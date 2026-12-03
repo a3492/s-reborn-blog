@@ -36,7 +36,7 @@
   },
   "faq/claude-code-when-to-use": {
     "views": 8,
-    "sourceSha": "753d384548f271c74e9332333128f1fb9db4525f",
+    "sourceSha": "a900d8790fc5855b77b2cea501b2f66a99dba625",
     "title": "When Should You Use Claude Code, and When Should You Choose Another Tool?",
     "description": "Situations where Claude Code helps and when a simpler tool may be appropriate.",
     "tags": [

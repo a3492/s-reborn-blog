@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["understand"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "약물 상호작용 검사 AI: 안전한 처방을 위한 도구"
 description: "약물 부작용과 상호작용을 자동으로 검사"
 date: 2026-03-29

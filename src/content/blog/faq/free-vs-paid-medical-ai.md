@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","clinic_manager"]
+learning_goals: ["compare"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "무료 AI(ChatGPT Free)와 유료 AI의 차이는?"
 date: "2026-03-29"
 category: "faq"

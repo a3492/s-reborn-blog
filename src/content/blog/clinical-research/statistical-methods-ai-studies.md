@@ -1,4 +1,12 @@
 ---
+difficulty_level: 7
+primary_audience: "researcher"
+audiences: ["researcher","physician","learner"]
+learning_goals: ["verify","compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:clinical-research/meta-analysis-basics"]
+classification_status: "needs_review"
 title: "의료 AI 논문을 비판적으로 읽는 법 — TRIPOD-AI 체크리스트"
 date: 2026-03-31
 category: clinical-research

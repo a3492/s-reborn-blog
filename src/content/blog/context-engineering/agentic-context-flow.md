@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:context-engineering/what-is-context-engineering","blog:ai-agents/what-is-ai-agent"]
+classification_status: "needs_review"
 title: "에이전트형 AI의 컨텍스트 흐름 — 스스로 정보를 수집하는 AI"
 date: 2026-03-30
 category: context-engineering

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","medical_staff","researcher"]
+learning_goals: ["compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "영상의학과 AI 플랫폼: PACS 연동 시스템 비교"
 date: 2026-03-29
 category: "ai-tools-medical"

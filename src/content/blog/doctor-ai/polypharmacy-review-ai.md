@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["understand","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "약물 상호작용 감지: 고령 환자의 다제약물 처방 검토"
 description: "복용약물이 많은 고령 환자의 안전한 처방 관리"
 date: 2026-03-29

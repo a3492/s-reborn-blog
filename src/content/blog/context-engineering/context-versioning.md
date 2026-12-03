@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","developer","medical_staff"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "prompt"
+prerequisites: ["blog:context-engineering/what-is-context-engineering"]
+classification_status: "needs_review"
 title: "컨텍스트 버전 관리 — 가이드라인이 바뀌면 AI도 바뀌어야 한다"
 date: 2026-03-30
 category: context-engineering

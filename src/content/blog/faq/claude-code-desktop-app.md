@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "general"
+audiences: ["general","learner","developer"]
+learning_goals: ["understand"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:faq/claude-code-what-is-it"]
+classification_status: "auto_classified"
 title: "Claude Code 데스크탑 앱이 따로 있나요?"
 date: "2026-04-05"
 category: "faq"

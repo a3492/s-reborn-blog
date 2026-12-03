@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "learner"
+audiences: ["learner","physician","developer"]
+learning_goals: ["compare","apply"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-rag","blog:aerini/what-is-fine-tuning"]
+classification_status: "needs_review"
 title: "파인튜닝 vs RAG — 의료 AI를 맞춤화하는 두 가지 방법"
 date: 2026-03-11
 category: ai

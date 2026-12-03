@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","researcher","learner"]
+learning_goals: ["understand","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI 모델의 편향성(Bias)이 의료에 미치는 영향"
 description: "특정 인종, 성별에 대한 AI의 편향된 판단 문제"
 date: 2026-03-29

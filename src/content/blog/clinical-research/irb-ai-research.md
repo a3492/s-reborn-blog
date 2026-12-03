@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "researcher"
+audiences: ["researcher","physician","clinic_manager"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "IRB와 AI 연구 — 동의서에 AI 사용을 어떻게 명시할까"
 date: 2026-03-31
 category: clinical-research

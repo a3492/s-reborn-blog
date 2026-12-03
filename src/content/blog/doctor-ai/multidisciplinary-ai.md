@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "진료과 간 협력: AI가 다과목 의료를 연결하다"
 description: "여러 과의 진료가 필요한 환자를 AI가 지원"
 date: 2026-03-29

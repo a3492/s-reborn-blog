@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","medical_staff","educator"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "AI로 설명하는 건강검진 결과(Health Screening Results) 프롬프트"
 description: "환자가 이해하기 쉬운 검진 결과 설명서 작성"
 date: 2026-03-29

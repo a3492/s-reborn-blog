@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["implement"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:context-engineering/what-is-context-engineering","blog:aerini/what-is-rag"]
+classification_status: "needs_review"
 title: "동적 컨텍스트 선택 — 질문에 따라 자동으로 맞는 정보 가져오기"
 date: 2026-03-30
 category: context-engineering

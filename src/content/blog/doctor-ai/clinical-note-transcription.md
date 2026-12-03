@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["understand"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "진료기록 자동 정리 AI: 음성을 문서로 변환"
 description: "진료 중 음성을 자동으로 정확한 기록으로"
 date: 2026-03-29

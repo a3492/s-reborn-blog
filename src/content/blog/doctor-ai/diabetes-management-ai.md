@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "만성질환 관리: 당뇨병 환자의 혈당 조절에 AI 활용"
 description: "장기 질환 관리에서 AI의 지속적인 도움"
 date: 2026-03-29

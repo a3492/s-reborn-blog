@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","developer","learner"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:doctor-dev/python-basics-for-doctors"]
+classification_status: "needs_review"
 title: "Python으로 반복 업무 자동화 — 의사의 일상을 코드로"
 date: 2026-03-31
 category: doctor-dev

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "developer"
+audiences: ["developer","clinic_manager","physician"]
+learning_goals: ["implement","verify"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:doctor-dev/streamlit-medical-tool"]
+classification_status: "needs_review"
 title: "의료 AI 도구 배포 — 개인 사용부터 병원 도입까지"
 date: 2026-03-31
 category: doctor-dev

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","developer","physician"]
+learning_goals: ["understand","compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-ai-agent"]
+classification_status: "needs_review"
 title: "AI 에이전트란 — 스스로 판단하고 행동하는 AI"
 date: 2026-03-08
 category: ai

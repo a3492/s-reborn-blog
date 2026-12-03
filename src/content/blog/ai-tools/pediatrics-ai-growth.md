@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","researcher","medical_staff"]
+learning_goals: ["understand","compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "소아과 AI 성장 모니터링: 발달 이상 조기 발견"
 date: 2026-03-29
 category: "ai-tools-medical"

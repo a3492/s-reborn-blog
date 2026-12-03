@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "AI로 작성하는 처방전 검토(Prescription Review) 프롬프트"
 description: "처방약물의 상호작용 및 부작용을 AI로 검토하기"
 date: 2026-03-29

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","researcher","developer"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:context-engineering/what-is-context-engineering"]
+classification_status: "needs_review"
 title: "멀티소스 컨텍스트 — EMR·가이드라인·논문을 동시에 활용하는 법"
 date: 2026-03-30
 category: context-engineering

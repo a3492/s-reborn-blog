@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","developer"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: []
+classification_status: "needs_review"
 title: "Python 기초 — 의사를 위한 첫 번째 코딩 수업"
 date: 2026-03-31
 category: doctor-dev

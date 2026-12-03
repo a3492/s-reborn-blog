@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "learner"
+audiences: ["learner","physician","researcher"]
+learning_goals: ["understand","apply"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-llm"]
+classification_status: "needs_review"
 title: "멀티모달 AI — 이미지와 텍스트를 동시에 이해하는 AI의 작동 원리"
 date: 2026-03-30
 category: ai

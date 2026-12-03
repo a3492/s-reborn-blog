@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "developer"
+audiences: ["developer","learner","general"]
+learning_goals: ["understand","apply"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:faq/codex-what-is-it"]
+classification_status: "auto_classified"
 title: "Codex 샌드박스 모드가 뭔가요? 언제 쓰면 되나요?"
 date: "2026-04-05"
 category: "faq"
