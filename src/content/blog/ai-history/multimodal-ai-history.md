@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","physician","researcher"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-multimodal-ai"]
+classification_status: "needs_review"
 title: "멀티모달 AI의 역사 — 텍스트에서 이미지·음성까지"
 date: 2026-03-31
 category: ai-history

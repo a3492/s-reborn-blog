@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "clinic_manager"
+audiences: ["clinic_manager","physician","professional"]
+learning_goals: ["understand","apply"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료기관 사이버 보안과 AI: 공격과 방어"
 date: 2026-03-29
 category: "ai-news"

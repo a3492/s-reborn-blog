@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","researcher"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "EU AI Act 의료 분야 적용: 고위험 분류 기준"
 date: 2026-03-29
 category: "ai-news"

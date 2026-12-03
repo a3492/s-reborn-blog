@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "researcher"
+audiences: ["researcher","physician","professional"]
+learning_goals: ["understand","compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "감염병 예측 AI: 역학 조사와 확산 방지"
 date: 2026-03-29
 category: "ai-tools-medical"

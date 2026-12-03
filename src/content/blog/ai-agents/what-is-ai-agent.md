@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","developer","physician"]
+learning_goals: ["understand","compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-ai-agent"]
+classification_status: "needs_review"
 title: "AI 에이전트란 — 챗봇과 무엇이 다른가"
 date: 2026-03-31
 category: ai-agents

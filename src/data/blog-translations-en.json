@@ -1,7 +1,7 @@
 {
   "ai-tools-general/higgsfield-ai-creative-suite": {
     "views": 15,
-    "sourceSha": "6f5e1d08890a5e37b8e5bb4ccc1bb6e569a8164c",
+    "sourceSha": "250194d9e7514aa11fe280267e870f7a5defee48",
     "title": "Comparing Ad Hook Variations with Higgsfield: Change Only the Camera Motion",
     "description": "Compare opening shots by keeping product and brand conditions fixed while varying camera motion.",
     "tags": [
@@ -24,7 +24,7 @@
   },
   "ai-tools-general/capcut-ai-captions-effects": {
     "views": 9,
-    "sourceSha": "8d4d96e28a092e97ccb026edba461eea1e2b27a3",
+    "sourceSha": "efee002533609c025656fa5a5e68c284370f288f",
     "title": "Correcting Automatic Captions in CapCut: From Name Glossary to Final Playback",
     "description": "Standardize names and brands using a correction table and check original audio and timing.",
     "tags": [
@@ -47,7 +47,7 @@
   },
   "ai-tools-general/notebooklm-source-grounded-notes": {
     "views": 7,
-    "sourceSha": "be39e0222bba26019aafb631fac419900cb2012c",
+    "sourceSha": "0a382920dddf55b5588288ce082bef4e035d3a9c",
     "title": "Comparing Three Research PDFs in NotebookLM: Verify Tables and Citations at the Source",
     "description": "Specify PDF scope and compare numbers, units and citations with original documents.",
     "tags": [
@@ -58,7 +58,7 @@
     ]
   },
   "ai-tools-general/runway-gen-video-overview": {
-    "sourceSha": "613dc2b0c4fdb5e7eff5c2c0ead148e562d2afde",
+    "sourceSha": "e33dabdc64b608646268ea6beb18b25311354a7d",
     "title": "Creating an Opening Shot with Runway Image-to-Video: Separate Composition and Motion",
     "description": "Use a storyboard image as the first frame and compare camera movement with rainfall separately.",
     "tags": [
@@ -68,7 +68,7 @@
     ]
   },
   "ai-tools-general/midjourney-image-prompt-workflow": {
-    "sourceSha": "34c5e8b927dbe10030a696fb8f95dfbfe86a8bb3",
+    "sourceSha": "df169cd73191cfeaa9256402dc92cf61fa9bfae4",
     "title": "Matching Thumbnail Styles with Midjourney Style Reference",
     "description": "Keep color and texture consistent across thumbnails and compare different subjects with the same style reference.",
     "tags": [
@@ -79,7 +79,7 @@
     ]
   },
   "ai-tools-general/seedance-bytedance-video-model": {
-    "sourceSha": "3379c46b9b1ea0c75411457bc96b9c9eb4ecafdd",
+    "sourceSha": "0dac143721619b795945742fa77c5d01864ce5c3",
     "title": "From a Vague Creative Direction to a Reference-Based Video Workflow with Seedance",
     "description": "Use reference clips to communicate a short-form video concept and combine generated hooks with conventional editing.",
     "tags": [
@@ -90,7 +90,7 @@
     ]
   },
   "ai-tools-general/perplexity-ai-search-research": {
-    "sourceSha": "3b34d896e23aff2dcf42abe566673f8b814dc856",
+    "sourceSha": "cd409d6b0f8b7ff7f5de61386dac59f5a38f6568",
     "title": "Finding Research Sources with Perplexity: From Footnote to Original Document",
     "description": "Open candidate sources and verify context, edition and table location before using a citation.",
     "tags": [
@@ -101,7 +101,7 @@
     ]
   },
   "ai-tools-general/heygen-ai-avatar-video": {
-    "sourceSha": "1eb32832c44ac6ee6eba09bfdee9f4f0c66446ab",
+    "sourceSha": "bcf73753f9fa921097abcafb1abfe44719fbdca3",
     "title": "Creating a First Avatar Video with HeyGen: Script Structure and Review",
     "description": "Break a product demonstration script into readable phrases, review the avatar and finalize the source-language version before translation.",
     "tags": [
@@ -112,7 +112,7 @@
     ]
   },
   "ai-tools-general/suno-ai-music-generation": {
-    "sourceSha": "4ece39ea43c378f7b73ecf4bce38802be852cc52",
+    "sourceSha": "1c4528386adb8074e86d13f73cdd1d350f021eb1",
     "title": "Creating Background Music with Suno: Specify Instrumentation, Tempo and Space",
     "description": "Compare instrumental music drafts using musical variables, then check the mix and usage rights.",
     "tags": [
@@ -123,7 +123,7 @@
     ]
   },
   "ai-tools-general/google-lyria-3-pro-music": {
-    "sourceSha": "02e237f7bc181b5ecebff5ee938d2cd1d295dfda",
+    "sourceSha": "19ad64f409153ce604a9e8e89377a87e3f2c7700",
     "title": "Planning Musical Structure with Lyria 3 Pro",
     "description": "Describe musical sections and compare generated tracks against a video timeline.",
     "tags": [
@@ -134,7 +134,7 @@
     ]
   },
   "ai-tools-general/elevenlabs-tts-voice-clone": {
-    "sourceSha": "b2dd0087967c72c0bb6bafb65c3887af1ab9a8d3",
+    "sourceSha": "a404177b62402847ff8f9dabd41401489c88c1b4",
     "title": "ElevenLabs Voice Cloning and Preset Speech: A Podcast Opening Workflow",
     "description": "Compare authorized voice samples and preset text-to-speech, review pronunciation and confirm consent.",
     "tags": [
@@ -145,7 +145,7 @@
     ]
   },
   "ai-history/dartmouth-conference-1956": {
-    "sourceSha": "3690952cbba60f719f3c6a8306e1d386c3393294",
+    "sourceSha": "5607c57cf24914c46cfd25ca028317dd27c5ec79",
     "title": "The 1956 Dartmouth Project and the Naming of Artificial Intelligence",
     "description": "Trace the 1955 proposal, the competing research traditions and the significance of the 1956 gathering.",
     "tags": [
@@ -155,7 +155,7 @@
     ]
   },
   "ai-history/backpropagation-revolution": {
-    "sourceSha": "8a8cce1ee76ecba13c055aed58f964e905a925f0",
+    "sourceSha": "f749cc85a8aefa3777de25232c703239b3bc38cd",
     "title": "The Development of Backpropagation: From Early Work to the 1986 Neural Network Paper",
     "description": "Understand gradient computation in multilayer networks, its historical development and limitations.",
     "tags": [

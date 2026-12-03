@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "general"
+audiences: ["general","learner","physician"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AlphaGo의 순간 — 이세돌 4국, AI가 인간을 이긴 날의 의미"
 date: 2026-03-31
 category: ai-history

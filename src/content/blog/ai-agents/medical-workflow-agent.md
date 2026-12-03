@@ -1,4 +1,12 @@
 ---
+difficulty_level: 7
+primary_audience: "developer"
+audiences: ["developer","physician","medical_staff"]
+learning_goals: ["implement","verify"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:ai-agents/what-is-ai-agent"]
+classification_status: "needs_review"
 title: "의료 워크플로우 에이전트 설계 — 외래 보조 AI 만들기"
 date: 2026-03-31
 category: ai-agents

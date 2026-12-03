@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "professional"
+audiences: ["professional","educator","learner"]
+learning_goals: ["apply","compare"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "auto_classified"
 title: "Midjourney 스타일 레퍼런스로 썸네일 톤 맞추기"
 date: 2026-04-08
 updatedDate: 2026-11-22

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","researcher"]
+learning_goals: ["compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "Google Gemini 의료 분석: 가격 대비 성능"
 date: 2026-03-29
 category: "ai-tools-medical"

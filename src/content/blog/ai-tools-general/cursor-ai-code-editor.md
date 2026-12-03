@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","developer"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "파이썬 한 줄도 몰랐는데 — Cursor로 데이터 분석 스크립트를 완성한 주말"
 date: 2026-04-02
 category: "ai-tools-general"

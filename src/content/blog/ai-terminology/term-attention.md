@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","researcher","physician"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: ["blog:aerini/history-attention-paper"]
+classification_status: "auto_classified"
 title: "Attention 메커니즘 — '주의'라는 인지과학 개념을 AI에 가져온 이유"
 date: 2026-03-31
 category: ai-terminology

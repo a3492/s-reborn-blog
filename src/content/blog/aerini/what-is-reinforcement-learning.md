@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","physician","researcher"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-ml-dl"]
+classification_status: "needs_review"
 title: "강화학습이 뭐예요?"
 date: 2026-03-31
 category: aerini

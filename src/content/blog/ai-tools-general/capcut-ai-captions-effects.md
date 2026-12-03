@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "professional"
+audiences: ["professional","learner","educator"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "auto_classified"
 title: "CapCut 자동 자막 고치기 — 고유명사 치환표부터 최종 재생까지"
 date: 2026-04-10
 updatedDate: 2026-11-22

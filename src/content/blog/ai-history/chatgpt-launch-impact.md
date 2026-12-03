@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","researcher"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "ChatGPT 출시 100일 — 의료계가 가장 먼저 반응한 이유"
 date: 2026-03-31
 category: ai-history

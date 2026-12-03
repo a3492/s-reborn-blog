@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","researcher","medical_staff"]
+learning_goals: ["compare","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 영상 AI 도구 비교: 2026년 현장 가이드"
 date: 2026-03-29
 category: "ai-tools-medical"

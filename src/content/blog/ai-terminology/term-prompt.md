@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "learner"
+audiences: ["learner","general","educator"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: "프롬프트(Prompt) — 연극 무대에서 AI로 온 단어의 여정"
 date: 2026-03-31
 category: ai-terminology

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "professional"
+audiences: ["professional","learner","educator"]
+learning_goals: ["apply","compare"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "auto_classified"
 title: "Higgsfield로 광고 훅 변형 비교하기 — 카메라 움직임 하나만 바꾸는 법"
 date: 2026-04-06
 category: "ai-tools-general"

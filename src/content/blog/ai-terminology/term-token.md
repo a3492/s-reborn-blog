@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "learner"
+audiences: ["learner","general","developer"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: "토큰(Token) — LLM의 언어 단위가 '토큰'이 된 유래"
 date: 2026-03-31
 category: ai-terminology

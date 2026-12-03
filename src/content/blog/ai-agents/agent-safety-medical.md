@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "developer"
+audiences: ["developer","physician","researcher"]
+learning_goals: ["verify","apply"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:ai-agents/tool-use-function-calling"]
+classification_status: "needs_review"
 title: "의료 에이전트 안전 설계 — AI가 실수해도 괜찮은 시스템"
 date: 2026-03-31
 category: ai-agents

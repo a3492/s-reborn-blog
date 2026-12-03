@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","researcher"]
+learning_goals: ["understand"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "2030년 AI는 어디까지 갈까 — 전문가 예측과 의사를 위한 준비"
 date: 2026-03-31
 category: ai-history

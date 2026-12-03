@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","clinic_manager"]
+learning_goals: ["understand","compare"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI 결합 원격진료: 농어촌 의료 격차 해소의 현실과 한계"
 date: "2026-03-29"
 category: "ai-news"

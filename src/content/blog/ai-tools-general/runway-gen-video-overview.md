@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "professional"
+audiences: ["professional","learner","educator"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "auto_classified"
 title: "Runway 이미지 투 비디오로 첫 컷 만들기 — 구도와 움직임을 나눠 설계하기"
 date: 2026-04-07
 updatedDate: 2026-11-22

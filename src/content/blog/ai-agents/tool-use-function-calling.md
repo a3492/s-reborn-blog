@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","implement"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:ai-agents/what-is-ai-agent"]
+classification_status: "needs_review"
 title: "Tool Use와 함수 호출 — AI가 외부 세계와 연결되는 방법"
 date: 2026-03-31
 category: ai-agents

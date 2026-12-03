@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "clinic_manager"
+audiences: ["clinic_manager","developer","physician"]
+learning_goals: ["compare","apply"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 AI 클라우드 vs 온프레미스: 병원 IT 선택 가이드"
 date: 2026-03-29
 category: "ai-tools-medical"

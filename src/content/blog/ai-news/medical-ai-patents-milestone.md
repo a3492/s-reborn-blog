@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "researcher"
+audiences: ["researcher","physician","professional"]
+learning_goals: ["compare"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 AI 특허 출원, 역대 최고 기록 — 누가 주도하는가"
 date: 2026-03-29
 category: ai-news

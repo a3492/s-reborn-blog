@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["compare","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "약물 상호작용 검사 AI 도구 순위"
 date: 2026-03-29
 category: "ai-tools-medical"

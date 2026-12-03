@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","physician","researcher"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-reinforcement-learning"]
+classification_status: "needs_review"
 title: "RLHF가 뭐예요? — AI를 착하게 만드는 기술"
 date: 2026-03-31
 category: aerini

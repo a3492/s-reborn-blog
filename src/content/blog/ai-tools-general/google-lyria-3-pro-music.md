@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "professional"
+audiences: ["professional","learner","educator"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "auto_classified"
 title: "세 번째 프롬프트에서 웃는 사람 — Lyria 3 Pro로 '곡의 뼈대'까지 말해 보기"
 date: 2026-04-01
 category: "ai-tools-general"

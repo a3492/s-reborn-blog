@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "medical_staff"
+audiences: ["medical_staff","physician","clinic_manager"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "회의록 적느라 회의를 못 들었다 — Otter.ai로 다학제 회의를 전사한 두 달"
 date: 2026-04-03
 category: "ai-tools-general"

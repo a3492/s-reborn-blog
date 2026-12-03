@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "clinic_manager"
+audiences: ["clinic_manager","physician","professional"]
+learning_goals: ["compare","apply"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 AI 도입 비용: 병원 규모별 현실적 투자 계획"
 date: 2026-03-29
 category: ai-news

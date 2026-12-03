@@ -1,4 +1,12 @@
 ---
+difficulty_level: 7
+primary_audience: "developer"
+audiences: ["developer","physician","researcher"]
+learning_goals: ["implement","verify"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:aerini/what-is-embedding","blog:ai-agents/what-is-ai-agent"]
+classification_status: "needs_review"
 title: "RAG + 에이전트 — 의료 가이드라인 기반 AI 어시스턴트"
 date: 2026-03-31
 category: ai-agents

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "educator"
+audiences: ["educator","physician","learner"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "저작권 걱정 없이 교육 이미지를 — Adobe Firefly로 의학 강의 자료를 만든 학기"
 date: 2026-04-04
 category: "ai-tools-general"

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","developer","general"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: "에이전트(Agent) — 철학·경제학·AI에서 공통으로 쓰이는 단어의 의미"
 date: 2026-03-31
 category: ai-terminology

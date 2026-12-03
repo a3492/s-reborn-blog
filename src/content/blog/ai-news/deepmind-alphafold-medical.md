@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "researcher"
+audiences: ["researcher","physician","learner"]
+learning_goals: ["understand"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "Google DeepMind, AlphaFold로 단백질 구조 1억 개 예측"
 date: "2026-03-29"
 draft: false

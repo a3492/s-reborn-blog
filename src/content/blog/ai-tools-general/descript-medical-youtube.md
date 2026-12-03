@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "educator"
+audiences: ["educator","physician","professional"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "편집 포기하던 의학 유튜브 — Descript로 자막과 컷편집을 한 번에 끝낸 방법"
 date: 2026-04-03
 category: "ai-tools-general"

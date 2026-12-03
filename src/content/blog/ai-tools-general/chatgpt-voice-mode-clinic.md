@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "진료실에서 말로 기록했다 — ChatGPT 음성 모드를 외래 진료에 써본 한 달"
 date: 2026-04-05
 category: "ai-tools-general"

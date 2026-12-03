@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","learner"]
+learning_goals: ["understand"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "삼성서울병원 AI 전략: 국내 최대 규모 의료 AI 도입 현황"
 date: "2026-03-29"
 category: "ai-news"

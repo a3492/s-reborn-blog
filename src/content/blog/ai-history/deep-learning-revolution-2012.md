@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","researcher","physician"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "2012 ImageNet의 충격 — AlexNet이 딥러닝 시대를 열다"
 date: 2026-03-31
 category: ai-history

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "professional"
+audiences: ["professional","learner","educator"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "auto_classified"
 title: "샘플 30초만 주면 목소리가 복제된다고? — ElevenLabs 클로닝 첫날의 좌절"
 date: 2026-04-03
 category: "ai-tools-general"

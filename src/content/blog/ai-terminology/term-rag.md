@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","researcher"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-rag"]
+classification_status: "needs_review"
 title: "RAG — Retrieval-Augmented Generation이라는 이름에 담긴 아이디어"
 date: 2026-03-31
 category: ai-terminology

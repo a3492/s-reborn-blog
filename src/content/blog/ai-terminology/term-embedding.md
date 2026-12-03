@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","researcher"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-embedding"]
+classification_status: "needs_review"
 title: "임베딩(Embedding) — '삽입'이라는 수학 개념이 AI의 핵심어가 된 이유"
 date: 2026-03-31
 category: ai-terminology

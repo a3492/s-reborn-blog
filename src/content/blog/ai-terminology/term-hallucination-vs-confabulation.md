@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","educator"]
+learning_goals: ["compare","understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "환각 vs 작화증 — AI 오류를 의학 용어로 정확하게 부르는 법"
 date: 2026-03-31
 category: ai-terminology
