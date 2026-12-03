@@ -11,10 +11,12 @@ const band=valid ? Math.floor((level!-1)/2) : -1;
 const labels=isEn ? ['Beginner','Practical','Applied','Advanced','Expert'] : ['입문','활용','응용','고급','전문'];
 const audienceLabels: Record<string,[string,string]> = {general:['일반인','General readers'],patient:['환자·보호자','Patients and caregivers'],physician:['의사','Physicians'],medical_staff:['의료진','Medical staff'],clinic_manager:['병원 운영자','Clinic managers'],professional:['실무자','Professionals'],developer:['개발자','Developers'],researcher:['연구자','Researchers'],educator:['교육자','Educators'],learner:['수강생','Learners']};
 const audience=data.primary_audience ? audienceLabels[data.primary_audience]?.[isEn?1:0] : undefined;
+// Hide audience (including patient/환자·보호자) until 원장님 review.
+const showAudience=detail && Boolean(audience) && data.classification_status!=='needs_review';
 ---
 {valid && <span class="content-classification" data-content-level={level} data-content-band={band+1} data-content-classification>
   <span class="content-level-badge">{labels[band]}{detail ? ` L${level}` : ` L${band*2+1}–${band*2+2}`}</span>
-  {detail && audience && <span class="content-audience" data-primary-audience={data.primary_audience}>{isEn?'For: ':'주 독자: '}{audience}</span>}
+  {showAudience && <span class="content-audience" data-primary-audience={data.primary_audience}>{isEn?'For: ':'주 독자: '}{audience}</span>}
   {data.classification_status==='needs_review' && <span class="content-review" data-classification-review>{isEn?'Classification pending review':'분류 검수 예정'}</span>}
 </span>}
 <style>

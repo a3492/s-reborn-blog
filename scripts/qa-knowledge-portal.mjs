@@ -58,4 +58,7 @@ for(const row of csv){
 assert.deepEqual(pilotBlog.sort(),pilotBlogIds.sort(),'exact blog pilot set');
 assert.equal(pilotBlog.length,30);
 for(const e of pilotTech)for(const pre of e.prerequisites)assert.ok(pre.startsWith('tech:')&&ids.has(pre.slice(5)),e.id+' prerequisite '+pre);
+const classSrc=read('src/components/ContentClassification.astro');
+assert.ok(classSrc.includes("data.classification_status!=='needs_review'"),'hide audience while needs_review');
+assert.doesNotMatch(classSrc, /detail && audience &&/);
 console.log(JSON.stringify({pilotBlog:pilotBlog.length,pilotTechnology:pilotTech.length,status:'pass'}));
