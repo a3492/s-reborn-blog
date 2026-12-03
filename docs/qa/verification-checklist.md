@@ -183,7 +183,7 @@ git push -u origin HEAD
 
 `updatedDate`는 실제로 내용이 수정된 글에만 YYYY-MM-DD 형식으로 기록한다. 홈은 발행일과 수정일 중 더 늦은 날짜를 기준으로 최신 8편을 정렬한다. 수정일을 기록한 글은 본문 상단의 수정일, JSON-LD의 dateModified, XML 사이트맵의 lastmod에 같은 날짜를 쓴다. RSS는 발행일을 그대로 쓴다.
 
-`node scripts/qa-updated-date.mjs`는 임시 복제본에서만 수정 글·새 글·초안 픽스처를 빌드한다. 브라우저 QA는 실제 홈 목록의 날짜 순서와 글 페이지 메타데이터도 대조한다.
+`node scripts/qa-updated-date.mjs`는 임시 복제본에서만 수정 글·새 글·초안 픽스처를 빌드한다. 입문 글에 `updatedDate`가 이미 있으면 두 번째 키를 넣지 않고 그 값을 `2099-04-01`로 바꾼다. 브라우저 QA는 실제 홈 목록의 날짜 순서와 글 페이지 메타데이터도 대조한다.
 
 ### 분류 체계 v2 · T10
 
@@ -214,3 +214,11 @@ git push -u origin HEAD
 #### T12 후속 · 초심자 설명과 실습
 
 1차 9편에 개념이 필요한 이유와 끝까지 따라 해 볼 예시를 추가했다. 기존 가상 사례 고지, 관련 링크, 테마를 따르는 도해는 유지하고 도해 설명을 보강했다. 브라우저 QA는 확장 본문 소제목, 320px 라이트·다크에서 읽히는 도해와 대체 문구, AI 입문 글의 3분 읽기 메타데이터, Higgsfield의 수정일 미표기를 확인한다.
+
+### 콘텐츠 가드 · qa:updates
+
+`npm run qa:updates`는 업데이트 기록 검사 뒤에 `src/content/blog`, `src/translations/en`, `src/data/blog-translations-en.json`을 커밋 SHA에 묶지 않는다. 기준은 `origin/main`(풀 리퀘스트에서는 `GITHUB_BASE_REF`)과의 merge-base다. shallow clone이면 그 기준이 생길 때까지 `git fetch --deepen`으로 히스토리를 가져오고, 그래도 없으면 `git fetch --unshallow`를 쓴다. `main` 자체에서는 `HEAD~1`, 즉 직전 커밋이자 머지의 첫 부모와 비교한다.
+
+블로그 글에서 달라져도 되는 키는 `difficulty_level`, `primary_audience`, `audiences`, `learning_goals`, `freshness_type`, `practice_type`, `prerequisites`, `classification_status`, `reviewed_at`뿐이다. 본문, 날짜, 태그, 제목, 그 밖의 필드, 추가, 삭제, 이름 변경은 실패한다. 영문 마크다운은 바뀌면 실패한다. `blog-translations-en.json`은 `sourceSha`만 바뀔 수 있고, 새 값은 해당 한국어 파일의 `git hash-object`와 같아야 한다.
+
+의도한 본문 수정은 `QA_UPDATES_ALLOW_CONTENT=1`이거나 PR 라벨 `qa-updates-allow-content`일 때만 통과한다. 워크플로는 그 라벨을 확인한 뒤 환경 변수를 넣을 수 있다. `schedule:` 트리거는 만들지 않는다.
