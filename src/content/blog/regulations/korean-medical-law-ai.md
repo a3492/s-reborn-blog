@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","medical_staff"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "한국 의료법과 AI 진단: 법적 책임의 경계"
 date: "2026-03-29"
 draft: false

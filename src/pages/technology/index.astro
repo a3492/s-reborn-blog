@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import ContentClassification from '../../components/ContentClassification.astro';
 import { getCollection } from 'astro:content';
 import { cellOf, formatOf, topicHref } from '../../data/taxonomy';
 import registry from '../../data/technology-registry.json';
@@ -53,7 +54,7 @@ const groupOf = (id:string)=>registry.groups.find(group=>id.startsWith(group.id+
         <ul class="kp-list">{roots.filter(e=>e.id.startsWith(group.id+'-')).flatMap(root=>[root,...entries.filter(e=>'parent' in e && e.parent===root.id)]).map(e=>
           <li id={e.id} data-kp-entry data-group={group.id} data-search={`${e.id} ${e.name} ${e.definition} ${groupOf(e.id)}`.toLowerCase()} class:list={['kp-entry',{'kp-detail':'parent' in e}]}>
             <div><h4><a href={`#${e.id}`}>{e.name}</a></h4><span class="kp-id">{e.id}</span></div>
-            <p>{e.definition}</p>
+            <p>{e.definition}</p><ContentClassification data={e} /><ContentClassification data={e} detail />
             {depthById.has(e.id) && <details class="kp-depth" data-depth-id={e.id}><summary>심화 설명 · 사례 · 검증</summary>
               {depthRecords.filter(record=>record.id===e.id).map(record=><div>
                 <p><strong>작동 원리:</strong> {record.principle}</p>

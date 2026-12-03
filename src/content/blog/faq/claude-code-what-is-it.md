@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "general"
+audiences: ["general","developer","learner"]
+learning_goals: ["understand","compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "Claude Code가 뭔가요? Claude.ai랑 다른 건가요?"
 date: "2026-04-05"
 category: "faq"

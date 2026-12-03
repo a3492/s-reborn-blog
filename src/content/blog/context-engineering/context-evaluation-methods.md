@@ -1,4 +1,12 @@
 ---
+difficulty_level: 9
+primary_audience: "researcher"
+audiences: ["researcher","developer","physician"]
+learning_goals: ["verify","optimize"]
+freshness_type: "evergreen"
+practice_type: "project"
+prerequisites: ["blog:context-engineering/what-is-context-engineering"]
+classification_status: "needs_review"
 title: "컨텍스트 품질 평가 — 좋은 컨텍스트인지 어떻게 아는가"
 date: 2026-03-30
 category: context-engineering

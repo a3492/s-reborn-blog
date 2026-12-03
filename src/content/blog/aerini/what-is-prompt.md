@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "learner"
+audiences: ["learner","physician","professional"]
+learning_goals: ["understand","apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-llm"]
+classification_status: "needs_review"
 title: "Prompt가 뭐예요?"
 date: 2026-03-31
 category: aerini

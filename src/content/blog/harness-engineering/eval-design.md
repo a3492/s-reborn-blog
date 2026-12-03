@@ -1,4 +1,12 @@
 ---
+difficulty_level: 8
+primary_audience: "developer"
+audiences: ["developer","researcher","physician"]
+learning_goals: ["verify","optimize"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "Eval 설계 — AI 품질을 숫자로 측정하는 법"
 date: 2026-04-01
 category: harness-engineering

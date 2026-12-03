@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","general","physician"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "처음으로 ChatGPT 시작하는 법 — 계정부터 첫 사용까지"
 date: 2026-03-31
 category: aerini

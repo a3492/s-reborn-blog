@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","learner","developer"]
+learning_goals: ["compare","apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "Zero-shot vs Few-shot 프롬프팅 — 의료 예시로 이해하기"
 date: 2026-03-30
 category: prompt-engineering

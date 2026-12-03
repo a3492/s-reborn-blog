@@ -1,4 +1,12 @@
 ---
+difficulty_level: 8
+primary_audience: "researcher"
+audiences: ["researcher","developer","physician"]
+learning_goals: ["implement","verify"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:doctor-dev/git-for-doctors"]
+classification_status: "needs_review"
 title: "재현 가능한 연구 — R Markdown과 Quarto로 분석 보고서 만들기"
 date: 2026-03-31
 category: medical-data-science

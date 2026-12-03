@@ -1,4 +1,12 @@
 ---
+difficulty_level: 7
+primary_audience: "developer"
+audiences: ["developer","learner","physician"]
+learning_goals: ["understand","implement"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "LangGraph — AI 흐름이 꼬이지 않으려면 그래프가 필요하다"
 date: 2026-04-01
 category: orchestration

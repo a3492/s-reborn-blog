@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "learner"
+audiences: ["learner","developer","physician"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-llm"]
+classification_status: "needs_review"
 title: "Embedding이 뭐예요?"
 date: 2026-03-31
 category: aerini

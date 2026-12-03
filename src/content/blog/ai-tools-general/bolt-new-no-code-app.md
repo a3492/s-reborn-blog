@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "clinic_manager"
+audiences: ["clinic_manager","professional","learner"]
+learning_goals: ["apply","solve"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "코딩 없이 앱을 만들었다 — Bolt.new로 병원 내부 도구를 이틀에 완성한 이야기"
 date: 2026-04-04
 category: "ai-tools-general"

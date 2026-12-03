@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "professional"
+audiences: ["professional","medical_staff","clinic_manager"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "AI로 컨퍼런스/회의 요약 정리하기"
 date: 2026-04-01
 category: aerini

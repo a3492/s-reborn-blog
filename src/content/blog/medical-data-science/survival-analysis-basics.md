@@ -1,4 +1,12 @@
 ---
+difficulty_level: 9
+primary_audience: "researcher"
+audiences: ["researcher","physician"]
+learning_goals: ["understand","verify"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: []
+classification_status: "needs_review"
 title: "생존 분석 기초 — Kaplan-Meier를 임상 연구에서 읽는 법"
 date: 2026-03-31
 category: medical-data-science

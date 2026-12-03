@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "educator"
+audiences: ["educator","researcher","professional"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "학회 발표 전날 밤 11시 — Gamma로 슬라이드 초안을 두 시간에 만든 이야기"
 date: 2026-04-02
 category: "ai-tools-general"

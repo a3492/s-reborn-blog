@@ -1,4 +1,12 @@
 ---
+difficulty_level: 1
+primary_audience: "general"
+audiences: ["general","learner","physician"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "LLM이 뭐예요?"
 date: 2026-03-31
 category: aerini

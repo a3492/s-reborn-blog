@@ -18,3 +18,44 @@ assert.equal(depth.length,18);assert.equal(new Set(depth.map(x=>x.id)).size,dept
 for(const d of depth){assert.ok(ids.has(d.id));for(const key of ['principle','example','verify','sourceTitle'])assert.ok(typeof d[key]==='string'&&d[key].length>5);assert.ok(d.related.length>=3);for(const id of d.related)assert.ok(ids.has(id)&&id!==d.id);assert.ok(['www.anthropic.com','openai.com','agentskills.io','code.claude.com','agents.md'].includes(new URL(d.source).hostname));}
 assert.ok(read('src/pages/technology/index.astro').includes('data-depth-id'));
 console.log(JSON.stringify({technologyDepth:depth.length,status:'pass'}));
+
+/* Classification pilot: verify exactly 30 blog and 20 registry records, preserve legacy schema. */
+const pilotRegistry=JSON.parse(read('src/data/technology-registry.json'));
+const pilotTech=pilotRegistry.entries.filter(e=>e.difficulty_level!==undefined);
+assert.equal(pilotTech.length,20,'technology pilot count');
+const pilotAudience=new Set(["general","patient","physician","medical_staff","clinic_manager","professional","developer","researcher","educator","learner"]);
+const pilotGoals=new Set(["understand","compare","apply","solve","implement","optimize","verify"]);
+const pilotFreshness=new Set(["evergreen","version_dependent","timely","historical"]);
+const pilotPractice=new Set(["reading","prompt","tool","coding","project"]);
+const pilotStatus=new Set(["unclassified","auto_classified","reviewed","needs_review"]);
+function validatePilot(e,id){
+ assert.ok(Number.isInteger(e.difficulty_level)&&e.difficulty_level>=1&&e.difficulty_level<=10,id);
+ assert.ok(pilotAudience.has(e.primary_audience)&&Array.isArray(e.audiences)&&e.audiences.includes(e.primary_audience)&&e.audiences.every(a=>pilotAudience.has(a))&&new Set(e.audiences).size===e.audiences.length,id);
+ assert.ok(Array.isArray(e.learning_goals)&&e.learning_goals.length&&e.learning_goals.every(g=>pilotGoals.has(g)),id);
+ assert.ok(pilotFreshness.has(e.freshness_type)&&pilotPractice.has(e.practice_type)&&pilotStatus.has(e.classification_status),id);
+ assert.ok(Array.isArray(e.prerequisites),id);
+ if(e.difficulty_level>=9||e.audiences.includes('patient'))assert.equal(e.classification_status,'needs_review',id);
+ if(e.classification_status==='reviewed')assert.ok(e.reviewed_at,id);
+}
+for(const e of pilotTech)validatePilot(e,e.id);
+
+const pilotBlogIds=["aerini/ai-meeting-minutes","aerini/ai-patient-education","aerini/ai-slide-design","aerini/faq-ai-for-patients","aerini/history-word-ai","aerini/how-to-start-chatgpt","aerini/what-is-embedding","aerini/what-is-llm-fine-tuning-vs-rag","aerini/what-is-llm","aerini/what-is-prompt","ai-agents/agent-evaluation-medical","ai-history/llm-scaling-law","ai-tools-general/bolt-new-no-code-app","ai-tools-general/gamma-ai-presentation","ai-tools-general/ideogram-korean-text-image","clinical-research/meta-analysis-basics","context-engineering/context-compression","context-engineering/context-evaluation-methods","context-engineering/what-is-context-engineering","doctor-dev/git-for-doctors","doctor-dev/simple-rag-system","faq/claude-code-what-is-it","harness-engineering/eval-design","medical-data-science/reproducible-research","medical-data-science/survival-analysis-basics","orchestration/langgraph-intro","orchestration/orchestration-testing","orchestration/what-is-orchestration","prompt-engineering/zero-shot-vs-few-shot","regulations/korean-medical-law-ai"];
+const {load:loadPilotYaml}=await import('js-yaml');
+const pilotBlog=[];
+for(const row of csv){
+ const file=row.split(',')[0];
+ const raw=read('src/content/blog/'+file);
+ const front=raw.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/);
+ if(!front)continue;
+ const data=loadPilotYaml(front[1]);
+ if(data?.difficulty_level===undefined)continue;
+ const id=file.replace(/\.mdx?$/,'');
+ validatePilot(data,id);
+ if(id!=='aerini/history-word-ai')assert.equal(data.classification_status,'needs_review',id);
+ pilotBlog.push(id);
+ for(const pre of data.prerequisites)assert.ok(pre.startsWith('blog:')&&csv.some(r=>r.split(',')[0].replace(/\.mdx?$/,'')===pre.slice(5)),id+' prerequisite '+pre);
+}
+assert.deepEqual(pilotBlog.sort(),pilotBlogIds.sort(),'exact blog pilot set');
+assert.equal(pilotBlog.length,30);
+for(const e of pilotTech)for(const pre of e.prerequisites)assert.ok(pre.startsWith('tech:')&&ids.has(pre.slice(5)),e.id+' prerequisite '+pre);
+console.log(JSON.stringify({pilotBlog:pilotBlog.length,pilotTechnology:pilotTech.length,status:'pass'}));

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 8
+primary_audience: "developer"
+audiences: ["developer","researcher","physician"]
+learning_goals: ["verify","optimize"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:harness-engineering/eval-design"]
+classification_status: "needs_review"
 title: "오케스트레이션 테스팅 — 비결정론적 AI를 어떻게 테스트하는가"
 date: 2026-04-01
 category: orchestration

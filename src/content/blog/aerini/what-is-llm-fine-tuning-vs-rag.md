@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "learner"
+audiences: ["learner","developer","physician"]
+learning_goals: ["compare","understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-embedding"]
+classification_status: "needs_review"
 title: "RAG vs Fine-tuning — 언제 뭘 써야 하나요?"
 date: 2026-03-31
 category: aerini

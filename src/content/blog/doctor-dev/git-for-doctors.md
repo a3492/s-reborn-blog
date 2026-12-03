@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "physician"
+audiences: ["physician","developer","learner"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: []
+classification_status: "needs_review"
 title: "Git — 의사가 코드를 관리하는 법"
 date: 2026-03-31
 category: doctor-dev

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "professional"
+audiences: ["professional","educator","learner"]
+learning_goals: ["apply","compare"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "한글이 '닭발'이 됐다 — Ideogram으로 한국어 텍스트 이미지를 만들기까지"
 date: 2026-04-03
 category: "ai-tools-general"

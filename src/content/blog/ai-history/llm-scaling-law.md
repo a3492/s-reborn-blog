@@ -1,4 +1,12 @@
 ---
+difficulty_level: 9
+primary_audience: "researcher"
+audiences: ["researcher","developer","learner"]
+learning_goals: ["understand","compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-llm"]
+classification_status: "needs_review"
 title: "스케일링 법칙 — 모델을 크게 만들수록 왜 똑똑해지는가"
 date: 2026-03-31
 category: ai-history

@@ -117,6 +117,27 @@ async function openPage(page, url) {
 	if (!response?.ok()) throw new Error(`Page did not load: ${url} (${response?.status()})`);
 }
 
+
+async function checkPilotClassification(page,base,name) {
+  for(const [route,selector,expected] of [
+    ['/blog/','a[href="/blog/aerini/what-is-llm/"] [data-content-classification]','입문 L1–2'],
+    ['/blog/aerini/what-is-llm/','[data-content-classification]','입문 L1'],
+    ['/technology/','#ENG-001 [data-content-classification]','활용 L3–4'],
+    ['/en/technology/','#ENG-001 [data-content-classification]','Practical L3–4'],
+  ]) {
+    await openPage(page,base+route);
+    const item=page.locator(selector).first();
+    check(await item.count()===1,name+': pilot badge '+route);
+    if(!await item.count())continue;
+    check((await item.textContent()).includes(expected),name+': pilot level '+route);
+    const result=await item.locator('span').evaluateAll(nodes=>{
+      function luminance(rgb){const c=rgb.match(/[\d.]+/g).slice(0,3).map(Number).map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*c[0]+.7152*c[1]+.0722*c[2]}
+      return nodes.map(n=>{const s=getComputedStyle(n),a=luminance(s.color),b=luminance(s.backgroundColor);return {ratio:(Math.max(a,b)+.05)/(Math.min(a,b)+.05),fits:n.scrollWidth<=n.clientWidth+1}});
+    });
+    check(result.length>0&&result.every(x=>x.ratio>=4.5&&x.fits),name+': pilot badge contrast and overflow '+route);
+  }
+}
+
 async function checkTheme(page, preference, scheme, name) {
 	const state = await page.locator('html').evaluate((html) => ({
 		selected: html.dataset.themePreference,
@@ -1012,6 +1033,7 @@ async function run() {
 				await checkTopics(page, base, mobile, name, preference, scheme);
 				await checkKnowledgePortal(page, base, name, preference, scheme, mobile);
 				await checkPublications(page,base,name,preference,scheme);
+				await checkPilotClassification(page,base,name);
 
 				if (mobile) {
 					await openPage(page, base + articlePath);
