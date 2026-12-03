@@ -16,9 +16,10 @@ try {
 	await symlink(path.join(root, 'node_modules'), path.join(fixtureRoot, 'node_modules'), 'junction');
 
 	// A starter revised in the fixture must also appear in the independently ranked latest list.
+	// The published article already has updatedDate, so replace that key instead of inserting a second one.
 	const starterFile = path.join(fixtureRoot, 'src/content/blog/aerini/what-is-ai.md');
 	const starterSource = await readFile(starterFile, 'utf8');
-	await writeFile(starterFile, starterSource.replace(/^---\r?\n/, '---\nupdatedDate: "2099-04-01"\n'));
+	await writeFile(starterFile, replaceExistingUpdatedDate(starterSource, '2099-04-01'));
 
 	const samples = [
 		{ id: 'qa-date-revised', date: '2020-01-01', updatedDate: '2099-04-03' },
@@ -71,4 +72,16 @@ try {
 	console.log('Updated-date fixtures passed: home order and labels, starter overlap, KO/EN article dates, JSON-LD, sitemap, and RSS.');
 } finally {
 	await rm(fixtureRoot, { recursive: true, force: true });
+}
+
+function replaceExistingUpdatedDate(source, value) {
+	const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+	if (!match) throw new Error('starter article is missing frontmatter');
+	const line = `updatedDate: "${value}"`;
+	const frontmatter = /^updatedDate:/m.test(match[1])
+		? match[1].replace(/^updatedDate:.*$/m, line)
+		: `${line}\n${match[1]}`;
+	const keys = frontmatter.split(/\r?\n/).filter((row) => row.startsWith('updatedDate:'));
+	if (keys.length !== 1) throw new Error('starter article must contain exactly one updatedDate');
+	return source.replace(match[0], `---\n${frontmatter}\n---`);
 }
