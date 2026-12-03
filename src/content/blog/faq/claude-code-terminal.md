@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "learner"
+audiences: ["learner","developer","general"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: ["blog:faq/claude-code-what-is-it"]
+classification_status: "auto_classified"
 title: "터미널에서 Claude Code를 어떻게 쓰나요?"
 date: "2026-04-05"
 category: "faq"

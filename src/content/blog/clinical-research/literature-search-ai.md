@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "researcher"
+audiences: ["researcher","physician","learner"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "AI로 문헌 검색하기 — PubMed에서 Perplexity까지"
 date: 2026-03-31
 category: clinical-research

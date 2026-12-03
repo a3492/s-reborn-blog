@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:context-engineering/what-is-context-engineering"]
+classification_status: "needs_review"
 title: "컨텍스트 윈도우 전략 — 제한된 공간을 최대로 쓰는 법"
 date: 2026-03-30
 category: context-engineering

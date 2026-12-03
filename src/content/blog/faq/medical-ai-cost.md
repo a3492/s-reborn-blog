@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "clinic_manager"
+audiences: ["clinic_manager","physician","professional"]
+learning_goals: ["compare"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 AI는 비용이 얼마나 드나?"
 date: "2026-03-29"
 category: "faq"

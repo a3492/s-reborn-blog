@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","developer","learner"]
+learning_goals: ["implement"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:doctor-dev/python-basics-for-doctors"]
+classification_status: "needs_review"
 title: "Streamlit으로 의료 도구 만들기 — 코딩 없이 UI 구현"
 date: 2026-03-31
 category: doctor-dev

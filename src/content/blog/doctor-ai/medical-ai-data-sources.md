@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","researcher","clinic_manager"]
+learning_goals: ["understand","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 AI 학습용 데이터: 어디서 오고 어떻게 보호되나?"
 description: "의료 AI 학습 데이터의 출처와 개인정보 보호"
 date: 2026-03-29

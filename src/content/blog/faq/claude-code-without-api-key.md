@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "learner"
+audiences: ["learner","developer","general"]
+learning_goals: ["understand","compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:faq/claude-code-what-is-it"]
+classification_status: "auto_classified"
 title: "API 키 없이 Claude Code를 쓸 수 있나요?"
 date: "2026-04-05"
 category: "faq"

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","developer"]
+learning_goals: ["understand","compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "프롬프트 vs 컨텍스트 — 무엇이 다르고 왜 둘 다 필요한가"
 date: 2026-03-30
 category: context-engineering

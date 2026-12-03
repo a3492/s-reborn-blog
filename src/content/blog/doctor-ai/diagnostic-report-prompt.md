@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "AI로 작성하는 진단서(Diagnostic Report) 프롬프트"
 description: "정형화된 진단서를 AI로 빠르게 작성하기"
 date: 2026-03-29

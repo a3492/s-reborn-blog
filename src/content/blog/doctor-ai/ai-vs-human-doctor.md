@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","general"]
+learning_goals: ["understand","compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI와 인간의 차이: 의료 AI가 의사를 대체할 수 없는 이유"
 description: "AI와 의사의 역할 구분과 협력 방안"
 date: 2026-03-29

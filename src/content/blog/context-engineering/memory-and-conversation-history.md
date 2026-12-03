@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","physician","developer"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:context-engineering/what-is-context-engineering"]
+classification_status: "needs_review"
 title: "메모리와 대화 이력 — AI가 이전 대화를 기억하는 방법"
 date: 2026-03-30
 category: context-engineering

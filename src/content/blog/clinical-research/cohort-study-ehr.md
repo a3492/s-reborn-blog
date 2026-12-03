@@ -1,4 +1,12 @@
 ---
+difficulty_level: 7
+primary_audience: "researcher"
+audiences: ["researcher","physician","developer"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: []
+classification_status: "needs_review"
 title: "EMR 기반 코호트 연구 — 대규모 데이터로 빠르게 연구하는 법"
 date: 2026-03-31
 category: clinical-research

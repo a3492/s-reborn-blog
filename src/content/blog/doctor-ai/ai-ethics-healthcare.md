@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","educator"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI 윤리와 의료: 의료진이 알아야 할 4가지 윤리 문제"
 description: "의료 현장에서 AI 사용 시 마주치는 윤리 문제와 해결 방법"
 date: 2026-03-29

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "general"
+audiences: ["general","physician","professional"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "보건의료인이 아닌 사람도 의료 AI 쓸 수 있나?"
 date: "2026-03-29"
 category: "faq"

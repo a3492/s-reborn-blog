@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","researcher","medical_staff"]
+learning_goals: ["compare","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "정신과 AI 위험 평가: 자살·자해 위험 예측의 현재"
 date: 2026-03-29
 category: "ai-tools-medical"

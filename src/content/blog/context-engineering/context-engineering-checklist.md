@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","developer","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:context-engineering/what-is-context-engineering"]
+classification_status: "needs_review"
 title: "의료 AI 컨텍스트 설계 체크리스트 — 실전 20항목"
 date: 2026-03-30
 category: context-engineering

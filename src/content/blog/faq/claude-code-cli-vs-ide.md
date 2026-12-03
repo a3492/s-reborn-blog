@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","developer","general"]
+learning_goals: ["compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:faq/claude-code-what-is-it"]
+classification_status: "auto_classified"
 title: "CLI와 IDE 연동 중 어떤 방식이 더 좋을까요?"
 date: "2026-04-05"
 category: "faq"

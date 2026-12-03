@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","developer"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:context-engineering/what-is-context-engineering"]
+classification_status: "needs_review"
 title: "컨텍스트와 개인정보 보호 — 환자 데이터를 AI에 넣어도 되는가"
 date: 2026-03-30
 category: context-engineering

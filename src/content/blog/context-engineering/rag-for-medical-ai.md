@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-rag","blog:context-engineering/what-is-context-engineering"]
+classification_status: "needs_review"
 title: "RAG와 컨텍스트 — 외부 지식을 실시간으로 AI에 연결하는 법"
 date: 2026-03-30
 category: context-engineering

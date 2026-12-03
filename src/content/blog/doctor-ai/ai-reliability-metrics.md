@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","researcher","learner"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 AI 신뢰도 평가하기: 정확도, 민감도, 특이도"
 description: "의료 AI 성능을 제대로 평가하는 방법"
 date: 2026-03-29

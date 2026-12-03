@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","developer","professional"]
+learning_goals: ["compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:faq/claude-code-what-is-it"]
+classification_status: "auto_classified"
 title: "Claude Code, Codex, Cursor, GitHub Copilot — AI 코딩 도구 한눈에 비교"
 date: "2026-04-05"
 category: "faq"

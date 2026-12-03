@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["implement"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:aerini/what-is-embedding","blog:doctor-dev/python-basics-for-doctors"]
+classification_status: "needs_review"
 title: "벡터 DB 입문 — 의료 지식 검색 엔진 만들기"
 date: 2026-03-31
 category: doctor-dev

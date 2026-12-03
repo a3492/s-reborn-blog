@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","developer","professional"]
+learning_goals: ["compare","apply"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:faq/codex-what-is-it"]
+classification_status: "auto_classified"
 title: "Codex를 언제 쓰면 좋고 언제 쓰면 안 좋을까요?"
 date: "2026-04-05"
 category: "faq"

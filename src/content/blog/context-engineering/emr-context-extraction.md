@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","medical_staff"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:context-engineering/what-is-context-engineering"]
+classification_status: "needs_review"
 title: "EMR 데이터를 AI 컨텍스트로 변환하는 법"
 date: 2026-03-30
 category: context-engineering

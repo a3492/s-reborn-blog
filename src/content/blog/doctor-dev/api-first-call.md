@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","developer","learner"]
+learning_goals: ["implement"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:doctor-dev/python-basics-for-doctors"]
+classification_status: "needs_review"
 title: "Claude API 첫 호출 — 10줄 코드로 의료 AI 만들기"
 date: 2026-03-31
 category: doctor-dev

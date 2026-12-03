@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "general"
+audiences: ["general","learner","professional"]
+learning_goals: ["understand","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI 환각 검증 5가지"
 description: "AI의 거짓 정보 문제를 의료에서 실제로 대응하는 방법"
 date: 2026-03-29

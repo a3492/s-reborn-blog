@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["implement"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:doctor-dev/api-first-call"]
+classification_status: "needs_review"
 title: "Python으로 프롬프트 엔지니어링 — 반복 작업 자동화"
 date: 2026-03-31
 category: doctor-dev

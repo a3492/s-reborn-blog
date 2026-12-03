@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "감염병 진단: 발열 환자의 신속한 감별진단"
 description: "응급 상황에서 빠른 감별진단을 위한 AI 활용"
 date: 2026-03-29

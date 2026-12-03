@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","researcher"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "prompt"
+prerequisites: ["blog:context-engineering/what-is-context-engineering"]
+classification_status: "needs_review"
 title: "가이드라인 주입 전략 — 최신 근거를 AI에게 먹이는 법"
 date: 2026-03-30
 category: context-engineering

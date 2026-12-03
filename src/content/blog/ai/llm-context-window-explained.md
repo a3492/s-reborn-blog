@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","general"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-token"]
+classification_status: "needs_review"
 title: "LLM의 컨텍스트 윈도우, 의사처럼 이해하기"
 date: 2026-03-16
 category: ai

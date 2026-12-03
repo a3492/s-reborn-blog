@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","developer"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:ai-terminology/term-hallucination"]
+classification_status: "needs_review"
 title: "AI 환각(Hallucination)이란? 의료 AI가 거짓 정보를 만드는 이유"
 description: "AI가 존재하지 않는 정보를 마치 사실인 것처럼 말하는 현상 이해하기"
 date: 2026-03-29

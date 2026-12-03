@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","clinic_manager"]
+learning_goals: ["compare","apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "진료 기록용 음성 인식 AI 비교: Otter vs Clova vs Whisper"
 date: 2026-03-29
 category: "ai-tools-medical"

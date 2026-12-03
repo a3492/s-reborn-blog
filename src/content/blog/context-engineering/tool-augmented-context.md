@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["implement"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:context-engineering/what-is-context-engineering","blog:ai-agents/tool-use-function-calling"]
+classification_status: "needs_review"
 title: "도구 통합 컨텍스트 — 계산기·DB·검색을 AI에 연결하기"
 date: 2026-03-30
 category: context-engineering

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "AI로 작성하는 퇴원 계획(Discharge Plan) 프롬프트"
 description: "환자별 맞춤형 퇴원 계획서 자동 작성"
 date: 2026-03-29

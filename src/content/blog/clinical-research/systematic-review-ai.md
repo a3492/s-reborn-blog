@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "researcher"
+audiences: ["researcher","physician","learner"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: ["blog:clinical-research/literature-search-ai"]
+classification_status: "needs_review"
 title: "체계적 문헌고찰 AI 자동화 — 6개월 작업을 2주로 줄이는 법"
 date: 2026-03-31
 category: clinical-research

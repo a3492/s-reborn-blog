@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","researcher","developer"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:doctor-dev/python-basics-for-doctors"]
+classification_status: "needs_review"
 title: "Pandas로 임상 데이터 분석 — Excel을 Python으로 대체하는 법"
 date: 2026-03-31
 category: doctor-dev

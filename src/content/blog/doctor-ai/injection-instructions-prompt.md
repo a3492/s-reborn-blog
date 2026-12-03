@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "medical_staff"
+audiences: ["medical_staff","physician","learner"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "AI로 작성하는 주사 지시문(Injection Instructions) 프롬프트"
 description: "안전하고 명확한 주사 지시문을 AI로 작성하기"
 date: 2026-03-29

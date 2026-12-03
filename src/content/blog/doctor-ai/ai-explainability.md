@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","researcher","learner"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 AI의 '설명 가능성(Explainability)': AI가 왜 그런 진단을 내렸는가?"
 description: "블랙박스 AI의 판단 과정을 이해하는 방법"
 date: 2026-03-29

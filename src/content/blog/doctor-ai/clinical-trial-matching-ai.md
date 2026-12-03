@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","researcher","medical_staff"]
+learning_goals: ["understand"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "임상시험 매칭 AI: 환자에게 맞는 시험 찾기"
 description: "환자의 상태에 맞는 적절한 임상시험 추천"
 date: 2026-03-29

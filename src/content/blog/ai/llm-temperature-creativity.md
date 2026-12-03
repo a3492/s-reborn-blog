@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","developer","physician"]
+learning_goals: ["understand","apply"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-token"]
+classification_status: "needs_review"
 title: "Temperature와 Top-p — AI의 창의성을 조절하는 다이얼"
 date: 2026-03-07
 category: ai
