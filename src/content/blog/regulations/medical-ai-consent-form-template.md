@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","medical_staff","clinic_manager"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:aerini/ai-consent-form"]
+classification_status: "needs_review"
 title: "의료 AI 동의서: 어떻게 만들어야 하나?"
 date: 2026-03-29
 category: "regulations"

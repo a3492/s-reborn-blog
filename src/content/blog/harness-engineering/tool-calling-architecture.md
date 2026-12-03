@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","implement"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:ai-agents/tool-use-function-calling"]
+classification_status: "needs_review"
 title: "툴 호출 설계 — AI에게 올바른 도구를 쥐여주는 법"
 date: 2026-04-01
 category: harness-engineering

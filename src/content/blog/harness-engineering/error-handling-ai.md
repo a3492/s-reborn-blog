@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:harness-engineering/what-is-harness-engineering"]
+classification_status: "needs_review"
 title: "AI 오류 처리 — 모델이 틀렸을 때 시스템이 해야 할 일"
 date: 2026-04-01
 category: harness-engineering

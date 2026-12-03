@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-vector-db"]
+classification_status: "needs_review"
 title: "벡터 데이터베이스 — 의미를 검색하는 새로운 DB"
 date: 2026-04-01
 category: rag-finetuning

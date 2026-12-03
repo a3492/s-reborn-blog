@@ -1,4 +1,12 @@
 ---
+difficulty_level: 8
+primary_audience: "researcher"
+audiences: ["researcher","physician","developer"]
+learning_goals: ["implement","verify"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:medical-data-science/logistic-regression-medical"]
+classification_status: "needs_review"
 title: "임상 예측 모델 만들기 — AUROC 0.8이 의미하는 것"
 date: 2026-03-31
 category: medical-data-science

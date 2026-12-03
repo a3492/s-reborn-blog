@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","general"]
+learning_goals: ["understand","compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "AI가 환자 진료를 완전히 대체할 수 있을까?"
 date: "2026-03-29"
 category: "faq"

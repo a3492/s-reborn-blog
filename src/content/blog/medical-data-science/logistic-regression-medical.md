@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "researcher"
+audiences: ["researcher","physician","learner"]
+learning_goals: ["implement","verify"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: []
+classification_status: "needs_review"
 title: "로지스틱 회귀 — 입원 예측 모델 만드는 법"
 date: 2026-03-31
 category: medical-data-science

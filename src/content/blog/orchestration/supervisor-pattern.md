@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "슈퍼바이저 패턴 — 관리자 AI가 팀을 지휘하는 구조"
 date: 2026-04-01
 category: orchestration

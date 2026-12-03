@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:ai-agents/multi-agent-system"]
+classification_status: "needs_review"
 title: "에이전트 간 통신 — AI들이 서로 어떻게 정보를 주고받는가"
 date: 2026-04-01
 category: orchestration

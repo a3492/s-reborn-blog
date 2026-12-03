@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["implement","apply"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:harness-engineering/output-parsing-patterns"]
+classification_status: "needs_review"
 title: "응답 스키마 설계 — AI 출력을 예측 가능한 형태로 만드는 법"
 date: 2026-04-02
 category: harness-engineering

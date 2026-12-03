@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","developer"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-hallucination"]
+classification_status: "needs_review"
 title: "환각 억제 프롬프트 — AI가 없는 정보를 지어내지 않게 하는 법"
 date: 2026-03-31
 category: prompt-engineering

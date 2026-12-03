@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","verify"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "오케스트레이션 보안 — AI가 많아질수록 공격 표면도 커진다"
 date: 2026-04-01
 category: orchestration

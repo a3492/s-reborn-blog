@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:harness-engineering/what-is-harness-engineering"]
+classification_status: "needs_review"
 title: "LLM 공급자 추상화 — OpenAI가 내려가도 시스템은 살아야 한다"
 date: 2026-04-02
 category: harness-engineering

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","developer","learner"]
+learning_goals: ["compare","apply"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-rag","blog:aerini/what-is-fine-tuning"]
+classification_status: "needs_review"
 title: "RAG vs 파인튜닝 — 의사가 선택해야 한다면"
 date: 2026-04-01
 category: rag-finetuning

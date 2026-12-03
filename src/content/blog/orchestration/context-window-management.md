@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","apply"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-context-window","blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "컨텍스트 윈도우 관리 — AI가 앞에서 한 말을 잊는 이유"
 date: 2026-04-01
 category: orchestration

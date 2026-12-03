@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","researcher","developer"]
+learning_goals: ["understand"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "EMR 데이터 이해하기 — 구조화·비구조화 데이터의 차이"
 date: 2026-03-31
 category: medical-data-science

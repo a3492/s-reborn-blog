@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "general"
+audiences: ["general","learner","developer"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: "왜 이름이 '하네스'인가 — 마차 제어에서 AI 제어까지"
 date: 2026-04-01
 category: harness-engineering

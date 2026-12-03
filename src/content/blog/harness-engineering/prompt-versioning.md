@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:harness-engineering/what-is-harness-engineering"]
+classification_status: "needs_review"
 title: "프롬프트 버전 관리 — 프롬프트 한 줄이 바뀌면 전체 시스템이 바뀐다"
 date: 2026-04-02
 category: harness-engineering

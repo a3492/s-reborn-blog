@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "physician"
+audiences: ["physician","researcher","developer"]
+learning_goals: ["verify","optimize"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:prompt-engineering/zero-shot-vs-few-shot"]
+classification_status: "needs_review"
 title: "프롬프트 테스트와 평가 — 좋은 프롬프트를 과학적으로 검증하는 법"
 date: 2026-03-31
 category: prompt-engineering

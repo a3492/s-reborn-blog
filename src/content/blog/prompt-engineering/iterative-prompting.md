@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","medical_staff"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "반복 개선 프롬프팅 — 첫 답변을 더 좋게 만드는 5가지 방법"
 date: 2026-03-31
 category: prompt-engineering

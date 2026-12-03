@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["verify","solve"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "오케스트레이션 디버깅 — AI 여러 개가 엉켰을 때 범인을 찾는 법"
 date: 2026-04-01
 category: orchestration

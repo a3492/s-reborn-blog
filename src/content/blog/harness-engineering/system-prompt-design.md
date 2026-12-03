@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-system-prompt"]
+classification_status: "needs_review"
 title: "시스템 프롬프트 설계 — 하네스의 가장 중요한 고삐"
 date: 2026-04-01
 category: harness-engineering

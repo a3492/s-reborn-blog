@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","implement"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:orchestration/what-is-orchestration"]
+classification_status: "needs_review"
 title: "상태 관리 — 10단계 워크플로우가 3단계에서 멈췄을 때"
 date: 2026-04-01
 category: orchestration

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "clinic_manager"
+audiences: ["clinic_manager","physician","professional"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:regulations/korean-medical-law-ai"]
+classification_status: "needs_review"
 title: "병원 AI 도입 시 준비해야 할 법적 체크리스트"
 date: "2026-03-29"
 draft: false

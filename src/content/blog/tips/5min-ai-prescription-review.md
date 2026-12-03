@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:doctor-ai/prescription-review-prompt"]
+classification_status: "needs_review"
 title: "5분 안에: 진료 후 처방약 AI로 검토하기"
 date: 2026-03-29
 category: tips

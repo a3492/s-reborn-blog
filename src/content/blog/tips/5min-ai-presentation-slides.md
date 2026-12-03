@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "educator"
+audiences: ["educator","physician","researcher"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/ai-slide-design"]
+classification_status: "needs_review"
 title: "5분 안에: 학술 발표 슬라이드 개요 AI로 만들기"
 date: 2026-03-29
 category: tips

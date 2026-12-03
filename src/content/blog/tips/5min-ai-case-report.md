@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "researcher"
+audiences: ["researcher","physician","learner"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:clinical-research/ai-paper-writing"]
+classification_status: "needs_review"
 title: "5분 안에: 증례보고서를 AI로 작성하기"
 date: 2026-03-29
 category: tips

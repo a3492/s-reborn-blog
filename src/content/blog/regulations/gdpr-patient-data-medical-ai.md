@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","professional"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:faq/medical-ai-gdpr-compliance"]
+classification_status: "needs_review"
 title: "개인정보보호법과 의료 AI: 환자 데이터 활용의 법적 경계"
 date: "2026-03-29"
 draft: false

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","physician","developer"]
+learning_goals: ["understand","compare"]
+freshness_type: "evergreen"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-llm"]
+classification_status: "needs_review"
 title: "파인튜닝이란 무엇인가 — AI에게 새로운 직업을 가르치기"
 date: 2026-04-01
 category: rag-finetuning

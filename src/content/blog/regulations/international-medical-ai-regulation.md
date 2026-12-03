@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "physician"
+audiences: ["physician","researcher","clinic_manager"]
+learning_goals: ["understand","compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:regulations/korean-medical-law-ai"]
+classification_status: "needs_review"
 title: "해외 규제 동향: FDA, EU AI Act, MDSAP"
 date: "2026-03-29"
 draft: false

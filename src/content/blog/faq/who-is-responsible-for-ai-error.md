@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","learner"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: ["blog:regulations/korean-medical-law-ai"]
+classification_status: "needs_review"
 title: "AI가 진단을 틀렸을 때 책임은 누구 것인가?"
 date: "2026-03-29"
 category: "faq"

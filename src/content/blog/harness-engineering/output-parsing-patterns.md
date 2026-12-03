@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["implement","apply"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:harness-engineering/what-is-harness-engineering"]
+classification_status: "needs_review"
 title: "출력 파싱 — AI 응답을 코드가 읽을 수 있게 만드는 기술"
 date: 2026-04-01
 category: harness-engineering

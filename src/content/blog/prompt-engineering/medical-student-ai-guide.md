@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","educator","physician"]
+learning_goals: ["apply"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "의대생이 AI를 공부에 쓰는 5가지 방법 — 암기 말고 이해에 써라"
 date: 2026-03-31
 category: prompt-engineering

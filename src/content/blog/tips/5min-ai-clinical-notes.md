@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","medical_staff","learner"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: ["blog:aerini/chatgpt-for-clinical-notes"]
+classification_status: "needs_review"
 title: "5분 안에: 진료기록을 AI로 자동 정리하기"
 date: 2026-03-29
 category: tips

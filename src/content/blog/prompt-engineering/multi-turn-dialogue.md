@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","medical_staff"]
+learning_goals: ["apply","solve"]
+freshness_type: "evergreen"
+practice_type: "prompt"
+prerequisites: ["blog:aerini/what-is-prompt"]
+classification_status: "needs_review"
 title: "멀티턴 대화 설계 — 긴 케이스 논의를 이어가는 법"
 date: 2026-03-31
 category: prompt-engineering

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","developer","professional"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "project"
+prerequisites: ["blog:mini-academy-hermes-agent-lecture-2026"]
+classification_status: "auto_classified"
 title: "Hermes Agent 참가자 실습 가이드 — 도위의 AI 미니 아카데미"
 description: "노트북·모델 계정 준비부터 Hermes 설치, 가상 CSV 분석, 메모리와 스킬 재사용까지 따라 하는 현장 실습 자료."
 date: 2026-11-02
