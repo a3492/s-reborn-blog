@@ -1,0 +1,71 @@
+{
+  "title": "NotebookLM이 Gemini Notebook으로 이름이 바뀌었습니다 — Gemini 앱에 흡수된 것은 아닙니다",
+  "description": "Google의 2026년 7월 16일 공식 발표를 기준으로 명칭·주소, 노트북 동기화, 두 제품의 역할과 기존 이용자에게 필요한 조치를 정리합니다.",
+  "date": "2026-12-03",
+  "officialDate": "2026-07-16",
+  "tool": "Gemini Notebook",
+  "tool_former_names": [
+    "NotebookLM"
+  ],
+  "change_types": [
+    "명칭",
+    "인터페이스",
+    "기능추가"
+  ],
+  "before": [
+    "NotebookLM은 지정한 자료를 중심으로 조사하고 학습하는 별도 서비스였습니다. 기존 웹 주소는 notebooklm.google.com, 도움말 경로는 support.google.com/notebooklm이었습니다.",
+    "2026년 1월 27일 Workspace 공식 공지는 NotebookLM 노트북을 Gemini 앱의 소스로 추가하는 기능을 Workspace 사용자에게 확대한다고 안내했습니다. 적용은 1월 20일부터 시작됐습니다. [6]",
+    "2026년 4월 8일 Google은 Gemini 앱 안의 Notebooks를 발표했습니다. 한 앱에서 추가한 소스가 다른 앱에도 동기화되는 구조입니다. 명칭 변경보다 앞선 연동입니다. [5]"
+  ],
+  "after": [
+    "2026년 7월 16일 Google은 NotebookLM의 명칭을 Gemini Notebook으로 변경한다고 발표했습니다. 연구 중심의 독립 제품이라는 성격은 유지됩니다. 새 이름과 로고는 수주에 걸쳐 순차 반영되며 기존 공유 노트북 및 링크는 자동으로 연결된다고 안내했습니다. 모바일 사용자는 앱 업데이트가 필요할 수 있습니다. [1, 2]",
+    "새 웹 주소는 notebook.google.com이며 새 도움말 경로는 support.google.com/gemininotebook입니다. 2026-12-03 15:36(KST)에 확인했을 때 notebooklm.google.com은 notebook.google.com으로, support.google.com/notebooklm은 support.google.com/gemininotebook으로 각각 HTTP 301 이동했습니다. [2–4]",
+    "Google 도움말에 따르면 Gemini Notebook 채팅은 노트북 소스에 근거하고, Gemini 앱은 동일한 자료와 함께 웹 검색 등 다른 도구도 활용할 수 있습니다. Audio Overview, Video Overview, 인포그래픽, 슬라이드 덱 같은 Gemini Notebook Studio 산출물은 해당 Studio에서 생성합니다. [4, 5]",
+    "같은 날 Google은 소스에 근거한 코드 작성과 실행을 지원하는 보안 클라우드 컴퓨터 기능도 발표했습니다. 발표 당시 Google AI Ultra 이용자 및 AI Ultra Access·AI Expanded Access를 사용하는 일부 Workspace 비즈니스 고객부터 적용을 시작했습니다. 현재 모든 계정에서 같은 기능이 제공된다는 뜻은 아닙니다. [1]"
+  ],
+  "impact": [
+    "명칭 변경만으로 기존 노트북을 새로 만들 필요는 없습니다. 기존 공유 링크는 Google의 자동 연결 안내에 따라 계속 사용할 수 있으며 모바일에서는 필요 시 앱을 업데이트합니다. [2]",
+    "자료를 올리고 질문한 뒤 인용의 원문 위치를 대조하는 학습 흐름은 유효합니다. 화면과 메뉴 이름은 이전 안내와 다를 수 있으며 소스 기반 답변도 원문 확인이 필요합니다.",
+    "노트북 자료에 집중한 검토와 Studio 산출물 생성은 Gemini Notebook에서, 일반 검색과 여러 도구를 함께 쓰는 작업은 Gemini 앱에서 진행할 수 있습니다. 공유 및 동기화 범위는 공식 도움말을 확인하세요. [4, 5]"
+  ],
+  "official_sources": [
+    {
+      "title": "Google — NotebookLM is now Gemini Notebook",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/",
+      "publishedAt": "2026-07-16"
+    },
+    {
+      "title": "Google Workspace Updates — NotebookLM is now Gemini Notebook",
+      "url": "https://workspaceupdates.googleblog.com/2026/07/notebooklm-now-gemini-notebook.html",
+      "publishedAt": "2026-07-16"
+    },
+    {
+      "title": "Google Workspace — Gemini Notebook product page",
+      "url": "https://workspace.google.com/products/gemini-notebook/",
+      "publishedAt": null
+    },
+    {
+      "title": "Gemini Notebook Help — Notebooks in Gemini Apps",
+      "url": "https://support.google.com/gemininotebook/answer/17003757",
+      "publishedAt": null
+    },
+    {
+      "title": "Google — Try notebooks in Gemini to easily keep track of projects",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/notebooks-gemini-notebooklm/",
+      "publishedAt": "2026-04-08"
+    },
+    {
+      "title": "Google Workspace Updates — Take your notebooks further by adding NotebookLM as a source in the Gemini app",
+      "url": "https://workspaceupdates.googleblog.com/2026/01/take-notebooks-further-notebooklm-gemini.html",
+      "publishedAt": "2026-01-27"
+    }
+  ],
+  "visual": [
+    "gemini-notebook-rename",
+    "gemini-notebook-sync"
+  ],
+  "related_post_ids": [
+    "ai-tools-general/notebooklm-source-grounded-notes"
+  ],
+  "draft": false
+}

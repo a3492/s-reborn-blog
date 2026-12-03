@@ -1,0 +1,44 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import UpdateFigure from '../../components/UpdateFigure.astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+export async function getStaticPaths(){
+  const entries=await getCollection('updates',({data})=>!data.draft);
+  return entries.map(entry=>({params:{slug:entry.id},props:{entry}}));
+}
+interface Props {entry:CollectionEntry<'updates'>}
+const {entry}=Astro.props;
+const d=entry.data;
+const posts=await getCollection('blog',({data})=>!data.draft);
+const related=d.related_post_ids.flatMap(id=>posts.filter(post=>post.id===id));
+const canonical=new URL(Astro.url.pathname,Astro.site).href;
+const schema={'@context':'https://schema.org','@type':'Article',headline:d.title,description:d.description,inLanguage:'ko',url:canonical,mainEntityOfPage:{'@type':'WebPage','@id':canonical},datePublished:d.date,dateModified:d.updatedDate??d.date,citation:d.official_sources.map(s=>s.url)};
+---
+<Layout title={d.title} description={d.description}>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema).replaceAll('<','\\u003c')}></script>
+<article class="update-article" data-update-article>
+  <p><a href="/blog/">AI LAB</a> / <a href="/updates/">도구 변동사항</a></p>
+  <header>
+    <p class="update-meta">공식 발표 <time datetime={d.officialDate}>{d.officialDate}</time> · 게시 <time datetime={d.date}>{d.date}</time>{d.updatedDate && <> · 개정 <time datetime={d.updatedDate}>{d.updatedDate}</time></>}</p>
+    <h1>{d.title}</h1>
+    <p class="update-meta">{d.tool} · {d.change_types.join(' · ')}</p>
+    <p>{d.description}</p>
+  </header>
+  <section><h2>변경 전</h2>{d.before.map(text=><p>{text}</p>)}</section>
+  <section><h2>변경 후</h2>{d.after.map(text=><p>{text}</p>)}{d.visual.map(kind=><UpdateFigure kind={kind}/>)}</section>
+  <section><h2>기존 이용자에게 달라지는 점</h2>{d.impact.map(text=><p>{text}</p>)}</section>
+  <section><h2>관련 기존 글</h2><ul>{related.map(p=><li><a href={`/blog/${p.id}/`}>{p.data.title}</a></li>)}</ul></section>
+  <section><h2>공식 출처</h2><ol>{d.official_sources.map(s=><li><a href={s.url}>{s.title}</a> <span class="update-meta">{s.publishedAt ?? '게시일 미표기'}</span></li>)}</ol></section>
+</article>
+</Layout>
+<style>
+.update-article{max-width:48rem;margin:auto;padding:1rem;background:var(--site-bg);color:var(--site-text);overflow-wrap:anywhere}
+.update-article h1{font-size:clamp(1.45rem,4vw,2rem);line-height:1.4;margin:.6rem 0}
+.update-article h2{font-size:1.2rem;margin:1.4rem 0 .5rem}
+.update-article p,.update-article li{line-height:1.75}
+.update-article p{margin:.5rem 0}
+.update-article a{color:var(--site-mint-text);text-decoration:underline;text-underline-offset:.18em}
+.update-article a:focus-visible{outline:2px solid var(--site-mint-text);outline-offset:3px}
+.update-meta{color:var(--site-text-secondary);font-size:.85rem}
+.update-article section{border-top:1px solid var(--site-border);margin-top:1rem}
+</style>

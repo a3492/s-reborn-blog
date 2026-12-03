@@ -86,6 +86,9 @@ export function buildCrumbs(
 	} else if (academy || lecture) {
 		sectionId = 'lectures';
 		childId = academy ?? lecture?.[1];
+	} else if (path.startsWith('/updates/')) {
+		sectionId = 'research';
+		childId = 'tool-updates';
 	} else if (path.startsWith('/technology/')) {
 		sectionId = 'research';
 		childId = 'technology';
@@ -109,7 +112,7 @@ export function buildCrumbs(
 	else if (hideDefault) items.push({ ...pillar, id: 'lectures-home' });
 
 	const childPath = child && normalizePath(toKoreanPath(new URL(child.href, ORIGIN).pathname));
-	if (pageTitle && (post || (lecture && !watched && childPath !== path))) {
+	if (pageTitle && (post || (lecture && !watched && childPath !== path) || (path.startsWith('/updates/') && childPath !== path))) {
 		items.push({ id: 'current-page', label: pageTitle, href: normalizePath(pathname) });
 	}
 

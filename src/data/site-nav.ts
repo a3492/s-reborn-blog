@@ -86,6 +86,7 @@ export const SITE_NAV: NavItem[] = [
 		children: [
 			{ id: 'technology', label: 'AI 기술 백과', labelEn: 'AI Technology Encyclopedia', href: '/technology/', group: '목적별 탐색', groupEn: 'Browse by purpose' },
 			{ id: 'news', label: 'AI 뉴스', labelEn: 'AI News', href: '/technology/#news', group: '목적별 탐색', groupEn: 'Browse by purpose' },
+			{ id: 'tool-updates', label: '도구 변동사항', labelEn: 'Tool updates (KO)', href: '/updates/', group: '목적별 탐색', groupEn: 'Browse by purpose' },
 			{ id: 'research-practice', label: '연구·실험', labelEn: 'Research & experiments', href: '/technology/#research', group: '목적별 탐색', groupEn: 'Browse by purpose' },
 			{ id: 'application', label: '실전 활용', labelEn: 'Practical use', href: '/technology/#practice', group: '목적별 탐색', groupEn: 'Browse by purpose' },
 			{ id: 'columns', label: 'AI 칼럼', labelEn: 'AI Columns', href: '/technology/#columns', group: '목적별 탐색', groupEn: 'Browse by purpose' },

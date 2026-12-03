@@ -1,0 +1,48 @@
+---
+interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' }
+const {kind}=Astro.props;
+---
+{kind==='gemini-notebook-rename' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="NotebookLM에서 Gemini Notebook으로 이름과 주소가 변경됐으나 독립 제품은 유지된다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="78" rx="8"/>
+<text class="editorial-note" x="26" y="33" font-size="14">변경 전</text>
+<text x="26" y="56" font-size="19">NotebookLM</text>
+<text x="26" y="76" font-size="15">notebooklm.google.com</text>
+<path class="editorial-accent" d="M210 94v38m-8-8 8 8 8-8"/>
+<text class="editorial-note" x="225" y="116" font-size="13">명칭 변경 · 연결 유지</text>
+<rect class="editorial-box" x="12" y="140" width="396" height="78" rx="8"/>
+<text class="editorial-note" x="26" y="161" font-size="14">변경 후</text>
+<text x="26" y="184" font-size="19">Gemini Notebook</text>
+<text x="26" y="204" font-size="15">notebook.google.com</text>
+</svg>
+<figcaption>직접 제작한 개념도. 기존 공유 링크의 자동 연결은 Google 발표 기준이며, 독립 연구 제품이라는 성격은 유지됩니다.</figcaption>
+</figure> : <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 306" role="img" aria-label="Gemini Notebook과 Gemini 앱은 소스를 동기화하지만 각각의 응답 근거와 Studio 산출물 기능은 다르다.">
+<rect class="editorial-box" x="30" y="10" width="360" height="53" rx="8"/>
+<text x="210" y="32" text-anchor="middle" font-size="17">동기화되는 노트북 소스</text>
+<text class="editorial-note" x="210" y="50" text-anchor="middle" font-size="13">문서 · 파일 · 지정 자료</text>
+<path class="editorial-accent" d="M105 64v30m-5-7 5 7 5-7m-5-16-5 7m5-7 5 7 M315 64v30m-5-7 5 7 5-7m-5-16-5 7m5-7 5 7"/>
+<rect class="editorial-box" x="8" y="100" width="196" height="194" rx="8"/>
+<rect class="editorial-box" x="216" y="100" width="196" height="194" rx="8"/>
+<text x="106" y="125" text-anchor="middle" font-size="16">Gemini Notebook</text>
+<text x="314" y="125" text-anchor="middle" font-size="16">Gemini 앱</text>
+<path class="editorial-rule" d="M22 138h168 M230 138h168"/>
+<text x="106" y="159" text-anchor="middle" font-size="15">노트북 소스</text><text x="106" y="179" text-anchor="middle" font-size="15">기반 답변</text>
+<text x="314" y="159" text-anchor="middle" font-size="15">노트북 소스 +</text><text x="314" y="179" text-anchor="middle" font-size="15">웹 검색 · 다른 도구</text>
+<path class="editorial-rule" d="M22 190h168 M230 190h168"/>
+<text class="editorial-note" x="106" y="213" text-anchor="middle" font-size="14">Studio 산출물</text>
+<text x="106" y="236" text-anchor="middle" font-size="14">Audio · Video Overview</text><text x="106" y="256" text-anchor="middle" font-size="14">인포그래픽 · 슬라이드</text>
+<text class="editorial-note" x="314" y="213" text-anchor="middle" font-size="14">프로젝트 · 대화</text><text x="314" y="236" text-anchor="middle" font-size="14">Notebook Studio</text><text x="314" y="256" text-anchor="middle" font-size="14">산출물 생성은 별도</text>
+</svg>
+<figcaption>직접 제작한 개념도. 소스의 동기화는 두 제품의 모든 기능이 같다는 뜻이 아닙니다. 제공 범위는 공식 도움말을 확인하세요.</figcaption>
+</figure>}
+<style>
+.editorial-figure{--figure-accent:var(--site-mint-text);margin:1.25rem 0;padding:.65rem 0;border-block:1px solid var(--site-border);color:var(--site-text);background:var(--site-bg)}
+.editorial-figure svg{display:block;width:100%;max-width:32rem;height:auto;font:inherit;fill:currentColor}
+.editorial-box{fill:var(--site-surface);stroke:var(--site-border);stroke-width:1.5}
+.editorial-rule{stroke:currentColor;opacity:.38;fill:none}
+.editorial-accent{stroke:var(--figure-accent);stroke-width:2;fill:none}
+.editorial-note,figcaption{color:var(--site-text-secondary)}
+text.editorial-note{fill:currentColor}
+figcaption{margin:.55rem 0 0;font-size:.875rem;text-align:start}
+</style>

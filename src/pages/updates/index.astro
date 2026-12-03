@@ -1,0 +1,24 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+const updates=(await getCollection('updates',({data})=>!data.draft)).sort((a,b)=>b.data.officialDate.localeCompare(a.data.officialDate)||b.data.date.localeCompare(a.data.date));
+---
+<Layout title="도구 변동사항" description="AI 도구의 명칭·화면·기능·종료 변동사항을 공식 발표와 기존 사용법에 연결해 정리합니다.">
+<section class="updates-list" data-updates-list>
+  <p><a href="/blog/">AI LAB</a> / 도구 변동사항</p>
+  <h1>도구 변동사항</h1>
+  <p>기존 사용법은 기록으로 남기고, 변경된 사실과 독자에게 필요한 조치를 공식 자료로 확인합니다.</p>
+  <p class="count">{updates.length}개 기록 · 공식 발표일순</p>
+  <ul>{updates.map(({id,data})=><li><p class="meta"><time datetime={data.officialDate}>{data.officialDate}</time> · {data.tool} · {data.change_types.join(' · ')}</p><h2><a href={`/updates/${id}/`}>{data.title}</a></h2><p>{data.description}</p></li>)}</ul>
+</section>
+</Layout>
+<style>
+.updates-list{max-width:52rem;margin:auto;padding:1rem;color:var(--site-text);background:var(--site-bg);overflow-wrap:anywhere}
+.updates-list a{color:var(--site-mint-text);text-decoration:underline;text-underline-offset:.15em}
+.updates-list h1{margin:.5rem 0;font-size:clamp(1.5rem,4vw,2rem)}
+.updates-list h2{font-size:1.1rem;margin:.35rem 0}
+.updates-list p{margin:.3rem 0}
+.updates-list ul{list-style:none;padding:0}
+.updates-list li{border-top:1px solid var(--site-border);padding:.85rem 0}
+.count,.meta{font-size:.85rem;color:var(--site-text-secondary)}
+</style>

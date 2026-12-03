@@ -28,7 +28,7 @@ const { title, description, image, siteTitle = SITE_TITLE, ogType: ogTypeProp, n
 
 const pathNorm = Astro.url.pathname.replace(/\/$/, '') || '/';
 const afterBlog = koPath.startsWith('/blog/') ? koPath.slice(6) : '';
-const inferredOgType = !afterBlog.startsWith('topics/') && afterBlog.includes('/') ? 'article' : 'website';
+const inferredOgType = ((!afterBlog.startsWith('topics/') && afterBlog.includes('/')) || /^\/updates\/[^/]+$/.test(pathNorm)) ? 'article' : 'website';
 const ogType = ogTypeProp ?? inferredOgType;
 
 const ogImage = image
