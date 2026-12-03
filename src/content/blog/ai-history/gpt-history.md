@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "general"
+audiences: ["general","learner","researcher"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: "GPT-1에서 GPT-4까지 — OpenAI는 어떻게 세계를 바꿨나"
 date: 2026-03-31
 category: ai-history

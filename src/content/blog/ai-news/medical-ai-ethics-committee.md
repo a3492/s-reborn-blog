@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","educator"]
+learning_goals: ["understand","apply"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 AI 윤리 위원회: 왜 필요하고 어떻게 운영하나"
 date: 2026-03-29
 category: "ai-news"

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "medical_staff"
+audiences: ["medical_staff","physician","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "FDA 발표가 나자마자 알아야 할 때 — Grok으로 실시간 의료 뉴스를 탐색한 경험"
 date: 2026-04-05
 category: "ai-tools-general"

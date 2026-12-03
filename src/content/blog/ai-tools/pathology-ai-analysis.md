@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","researcher","medical_staff"]
+learning_goals: ["understand","compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "병리과 AI 분석: 디지털 병리의 현재와 미래"
 date: 2026-03-29
 category: "ai-tools-medical"

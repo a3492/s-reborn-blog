@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","researcher"]
+learning_goals: ["understand","verify"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "한국 의료 AI 규제 샌드박스: 현황과 과제"
 date: 2026-03-29
 category: "ai-news"

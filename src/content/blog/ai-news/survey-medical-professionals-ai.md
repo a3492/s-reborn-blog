@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","clinic_manager"]
+learning_goals: ["understand"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료진 AI 사용 실태 조사 2026: 76%가 찬성, 실제 사용률은 31%"
 date: "2026-03-29"
 category: "ai-news"

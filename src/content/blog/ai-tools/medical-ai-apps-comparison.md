@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","learner"]
+learning_goals: ["compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 전문 AI 앱 5종 비교: Glass Health부터 Ada Health까지"
 date: 2026-03-29
 category: "ai-tools-medical"

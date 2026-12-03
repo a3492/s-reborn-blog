@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","medical_staff"]
+learning_goals: ["understand","verify"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 AI 데이터 유출: 최근 사례와 대응"
 date: 2026-03-29
 category: "ai-news"

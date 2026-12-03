@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "general"
+audiences: ["general","learner","researcher"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: "퍼셉트론의 꿈과 첫 번째 AI 겨울 — Minsky의 비판이 AI를 멈춘 이유"
 date: 2026-03-31
 category: ai-history

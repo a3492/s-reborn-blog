@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","researcher","learner"]
+learning_goals: ["compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "GPT-4o의 의료 성능: 2026년 최신 벤치마크 정리"
 date: 2026-03-29
 category: ai-news

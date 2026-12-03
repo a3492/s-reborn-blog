@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "researcher"
+audiences: ["researcher","learner","professional"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "auto_classified"
 title: "Perplexity로 논문 출처 찾기 — 각주에서 원문까지 확인하는 순서"
 date: 2026-04-09
 updatedDate: 2026-11-22

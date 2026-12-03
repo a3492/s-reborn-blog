@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "physician"
+audiences: ["physician","medical_staff","clinic_manager"]
+learning_goals: ["compare","apply"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 문서 관리 AI: 차트 정리에서 청구까지"
 date: 2026-03-29
 category: "ai-tools-medical"

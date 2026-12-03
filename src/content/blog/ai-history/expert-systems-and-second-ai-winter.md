@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","researcher"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "전문가 시스템의 부상과 몰락 — 두 번째 AI 겨울까지"
 date: 2026-03-31
 category: ai-history

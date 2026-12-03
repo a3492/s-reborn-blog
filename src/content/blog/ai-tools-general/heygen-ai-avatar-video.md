@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "professional"
+audiences: ["professional","learner","educator"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "auto_classified"
 title: "대본만 던졌는데 아바타가 먼저 말했다 — HeyGen으로 '첫 영상' 만드는 밤"
 date: 2026-04-04
 category: "ai-tools-general"

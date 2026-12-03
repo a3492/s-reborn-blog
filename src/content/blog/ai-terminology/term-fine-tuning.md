@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","researcher","physician"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-fine-tuning"]
+classification_status: "auto_classified"
 title: "파인튜닝(Fine-tuning) — '미세조정'이라는 이름의 정확성"
 date: 2026-03-31
 category: ai-terminology

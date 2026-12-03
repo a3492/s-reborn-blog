@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","physician","professional"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "한국 AI 개발의 역사 — ETRI에서 뷰노·루닛까지"
 date: 2026-03-31
 category: ai-history

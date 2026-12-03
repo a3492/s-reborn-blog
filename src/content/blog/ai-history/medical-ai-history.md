@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","researcher"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 AI 60년사 — MYCIN에서 ChatGPT까지"
 date: 2026-03-31
 category: ai-history

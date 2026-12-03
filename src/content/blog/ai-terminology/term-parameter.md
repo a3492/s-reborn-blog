@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","developer","researcher"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: "파라미터(Parameter) — 175B 파라미터는 무엇을 세는 숫자인가"
 date: 2026-03-31
 category: ai-terminology

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 5
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["compare","understand"]
+freshness_type: "evergreen"
+practice_type: "coding"
+prerequisites: ["blog:ai-agents/what-is-ai-agent"]
+classification_status: "needs_review"
 title: "에이전트 계획 패턴 — ReAct, CoT, Tree-of-Thought"
 date: 2026-03-31
 category: ai-agents

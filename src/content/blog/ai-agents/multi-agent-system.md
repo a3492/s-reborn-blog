@@ -1,4 +1,12 @@
 ---
+difficulty_level: 7
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","implement"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:ai-agents/what-is-ai-agent"]
+classification_status: "needs_review"
 title: "멀티에이전트 시스템 — 여러 AI가 협력하는 의료 팀"
 date: 2026-03-31
 category: ai-agents

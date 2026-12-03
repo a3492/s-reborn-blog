@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","researcher","clinic_manager"]
+learning_goals: ["understand","verify"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 AI 임상시험 과제, 환자 데이터 활용의 법적 경계"
 date: "2026-03-29"
 draft: false

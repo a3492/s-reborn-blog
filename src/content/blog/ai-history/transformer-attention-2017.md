@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "general"
+audiences: ["general","learner","researcher"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: ["blog:aerini/history-attention-paper"]
+classification_status: "auto_classified"
 title: "Attention Is All You Need — Transformer가 세상을 바꾼 8페이지 논문"
 date: 2026-03-31
 category: ai-history

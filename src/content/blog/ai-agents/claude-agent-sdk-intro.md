@@ -1,4 +1,12 @@
 ---
+difficulty_level: 6
+primary_audience: "developer"
+audiences: ["developer","physician","learner"]
+learning_goals: ["understand","implement"]
+freshness_type: "version_dependent"
+practice_type: "coding"
+prerequisites: ["blog:ai-agents/tool-use-function-calling"]
+classification_status: "needs_review"
 title: "Claude Agent SDK — Anthropic의 에이전트 프레임워크 시작하기"
 date: 2026-03-31
 category: ai-agents

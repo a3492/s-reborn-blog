@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","clinic_manager","researcher"]
+learning_goals: ["compare"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "FDA 승인 의료 AI 도구, 작년 대비 40% 증가"
 date: 2026-03-29
 category: "ai-news"

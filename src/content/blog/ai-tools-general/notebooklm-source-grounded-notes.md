@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "researcher"
+audiences: ["researcher","learner","professional"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "auto_classified"
 title: "NotebookLM으로 논문 PDF 세 편 비교하기 — 표와 인용을 원문에서 확인하는 법"
 date: 2026-04-11
 updatedDate: 2026-11-22

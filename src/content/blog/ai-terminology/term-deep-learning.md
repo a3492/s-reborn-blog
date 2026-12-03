@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "learner"
+audiences: ["learner","researcher","general"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: "딥러닝(Deep Learning) — Hinton이 선택한 브랜딩 전략"
 date: 2026-03-31
 category: ai-terminology

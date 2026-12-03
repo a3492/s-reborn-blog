@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "general"
+audiences: ["general","learner","researcher"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: ["blog:ai-history/transformer-attention-2017"]
+classification_status: "auto_classified"
 title: "Transformer — 논문 저자들이 이 이름을 고른 진짜 이유"
 date: 2026-03-31
 category: ai-terminology

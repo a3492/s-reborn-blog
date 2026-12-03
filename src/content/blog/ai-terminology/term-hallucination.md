@@ -1,4 +1,12 @@
 ---
+difficulty_level: 3
+primary_audience: "physician"
+audiences: ["physician","learner","general"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "환각(Hallucination) — AI가 거짓말할 때 왜 '환각'이라고 부르는가"
 date: 2026-03-31
 category: ai-terminology

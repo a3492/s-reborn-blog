@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "researcher"
+audiences: ["researcher","developer","physician"]
+learning_goals: ["compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "Meta의 의료 AI: 오픈소스 LLaMA로 의료계 진입"
 date: 2026-03-29
 category: ai-news

@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "researcher"
+audiences: ["researcher","physician","learner"]
+learning_goals: ["apply","verify"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "논문 30편을 3일 안에 읽어야 할 때 — Claude.ai로 문헌 검토를 줄인 방법"
 date: 2026-04-04
 category: "ai-tools-general"

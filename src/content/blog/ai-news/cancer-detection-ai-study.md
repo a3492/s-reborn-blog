@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","researcher","learner"]
+learning_goals: ["understand","compare"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "암 진단 AI, 유방암 검진에서 유방촬영술 능가"
 date: "2026-03-29"
 draft: false

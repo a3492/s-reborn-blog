@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "clinic_manager"
+audiences: ["clinic_manager","physician","medical_staff"]
+learning_goals: ["compare"]
+freshness_type: "version_dependent"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "의료 챗봇 플랫폼 비교: 환자 상담 자동화"
 date: 2026-03-29
 category: "ai-tools-medical"

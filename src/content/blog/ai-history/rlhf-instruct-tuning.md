@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "learner"
+audiences: ["learner","physician","researcher"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: ["blog:aerini/what-is-rlhf"]
+classification_status: "needs_review"
 title: "RLHF — AI를 '착하게' 만든 기술과 그 한계"
 date: 2026-03-31
 category: ai-history

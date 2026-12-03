@@ -1,4 +1,12 @@
 ---
+difficulty_level: 2
+primary_audience: "general"
+audiences: ["general","learner","educator"]
+learning_goals: ["understand"]
+freshness_type: "historical"
+practice_type: "reading"
+prerequisites: []
+classification_status: "auto_classified"
 title: "인공지능(Artificial Intelligence) — 존 매카시가 이 단어를 고른 이유"
 date: 2026-03-31
 category: ai-terminology

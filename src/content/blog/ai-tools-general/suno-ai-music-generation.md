@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "professional"
+audiences: ["professional","learner","educator"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "auto_classified"
 title: '"그냥 분위기만"이 안 나올 때 — Suno로 BGM 한 곡 뽑기까지 22분'
 date: 2026-04-02
 category: "ai-tools-general"

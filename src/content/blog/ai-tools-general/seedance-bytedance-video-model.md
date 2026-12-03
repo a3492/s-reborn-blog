@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "professional"
+audiences: ["professional","learner","educator"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "auto_classified"
 title: "쇼츠 팀이 말하는 '그 느낌' — Seedance·바이트댄스 영상 스택을 한 줄로 잡기"
 date: 2026-04-05
 category: "ai-tools-general"

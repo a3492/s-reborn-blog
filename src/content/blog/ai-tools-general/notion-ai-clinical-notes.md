@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","learner","medical_staff"]
+learning_goals: ["apply"]
+freshness_type: "version_dependent"
+practice_type: "tool"
+prerequisites: []
+classification_status: "needs_review"
 title: "회진 후 메모가 쌓이는 문제 — Notion AI로 임상 노트를 정리하기 시작한 달"
 date: 2026-04-03
 category: "ai-tools-general"

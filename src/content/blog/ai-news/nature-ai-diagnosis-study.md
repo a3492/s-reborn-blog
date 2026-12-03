@@ -1,4 +1,12 @@
 ---
+difficulty_level: 4
+primary_audience: "physician"
+audiences: ["physician","researcher","learner"]
+learning_goals: ["understand","verify"]
+freshness_type: "timely"
+practice_type: "reading"
+prerequisites: []
+classification_status: "needs_review"
 title: "Nature Medicine 발표: AI 진단 정확도, 전문의 수준에 근접"
 date: 2026-03-29
 category: ai-news
