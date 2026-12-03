@@ -1,0 +1,37 @@
+{
+  "title": "Claude Science(베타) 접근이 Claude 안으로 옮겨집니다 — 독립 앱 접근은 종료됩니다",
+  "description": "Anthropic의 2026년 12월 2일 공식 릴리스 노트를 기준으로 접근 경로 변경 내용과 기존 이용자가 확인할 점을 정리합니다.",
+  "date": "2026-12-04",
+  "officialDate": "2026-12-02",
+  "tool": "Claude Science",
+  "tool_former_names": [],
+  "change_types": [
+    "인터페이스",
+    "종료"
+  ],
+  "before": [
+    "Claude Science(베타)는 독립 Claude Science 앱을 통해 접근하는 방식이었습니다.",
+    "하루 앞선 2026년 12월 1일 릴리스 노트에서는 Claude Design도 Claude 안으로 옮겨졌고, 독립 사이트 claude.ai/design은 12월 14일에 종료된다고 안내했습니다. 같은 방향의 이동이지만 이 항목의 대상은 Claude Science입니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 2일 Anthropic은 Claude Science(베타) 접근이 웹과 Claude 데스크톱 앱 안에서 순차 제공되고 있다고 밝혔습니다. 독립 Claude Science 앱을 통한 접근은 종료됩니다. [1]",
+    "공식 항목에는 독립 앱 접근이 종료되는 구체적 날짜가 적혀 있지 않습니다. 기능 범위나 이용 조건의 변화도 이 항목에서는 설명하지 않습니다."
+  ],
+  "impact": [
+    "독립 Claude Science 앱으로 접근하던 이용자는 웹 Claude 또는 Claude 데스크톱 앱에서 Claude Science에 접근하는 경로로 옮겨야 합니다. 제공은 순차적이라 계정에 따라 표시 시점이 다를 수 있습니다. [1]",
+    "기존 작업물의 이전 방법이나 보존 여부는 이 항목에 없으므로 필요하면 Anthropic의 최신 안내를 확인하세요."
+  ],
+  "official_sources": [
+    {
+      "title": "Claude Help Center — Release notes (Access to Claude Science is moving into Claude)",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "publishedAt": "2026-12-02"
+    }
+  ],
+  "visual": [
+    "claude-science-access",
+    "claude-science-surfaces"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}

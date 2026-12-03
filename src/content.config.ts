@@ -109,7 +109,7 @@ const updates = defineCollection({
 			url: z.string().url().refine(url => new URL(url).protocol === 'https:', 'HTTPS source required'),
 			publishedAt: z.iso.date().nullable(),
 		})).min(1),
-		visual: z.array(z.enum(['gemini-notebook-rename', 'gemini-notebook-sync'])).min(1),
+		visual: z.array(z.enum(['gemini-notebook-rename', 'gemini-notebook-sync', 'claude-science-access', 'claude-science-surfaces', 'meet-hardware-agenda', 'meet-translate-latency', 'chatgpt-dots-availability', 'chatgpt-dots-activity'])).min(1),
 		related_post_ids: z.array(z.string().min(1)),
 		draft: z.boolean().default(false),
 	}).refine(d => d.officialDate <= d.date && (!d.updatedDate || d.updatedDate >= d.date), {

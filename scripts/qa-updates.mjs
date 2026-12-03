@@ -48,7 +48,8 @@ const dir = 'src/content/updates';
 const records = readdirSync(dir).filter((p) => p.endsWith('.json')).map((p) => ({id: p.slice(0, -5), data: JSON.parse(read(dir + '/' + p))}));
 assert.ok(records.length > 0);
 const date = (s) => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s)) && new Date(s).toISOString().slice(0, 10) === s;
-const hosts = new Set(['blog.google', 'workspaceupdates.googleblog.com', 'workspace.google.com', 'support.google.com']);
+const VISUAL_KINDS = ['gemini-notebook-rename', 'gemini-notebook-sync', 'claude-science-access', 'claude-science-surfaces', 'meet-hardware-agenda', 'meet-translate-latency', 'chatgpt-dots-availability', 'chatgpt-dots-activity'];
+const hosts = new Set(['blog.google', 'workspaceupdates.googleblog.com', 'workspace.google.com', 'support.google.com', 'support.claude.com', 'help.openai.com']);
 for (const {id, data: d} of records) {
 	assert.ok(/^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)+$/.test(id) && id.startsWith(d.officialDate + '-'), id);
 	for (const k of ['title', 'description', 'tool']) assert.ok(typeof d[k] === 'string' && d[k].trim(), id + ' ' + k);
@@ -57,7 +58,7 @@ for (const {id, data: d} of records) {
 	for (const k of ['tool_former_names', 'change_types', 'before', 'after', 'impact', 'visual', 'related_post_ids']) assert.ok(Array.isArray(d[k]) && d[k].every((x) => typeof x === 'string' && x.trim()) && new Set(d[k]).size === d[k].length, id + ' ' + k);
 	for (const k of ['change_types', 'before', 'after', 'impact', 'visual']) assert.ok(d[k].length > 0, id + ' ' + k);
 	assert.ok(d.change_types.every((x) => ['명칭', '인터페이스', '기능추가', '종료'].includes(x)));
-	assert.ok(d.visual.every((x) => ['gemini-notebook-rename', 'gemini-notebook-sync'].includes(x)));
+	assert.ok(d.visual.every((x) => VISUAL_KINDS.includes(x)));
 	assert.equal(typeof d.draft, 'boolean');
 	assert.ok(Array.isArray(d.official_sources) && d.official_sources.length > 0);
 	for (const s of d.official_sources) {

@@ -1,0 +1,45 @@
+{
+  "title": "Google Meet 하드웨어 홈 화면 일정 카드 개편, 실시간 번역은 Gemini 4 Live Translate로 업그레이드",
+  "description": "Google Workspace 업데이트 블로그의 2026년 12월 3일 공지 두 건을 기준으로 변경 내용, 출시 시점, 적용 대상을 정리합니다.",
+  "date": "2026-12-04",
+  "officialDate": "2026-12-03",
+  "tool": "Google Meet",
+  "tool_former_names": [],
+  "change_types": [
+    "인터페이스",
+    "기능추가"
+  ],
+  "before": [
+    "Meet 웹 홈은 올해 초 새 디자인으로 개편됐고, 이번 공지는 같은 일정 화면 경험을 회의실 하드웨어로 확대하는 것입니다. 개편 이전의 하드웨어 홈 화면 구성은 공지에 자세히 적혀 있지 않습니다. [1]",
+    "Meet 실시간 음성 번역은 이미 63개 언어로 확대돼 있었고, 일반적으로 번역 음성이 시작되기까지 3초 넘게 걸렸다고 Google은 설명했습니다. [2]"
+  ],
+  "after": [
+    "하드웨어 홈 화면(회의실 TV, 터치 컨트롤러, 터치스크린 보드·데스크)에 오늘 일정이 새 일정 카드로 표시됩니다. 카드는 더 커져 멀리서도 읽기 쉽고, 회의 제목·시간·주최자와 함께 참여 전에 녹화·스트리밍 표시, 화상회의 제공자(Google Meet, Zoom, Microsoft Teams, Cisco Webex)를 보여 줍니다. 회의실이 비어 있으면 홈 화면에 'Book now'가 나타나 바로 예약할 수 있습니다. 일정 카드로 참여, 즉석 회의 시작, 회의 코드 참여는 계속 사용할 수 있다고 안내했습니다. [1]",
+    "출시: Rapid Release·Scheduled Release 도메인에서 2026년 12월 10일부터 1~3일에 걸쳐 완전 적용됩니다. 관리자 설정과 사용자 설정은 없고 Meet 하드웨어를 쓰는 모든 Google Workspace 고객에게 제공됩니다. [1]",
+    "같은 날 Meet 실시간 음성 번역이 Gemini 4 Live Translate로 업그레이드됩니다. Google은 번역 시작 대기가 3초 넘는 수준에서 2초 미만으로 줄고, 언어 자동 감지와 번역 정확도·표현 자연스러움이 개선된다고 설명했습니다. 적용은 12월 2일부터 최대 15일에 걸쳐 단계적으로 진행됩니다. [2]",
+    "번역은 대상 에디션에서 별도 조치 없이 업그레이드되며, 관리자 설정이 켜져 있으면 조직에 기본으로 켜져 있고 참가자의 회의 시작 시점에는 기본 꺼짐 상태에서 직접 켜는 방식이라고 안내했습니다. 적용 대상은 Business Standard·Plus, Enterprise Standard·Plus, Google AI Pro·Ultra 등 공지에 열거된 에디션입니다. [2]"
+  ],
+  "impact": [
+    "회의실 관리자는 별도 설정 없이 12월 10일 이후 홈 화면이 바뀐 모습으로 나타날 수 있어, 회의실 이용자에게 달라진 화면을 미리 알릴 수 있습니다. 표시 시점은 도메인과 기기에 따라 다를 수 있습니다. [1]",
+    "다국어 회의 이용자는 별도 조치 없이 개선된 번역 모델을 쓰게 됩니다. 번역 기능은 회의 중 직접 켜야 하며, 번역 결과는 중요한 내용일 경우 원문과 대조하는 습관이 필요합니다. [2]",
+    "에디션별 제공 여부와 관리 방법은 공식 공지와 도움말을 확인하세요."
+  ],
+  "official_sources": [
+    {
+      "title": "Google Workspace Updates — Redesigned homepage agenda for Google Meet hardware devices",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "title": "Google Workspace Updates — Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+      "publishedAt": "2026-12-03"
+    }
+  ],
+  "visual": [
+    "meet-hardware-agenda",
+    "meet-translate-latency"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
