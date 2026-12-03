@@ -88,4 +88,33 @@ const toolArchives = defineCollection({
 	}),
 });
 
-export const collections = { blog, toolArchives };
+
+/** Official product changes, separate from the historical blog articles. */
+const updates = defineCollection({
+	loader: glob({ base: './src/content/updates', pattern: '**/*.json' }),
+	schema: z.object({
+		title: z.string().min(1),
+		description: z.string().min(1),
+		date: z.iso.date(),
+		updatedDate: z.iso.date().optional(),
+		officialDate: z.iso.date(),
+		tool: z.string().min(1),
+		tool_former_names: z.array(z.string().min(1)),
+		change_types: z.array(z.enum(['명칭', '인터페이스', '기능추가', '종료'])).min(1),
+		before: z.array(z.string().min(1)).min(1),
+		after: z.array(z.string().min(1)).min(1),
+		impact: z.array(z.string().min(1)).min(1),
+		official_sources: z.array(z.object({
+			title: z.string().min(1),
+			url: z.string().url().refine(url => new URL(url).protocol === 'https:', 'HTTPS source required'),
+			publishedAt: z.iso.date().nullable(),
+		})).min(1),
+		visual: z.array(z.enum(['gemini-notebook-rename', 'gemini-notebook-sync'])).min(1),
+		related_post_ids: z.array(z.string().min(1)),
+		draft: z.boolean().default(false),
+	}).refine(d => d.officialDate <= d.date && (!d.updatedDate || d.updatedDate >= d.date), {
+		message: 'Invalid announcement/publication/revision chronology',
+	}),
+});
+
+export const collections = { blog, toolArchives, updates };

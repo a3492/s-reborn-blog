@@ -39,3 +39,11 @@ export function searchableTags(tags: readonly string[] = []): string {
 	const canonical = new Set(visible);
 	return [...visible, ...[...TAG_ALIASES].filter(([, tag]) => canonical.has(tag)).map(([alias]) => alias)].join(' ');
 }
+
+/** Match historical product names without changing public tag labels. */
+export const TOOL_TAG_ALIASES = new Map([
+	['notebooklm', 'gemini-notebook'],
+	['gemini notebook', 'gemini-notebook'],
+	['gemini-notebook', 'gemini-notebook'],
+]);
+export const toolTagId = (tag: string): string | undefined => TOOL_TAG_ALIASES.get(tag.trim().toLowerCase().replace(/\s+/g, ' '));

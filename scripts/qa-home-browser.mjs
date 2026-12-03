@@ -475,7 +475,7 @@ async function checkTopics(page, base, mobile, name, preference, scheme) {
 		await menu.waitFor();
 		const links = await menu.getByRole('link').evaluateAll((nodes) =>
 			nodes.map((link) => [link.textContent.trim(), link.getAttribute('href')]));
-		check(JSON.stringify(links) === JSON.stringify([['AI 기술 백과','/technology/'],['AI 뉴스','/technology/#news'],['연구·실험','/technology/#research'],['실전 활용','/technology/#practice'],['AI 칼럼','/technology/#columns'],...topicSlots.map(([slug, name]) => [name, `/blog/topics/${slug}/`])]),
+		check(JSON.stringify(links) === JSON.stringify([['AI 기술 백과','/technology/'],['AI 뉴스','/technology/#news'],['도구 변동사항','/updates/'],['연구·실험','/technology/#research'],['실전 활용','/technology/#practice'],['AI 칼럼','/technology/#columns'],...topicSlots.map(([slug, name]) => [name, `/blog/topics/${slug}/`])]),
 			`${name}: unexpected LAB topic menu links`);
 		await menu.getByRole('link', { name: label, exact: true }).click();
 		await page.waitForURL(new URL(href, base).href);
