@@ -12,7 +12,7 @@ const d=entry.data;
 const posts=await getCollection('blog',({data})=>!data.draft);
 const related=d.related_post_ids.flatMap(id=>posts.filter(post=>post.id===id));
 const canonical=new URL(Astro.url.pathname,Astro.site).href;
-const schema={'@context':'https://schema.org','@type':'Article',headline:d.title,description:d.description,inLanguage:'ko',url:canonical,mainEntityOfPage:{'@type':'WebPage','@id':canonical},datePublished:d.date,dateModified:d.updatedDate,citation:d.official_sources.map(s=>s.url)};
+const schema={'@context':'https://schema.org','@type':'Article',headline:d.title,description:d.description,inLanguage:'ko',url:canonical,mainEntityOfPage:{'@type':'WebPage','@id':canonical},datePublished:d.date,dateModified:d.updatedDate??d.date,citation:d.official_sources.map(s=>s.url)};
 ---
 <Layout title={d.title} description={d.description}>
 <script type="application/ld+json" is:inline set:html={JSON.stringify(schema).replaceAll('<','\\u003c')}></script>

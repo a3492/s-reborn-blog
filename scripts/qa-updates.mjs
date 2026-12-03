@@ -23,7 +23,8 @@ for(const {id,data:d} of records){
 }
 const first=records.find(r=>r.id==='2026-07-16-gemini-notebook-rename');
 assert.ok(first&&!first.data.draft&&first.data.visual.length===2&&first.data.official_sources.length===6);
-assert.ok(first.data.after.some(x=>x.includes('HTTP 301 응답 여부: 확인 필요')));
+assert.ok(first.data.after.some(x=>x.includes('2026-12-03 15:36(KST)')&&x.includes('HTTP 301')&&x.includes('notebooklm.google.com은 notebook.google.com')&&x.includes('support.google.com/notebooklm은 support.google.com/gemininotebook')));
+assert.ok(!first.data.after.some(x=>x.includes('확인 필요')), 'entry must not leave the 301 check unresolved');
 const baseline=process.argv.find(a=>a.startsWith('--baseline='))?.slice(11)??'7b755cdf2bb90c227ab8b8a7fcd5b846f56aebec';
 assert.match(baseline,/^[a-f0-9]{40}$/);
 execFileSync('git',['diff','--exit-code',baseline,'--','src/content/blog','src/translations/en'],{stdio:'inherit'});
@@ -37,7 +38,9 @@ if(process.argv.includes('--rendered')){
  if(route!=='/updates/')assert.ok(html.includes('"@type":"Article"')&&html.includes('data-update-article')&&(html.match(/data-update-figure=/g)||[]).length>=2,route);
  }
  const post=read('dist/blog/ai-tools-general/notebooklm-source-grounded-notes/index.html');
- assert.ok(post.includes('data-tool-update-link')&&post.includes('/updates/2026-07-16-gemini-notebook-rename/'));
+ assert.ok(post.includes('data-tool-update-link')&&post.includes('/updates/2026-07-16-gemini-notebook-rename/')&&post.includes('이 글에서 다룬 NotebookLM의 이후 변동사항 보기'));
+ const en=read('dist/en/blog/ai-tools-general/notebooklm-source-grounded-notes/index.html');
+ assert.ok(en.includes('data-tool-update-link')&&en.includes('/updates/2026-07-16-gemini-notebook-rename/')&&en.includes('Read subsequent changes to NotebookLM (KO)'));
  assert.ok(!read('dist/blog/aerini/what-is-ai/index.html').includes('data-tool-update-link'));
 }
 console.log(JSON.stringify({updates:records.length,sourceValidation:'pass',baseline:'pass',rendered:process.argv.includes('--rendered')?'pass':'not requested'}));
