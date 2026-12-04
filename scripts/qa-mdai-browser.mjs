@@ -10,7 +10,14 @@ try {
    const home=await ctx.newPage(), article=await ctx.newPage();
    assert.equal((await home.goto(base+'/')).status(),200);
    assert.equal((await article.goto(base+route)).status(),200);
-   assert.match(await article.locator('h1').innerText(),/Cron/);
+   assert.match(await article.locator('h1').innerText(),/시간을 가르치다/);
+   await article.locator('.cover img').evaluate(el=>el.decode());
+   assert.ok(await article.locator('.cover img').evaluate(el=>el.naturalWidth>=1200&&el.naturalHeight>=800),'Cover resolution');
+   await article.locator('#hour').selectOption('9');
+   await article.locator('#minute').selectOption('30');
+   await article.locator('#repeat').selectOption('1-5');
+   assert.equal(await article.locator('#expr').innerText(),'30 9 * * 1-5');
+   assert.equal(await article.locator('#week .active').count(),5);
    for(const mode of ['light','dark','system']){
     await home.evaluate(m=>window.SrebornTheme.save(m),mode);
     const expected=mode==='system'?'light':mode;
@@ -32,7 +39,7 @@ try {
    }
    await article.emulateMedia({colorScheme:'dark'});
    await article.waitForFunction(()=>document.documentElement.dataset.theme==='dark');
-   await article.locator('nav a').click();
+   await article.locator('header a[href="/"]').click();
    assert.equal(new URL(article.url()).pathname,'/');
   } finally {await ctx.close();}
  }
