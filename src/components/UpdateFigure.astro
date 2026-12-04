@@ -1,5 +1,5 @@
 ---
-interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' }
+interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' }
 const {kind}=Astro.props;
 ---
 {kind==='gemini-notebook-rename' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
@@ -116,6 +116,40 @@ const {kind}=Astro.props;
 <text class="editorial-note" x="26" y="182" font-size="14">지켜보는 중</text><text x="26" y="202" font-size="15">배경에서 살피는 일</text>
 </svg>
 <figcaption>직접 제작한 개념도. 실제 화면 구성은 공식 안내를 확인하세요.</figcaption>
+</figure> : kind==='chatgpt-plugin-edit' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="ChatGPT 플러그인 편집이 대화 없이 시각 편집기에서 이름과 설명 변경 및 스킬 추가와 제거로 가능해졌다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="206" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">Plugins · Edit (시각 편집기)</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">대화 없이 직접</text><text x="26" y="98" font-size="15">스킬 지침 · 참고 파일 수정</text>
+<text class="editorial-note" x="26" y="130" font-size="14">플러그인 정보</text><text x="26" y="150" font-size="15">이름 · 설명 변경</text>
+<text class="editorial-note" x="26" y="182" font-size="14">구성</text><text x="26" y="202" font-size="15">스킬 추가 · 제거</text>
+</svg>
+<figcaption>직접 제작한 개념도. 편집 권한이 있는 플러그인에서만 쓸 수 있으며 실제 화면 구성은 공식 안내를 확인하세요.</figcaption>
+</figure> : kind==='claude-inference-file-checks' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="Claude 조직 엔드포인트가 Inference hooks의 파일 검사로 업로드를 확인하고 해당 파일은 저장 전에 거부할 수 있다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="46" rx="8"/><text x="210" y="41" text-anchor="middle" font-size="16">claude.ai 파일 업로드</text>
+<path class="editorial-accent" d="M210 62v26m-5-7 5 7 5-7"/>
+<rect class="editorial-box" x="12" y="92" width="396" height="46" rx="8"/><text x="210" y="121" text-anchor="middle" font-size="16">조직 엔드포인트 · 파일 검사 (베타)</text>
+<path class="editorial-accent" d="M210 142v26m-5-7 5 7 5-7"/>
+<rect class="editorial-box" x="12" y="172" width="396" height="46" rx="8"/><text x="210" y="201" text-anchor="middle" font-size="15">해당 파일은 Claude가 저장하기 전에 거부 가능</text>
+</svg>
+<figcaption>직접 제작한 개념도. 검사 대상 범위와 제공 대상은 공식 변경 기록을 확인하세요.</figcaption>
+</figure> : kind==='chatgpt-plugin-edit-paths' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="ChatGPT 플러그인 편집은 대화로 설명하는 기존 방법과 시각 편집기 직접 편집 두 가지 경로가 모두 가능하다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="78" rx="8"/><text class="editorial-note" x="26" y="33" font-size="14">경로 1</text><text x="26" y="58" font-size="17">채팅으로 변경 내용 설명</text><text class="editorial-note" x="26" y="78" font-size="13">계속 사용 가능</text>
+<rect class="editorial-box" x="12" y="104" width="396" height="78" rx="8"/><text class="editorial-note" x="26" y="125" font-size="14">경로 2 (추가)</text><text x="26" y="150" font-size="17">Plugins ▸ ••• ▸ Edit</text><text class="editorial-note" x="26" y="170" font-size="13">대화 시작 없이 직접 편집</text>
+<text class="editorial-note" x="210" y="214" text-anchor="middle" font-size="13">편집 권한이 있는 플러그인에 한함</text>
+</svg>
+<figcaption>직접 제작한 개념도. 메뉴 이름과 위치는 공식 안내를 확인하세요.</figcaption>
+</figure> : kind==='claude-file-checks-admin' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="Claude 파일 검사는 베타이며 조직의 엔드포인트가 업로드를 허용하거나 거부하는 관리자 기능이다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="206" rx="8"/><text x="210" y="38" text-anchor="middle" font-size="17">Inference hooks · 파일 검사 (베타)</text><path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="82" font-size="14">설정 주체</text><text x="26" y="102" font-size="15">조직 관리자의 엔드포인트</text>
+<text class="editorial-note" x="26" y="134" font-size="14">적용 위치</text><text x="26" y="154" font-size="15">claude.ai 파일 업로드</text>
+<text class="editorial-note" x="26" y="186" font-size="14">동작</text><text x="26" y="206" font-size="15">해당 파일 거부 (저장 전)</text>
+</svg>
+<figcaption>직접 제작한 개념도. 검사 방식의 세부는 공식 변경 기록에 없으므로 그리지 않았습니다.</figcaption>
 </figure> : null}
 <style>
 .editorial-figure{--figure-accent:var(--site-mint-text);margin:1.25rem 0;padding:.65rem 0;border-block:1px solid var(--site-border);color:var(--site-text);background:var(--site-bg)}
