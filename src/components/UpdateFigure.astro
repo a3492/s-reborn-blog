@@ -1,5 +1,5 @@
 ---
-interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' }
+interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' | 'chatgpt-composer-predictions' | 'chatgpt-composer-predictions-flow' | 'forms-shared-drive-upload' | 'forms-shared-drive-folders' }
 const {kind}=Astro.props;
 ---
 {kind==='gemini-notebook-rename' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
@@ -150,6 +150,39 @@ const {kind}=Astro.props;
 <text class="editorial-note" x="26" y="186" font-size="14">동작</text><text x="26" y="206" font-size="15">해당 파일 거부 (저장 전)</text>
 </svg>
 <figcaption>직접 제작한 개념도. 검사 방식의 세부는 공식 변경 기록에 없으므로 그리지 않았습니다.</figcaption>
+</figure> : kind==='chatgpt-composer-predictions' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="ChatGPT 대화 답변 뒤에 다음 메시지 제안이 나타나고 Tab 또는 Space로 입력창에 넣은 뒤 고쳐 보낼 수 있다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="46" rx="8"/><text x="210" y="41" text-anchor="middle" font-size="16">ChatGPT 답변</text>
+<path class="editorial-accent" d="M210 62v26m-5-7 5 7 5-7"/>
+<rect class="editorial-box" x="12" y="92" width="396" height="46" rx="8"/><text x="210" y="121" text-anchor="middle" font-size="16">다음 메시지 제안 (Composer predictions)</text>
+<path class="editorial-accent" d="M210 142v26m-5-7 5 7 5-7"/>
+<rect class="editorial-box" x="12" y="172" width="396" height="46" rx="8"/><text x="210" y="201" text-anchor="middle" font-size="15">입력창에 추가 · 고쳐서 보내기</text>
+</svg>
+<figcaption>직접 제작한 개념도. 제공 대상과 지역은 공식 릴리스 노트를 확인하세요.</figcaption>
+</figure> : kind==='chatgpt-composer-predictions-flow' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="Composer predictions는 데스크톱과 웹에서는 Tab, 모바일에서는 Space로 제안을 입력창에 넣고 직접 쓴 메시지로 대체할 수도 있다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="206" rx="8"/><text x="210" y="38" text-anchor="middle" font-size="17">제안을 쓰는 방법</text><path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="82" font-size="14">데스크톱 · 웹</text><text x="26" y="102" font-size="15">Tab 키로 입력창에 추가</text>
+<text class="editorial-note" x="26" y="134" font-size="14">모바일</text><text x="26" y="154" font-size="15">Space로 입력창에 추가</text>
+<text class="editorial-note" x="26" y="186" font-size="14">언제든</text><text x="26" y="206" font-size="15">고치거나 내 메시지로 대체</text>
+</svg>
+<figcaption>직접 제작한 개념도. 실제 화면 구성은 공식 안내를 확인하세요.</figcaption>
+</figure> : kind==='forms-shared-drive-upload' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="Google Forms 파일 업로드 질문이 이전에는 내 드라이브의 양식에서만 가능했으나 이제 공유 드라이브에 저장된 양식에서도 가능하다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="94" rx="8"/><text class="editorial-note" x="26" y="33" font-size="14">이전</text><text x="26" y="62" font-size="17">내 드라이브의 양식에서만</text><text class="editorial-note" x="26" y="88" font-size="13">파일 업로드 질문 사용</text>
+<path class="editorial-accent" d="M210 110v20m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="134" width="396" height="84" rx="8"/><text class="editorial-note" x="26" y="155" font-size="14">이후</text><text x="26" y="184" font-size="17">공유 드라이브의 양식에서도</text><text class="editorial-note" x="26" y="206" font-size="13">파일 업로드 질문 사용</text>
+</svg>
+<figcaption>직접 제작한 개념도. 제공 대상 에디션은 공식 공지를 확인하세요.</figcaption>
+</figure> : kind==='forms-shared-drive-folders' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="공유 드라이브의 양식에 파일 업로드 질문을 추가하면 같은 공유 드라이브에 응답 폴더가 만들어지고 질문마다 하위 폴더가 생긴다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="46" rx="8"/><text x="210" y="41" text-anchor="middle" font-size="16">공유 드라이브 · 양식</text>
+<path class="editorial-accent" d="M210 62v26m-5-7 5 7 5-7"/>
+<rect class="editorial-box" x="12" y="92" width="396" height="46" rx="8"/><text x="210" y="121" text-anchor="middle" font-size="16">응답용 폴더 (자동 생성)</text>
+<path class="editorial-accent" d="M210 142v26m-5-7 5 7 5-7"/>
+<rect class="editorial-box" x="12" y="172" width="396" height="46" rx="8"/><text x="210" y="201" text-anchor="middle" font-size="15">파일 업로드 질문마다 하위 폴더</text>
+</svg>
+<figcaption>직접 제작한 개념도. 폴더 이동 시 유의점은 공식 공지를 확인하세요.</figcaption>
 </figure> : null}
 <style>
 .editorial-figure{--figure-accent:var(--site-mint-text);margin:1.25rem 0;padding:.65rem 0;border-block:1px solid var(--site-border);color:var(--site-text);background:var(--site-bg)}
