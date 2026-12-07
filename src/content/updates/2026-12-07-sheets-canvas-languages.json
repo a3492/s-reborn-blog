@@ -1,0 +1,37 @@
+{
+  "title": "Google Sheets canvas, 한국어 등 28개 언어로 확대 — 프롬프트 언어로 미니 앱 생성",
+  "description": "Google Workspace Updates의 2026년 12월 7일 공지를 기준으로, Gemini 기반 Sheets canvas가 영어 전용에서 한국어를 포함한 28개 언어로 확대된 내용을 정리합니다.",
+  "date": "2026-12-08",
+  "officialDate": "2026-12-07",
+  "tool": "Google Sheets",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "Sheets canvas는 스프레드시트 데이터를 자연어 프롬프트로 맞춤형 대화형 미니 앱으로 바꿔 주는 Gemini 기반 기능으로, 올해 초 처음 소개됐습니다. 이번 확대 이전에는 영어로만 제공됐습니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 7일 Google은 Sheets canvas를 한국어를 포함한 28개 언어로 확대한다고 밝혔습니다. 추가된 언어는 스페인어, 포르투갈어, 일본어, 한국어, 이탈리아어, 프랑스어, 독일어, 중국어(간체), 네덜란드어, 히브리어, 폴란드어, 터키어, 체코어, 인도네시아어, 말레이어, 스웨덴어, 덴마크어, 노르웨이어, 아랍어, 핀란드어, 베트남어, 우크라이나어, 그리스어, 태국어, 루마니아어, 러시아어, 카탈루냐어, 헝가리어입니다. [1]",
+    "지원 언어로 원하는 canvas를 설명하면, 생성된 canvas의 제목·레이블·컨트롤도 프롬프트 언어로 만들어집니다. 후속 프롬프트로 canvas를 다듬을 때도 같은 언어를 계속 쓸 수 있습니다. [1]",
+    "canvas 안의 날짜·숫자·통화 표기는 스프레드시트의 로캘 설정을 따르고, 스프레드시트 데이터 자체는 번역되지 않고 그대로 표시됩니다. [1]",
+    "Gemini in Sheets가 켜진 이용자에게 기본 제공되며, 이용하려면 Workspace 스마트 기능이 켜져 있어야 합니다. Sheets canvas는 Google 계정 언어가 영어 또는 지원 언어로 설정되어 있을 때 나타납니다. 신속 출시·예약 출시 도메인 모두 2026년 12월 2일부터 단계적으로 적용되고 있습니다. 제공 대상 에디션은 공식 공지에 열거되어 있습니다. [1]"
+  ],
+  "impact": [
+    "한국어로 작업하는 분은 Sheets에서 Gemini에게 한국어로 대시보드나 칸반 보드 같은 canvas를 요청하고, 한국어 후속 프롬프트로 다듬을 수 있습니다. 화면에 보이는지는 계정 언어 설정과 Gemini in Sheets 사용 가능 여부에 따라 다를 수 있습니다. [1]",
+    "canvas의 제목과 레이블은 프롬프트 언어로 만들어지지만 원본 스프레드시트 데이터는 번역되지 않으므로, 데이터 내용은 원본 그대로 확인해야 합니다. 에디션별 제공 여부는 공식 공지를 확인하세요."
+  ],
+  "official_sources": [
+    {
+      "title": "Google Workspace Updates — Sheets canvas is now available in 28 additional languages",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html",
+      "publishedAt": "2026-12-07"
+    }
+  ],
+  "visual": [
+    "sheets-canvas-languages",
+    "sheets-canvas-language-flow"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
