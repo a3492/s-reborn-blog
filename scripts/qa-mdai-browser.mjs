@@ -9,7 +9,9 @@ try {
   try {
    const home=await ctx.newPage(), article=await ctx.newPage();
    assert.equal((await home.goto(base+'/')).status(),200);
-   assert.equal((await article.goto(base+route)).status(),200);
+   assert.equal((await article.goto(base+'/')).status(),200);
+   await article.locator('#mdai-insight a[href="'+route+'"]').click();
+   assert.equal(new URL(article.url()).pathname,route);
    assert.match(await article.locator('h1').innerText(),/시간을 가르치다/);
    await article.locator('.cover img').evaluate(el=>el.decode());
    assert.ok(await article.locator('.cover img').evaluate(el=>el.naturalWidth>=1200&&el.naturalHeight>=800),'Cover resolution');
