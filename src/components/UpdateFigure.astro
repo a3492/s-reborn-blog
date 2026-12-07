@@ -1,5 +1,5 @@
 ---
-interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' | 'chatgpt-composer-predictions' | 'chatgpt-composer-predictions-flow' | 'forms-shared-drive-upload' | 'forms-shared-drive-folders' }
+interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' | 'chatgpt-composer-predictions' | 'chatgpt-composer-predictions-flow' | 'forms-shared-drive-upload' | 'forms-shared-drive-folders' | 'sheets-canvas-languages' | 'sheets-canvas-language-flow' }
 const {kind}=Astro.props;
 ---
 {kind==='gemini-notebook-rename' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
@@ -183,6 +183,25 @@ const {kind}=Astro.props;
 <rect class="editorial-box" x="12" y="172" width="396" height="46" rx="8"/><text x="210" y="201" text-anchor="middle" font-size="15">파일 업로드 질문마다 하위 폴더</text>
 </svg>
 <figcaption>직접 제작한 개념도. 폴더 이동 시 유의점은 공식 공지를 확인하세요.</figcaption>
+</figure> : kind==='sheets-canvas-languages' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="Gemini 기반 Google Sheets canvas가 이전에는 영어로만 제공됐으나 이제 한국어를 포함한 28개 언어가 추가되어 제공된다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="84" rx="8"/><text class="editorial-note" x="26" y="33" font-size="14">이전</text><text x="26" y="60" font-size="17">Sheets canvas · 영어만 지원</text><text class="editorial-note" x="26" y="82" font-size="13">Gemini 기반 대화형 미니 앱</text>
+<path class="editorial-accent" d="M210 100v22m-5-6 5 6 5-6"/>
+<text class="editorial-note" x="225" y="116" font-size="13">지원 언어 확대</text>
+<rect class="editorial-box" x="12" y="128" width="396" height="90" rx="8"/><text class="editorial-note" x="26" y="149" font-size="14">이후</text><text x="26" y="176" font-size="17">영어 + 한국어 등 28개 언어</text><text class="editorial-note" x="26" y="200" font-size="13">계정 언어가 영어 또는 지원 언어일 때 표시</text>
+</svg>
+<figcaption>직접 제작한 개념도. 지원 언어 목록과 제공 대상 에디션은 공식 공지를 확인하세요.</figcaption>
+</figure> : kind==='sheets-canvas-language-flow' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 250" role="img" aria-label="한국어 등 지원 언어로 canvas를 설명하면 제목, 레이블, 컨트롤이 프롬프트 언어로 생성되고, 날짜와 숫자 표기는 스프레드시트 로캘을 따르며, 원본 데이터는 번역되지 않는다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="50" rx="8"/><text x="210" y="42" text-anchor="middle" font-size="16">지원 언어(예: 한국어)로 canvas 설명</text>
+<path class="editorial-accent" d="M210 66v24m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="94" width="396" height="144" rx="8"/><text x="210" y="118" text-anchor="middle" font-size="16">생성된 Sheets canvas</text>
+<path class="editorial-rule" d="M26 130h368"/>
+<text x="26" y="154" font-size="14">제목 · 레이블 · 컨트롤</text><text class="editorial-note" x="394" y="154" text-anchor="end" font-size="14">프롬프트 언어로 생성</text>
+<text x="26" y="184" font-size="14">날짜 · 숫자 · 통화 표기</text><text class="editorial-note" x="394" y="184" text-anchor="end" font-size="14">스프레드시트 로캘 설정</text>
+<text x="26" y="214" font-size="14">스프레드시트 데이터</text><text class="editorial-note" x="394" y="214" text-anchor="end" font-size="14">번역 없이 그대로 표시</text>
+</svg>
+<figcaption>직접 제작한 개념도. 공식 화면을 옮긴 것이 아니며, 세부 동작은 공식 공지를 확인하세요.</figcaption>
 </figure> : null}
 <style>
 .editorial-figure{--figure-accent:var(--site-mint-text);margin:1.25rem 0;padding:.65rem 0;border-block:1px solid var(--site-border);color:var(--site-text);background:var(--site-bg)}
