@@ -49,7 +49,6 @@ const toolIds = new Set((tags ?? []).map(toolTagId).filter(Boolean));
 const toolUpdates = toolIds.size ? (await getCollection('updates', ({data}) => !data.draft))
 	.filter(({data}) => [data.tool,...data.tool_former_names].some(name => toolIds.has(toolTagId(name))))
 	.sort((a,b) => b.data.officialDate.localeCompare(a.data.officialDate)) : [];
-const latestToolUpdates = [...new Map(toolUpdates.slice().reverse().map(item => [toolTagId(item.data.tool),item])).values()];
 const courseIndex = navigation?.currentId === 'lectures-course'
 	? ACADEMY_COURSE.findIndex(({ ids }) => ids.some((id) => post.id === `doctor-ai/${id}`))
 	: -1;
@@ -102,7 +101,7 @@ const coursePart = part && {
 							<h1>{displayTitle}</h1>
 							<ContentClassification data={Astro.props} detail isEn={isEn && translated} />
 							{isEn && !translated && <p lang="en" data-untranslated-notice>English translation not available. This article contains the Korean original. <a href={`/blog/${postId ?? slug}/`}>Read Korean original</a>.</p>}
-							{latestToolUpdates.map(({id,data}) => <p class="tool-update-link" data-tool-update-link><a href={`/updates/${id}/`}>{isEn && translated ? `Read subsequent changes to ${data.tool_former_names[0] ?? data.tool} (KO)` : `이 글에서 다룬 ${data.tool_former_names[0] ?? data.tool}의 이후 변동사항 보기`}</a></p>)}
+							{toolUpdates.map(({id,data}) => <p class="tool-update-link" data-tool-update-link><a href={`/updates/${id}/`}>{isEn && translated ? `Read subsequent changes to ${data.tool_former_names[0] ?? data.tool} (KO): ${data.title}` : `이 글에서 다룬 ${data.tool_former_names[0] ?? data.tool}의 이후 변동사항 보기: ${data.title}`}</a></p>)}
 							<PostStats slug={slug} />
 							<hr />
 						</div>
@@ -140,7 +139,7 @@ const coursePart = part && {
 <style>
 	.blog-post-main { min-width: 0; }
 	.tool-update-link { margin: .45rem 0; }
-	.tool-update-link a { color: var(--site-mint-text); text-decoration: underline; text-underline-offset: .18em; overflow-wrap: anywhere; }
+	.tool-update-link a { color: var(--site-mint-text); text-decoration: underline; text-underline-offset: .18em; word-break: keep-all; overflow-wrap: break-word; line-height: 1.6; }
 	.blog-post-meta { flex-wrap: wrap; }
 	.blog-post-related { margin-block-start: 1.5rem; padding: 1rem; border-radius: .5rem; background: var(--site-subtle); }
 	.blog-post-related h2 { font-size: 1rem; margin: 0; }

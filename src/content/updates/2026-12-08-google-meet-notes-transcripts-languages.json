@@ -1,0 +1,38 @@
+{
+  "title": "Google Meet ‘Take notes for me’·회의록, 지원 음성 언어 8개에서 25개로 확대",
+  "description": "Google Workspace Updates의 2026년 12월 8일 공지를 기준으로, Google Meet의 AI 회의록 기능인 ‘Take notes for me’, 회의 스크립트, 녹화 자막의 지원 음성 언어 확대와 새로 추가된 언어의 노트 형식 제한을 정리합니다.",
+  "date": "2026-12-09",
+  "officialDate": "2026-12-08",
+  "tool": "Google Meet",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "Google Meet의 ‘Take notes for me’(온라인·대면 회의 모두), 회의 스크립트(meeting transcripts), 녹화본의 Meet 생성 자막은 영어, 프랑스어, 독일어, 이탈리아어, 일본어, 한국어, 포르투갈어(브라질), 스페인어 8개 언어로 제공됐습니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 8일 Google은 이 기능들의 지원 음성 언어를 8개에서 25개로 확대한다고 밝혔습니다. 웹, 모바일(Android·iOS), Google Meet 하드웨어에서 각 기능이 지원되는 범위 안에 적용됩니다. [1]",
+    "새로 추가된 언어는 아랍어(이집트, 레반트, 마그레브, 걸프, 아랍에미리트), 중국어(표준 중국어 간체·번체), 체코어, 덴마크어, 네덜란드어, 핀란드어, 그리스어, 히브리어, 인도네시아어, 말레이어, 노르웨이어(보크몰), 폴란드어, 포르투갈어(포르투갈), 스웨덴어, 태국어, 터키어, 우크라이나어, 베트남어입니다. [1]",
+    "회의 주최자와 참가자는 Meet 또는 Calendar 설정에서 회의마다 음성 언어 하나를 고를 수 있고, 자동 생성되는 회의 기록은 주최자가 설정한 회의 언어를 따릅니다. [1]",
+    "유의할 점: ‘Quick notes’ 요약 탭과 ‘Longer notes’ 길이 옵션은 기존 8개 언어에서만 제공됩니다. 새로 추가된 언어로 진행한 회의는 표준(Standard) 길이의 노트가 생성됩니다. iOS에서는 회의 녹화를 시작할 수 없지만, 지원 기기에서 녹화를 시작하면 iOS 이용자의 발언도 기록되고 자막이 붙습니다. [1]",
+    "추가 언어를 위한 새 관리자 제어는 없고, 기존 조직 설정을 따릅니다. 관리자가 켜 두면 새로 지원되는 언어가 Meet 또는 Google Calendar의 음성 언어 메뉴에 자동으로 나타납니다. 신속 출시·예약 출시 도메인 모두 2026년 12월 8일부터 최대 15일에 걸쳐 단계적으로 적용됩니다. 제공 대상 에디션은 공식 공지에 열거되어 있습니다. [1]"
+  ],
+  "impact": [
+    "한국어는 기존 8개 언어에 포함되어 있어, 한국어로 회의하는 분에게는 노트 형식 선택지가 이번 변경으로 줄거나 늘지 않습니다. [1]",
+    "여러 나라 팀이나 고객과 다른 언어로 회의하는 조직은 해당 언어로도 AI 회의록과 스크립트를 받을 수 있게 됩니다. 다만 새 언어에서는 요약 탭과 긴 노트 옵션이 없고 표준 길이 노트만 생성된다는 점을 미리 알아 두면 좋습니다. 회의록은 중요한 결정 사항일수록 원문 녹음이나 참석자 확인과 대조하세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "Google Workspace Updates — “Take notes for me” and meeting transcripts in Google Meet expand to 25 languages",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html",
+      "publishedAt": "2026-12-08"
+    }
+  ],
+  "visual": [
+    "meet-notes-languages",
+    "meet-notes-format-by-language"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
