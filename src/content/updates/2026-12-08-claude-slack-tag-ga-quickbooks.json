@@ -1,0 +1,35 @@
+{
+  "title": "Claude, Slack의 ‘Claude Tag’ 정식 출시와 Intuit QuickBooks 플러그인 추가",
+  "description": "Anthropic Claude 변경 기록의 2026년 12월 8일 항목을 기준으로, Slack에서 Claude를 태그해 일을 맡기는 Claude Tag의 정식 출시와 Intuit QuickBooks 플러그인 추가를 정리합니다.",
+  "date": "2026-12-09",
+  "officialDate": "2026-12-08",
+  "tool": "Claude",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "Claude Tag는 Slack 채널에 추가된 Claude를 태그해 일을 맡기는 기능입니다. 정식 출시 이전 단계의 세부 제공 방식은 12월 8일 항목에 적혀 있지 않습니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 8일 Anthropic은 Slack의 Claude Tag가 Team·Enterprise 요금제에서 정식 출시됐다고 밝혔습니다. Claude가 추가된 채널에서 Claude를 태그해 일을 맡길 수 있습니다. [1]",
+    "같은 날 Intuit QuickBooks를 Claude에 추가할 수 있게 됐습니다. QuickBooks에서 거래를 분류하고, 계정을 대사하고, 청구서를 관리하는 플러그인입니다. [1]"
+  ],
+  "impact": [
+    "Slack을 쓰는 Team·Enterprise 조직은 채널 안에서 Claude를 태그해 작업을 맡기는 방식을 정식 기능으로 쓸 수 있습니다. 채널에 Claude가 추가되어 있어야 합니다. [1]",
+    "QuickBooks로 회계 업무를 하는 분은 Claude 안에서 거래 분류나 청구서 관리를 맡길 수 있습니다. 회계 결과는 원장과 대조해 확인하세요. 요금제별 제공 여부는 공식 변경 기록을 확인하세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "Claude Help Center — Release notes (Claude Tag in Slack is now generally available, Intuit QuickBooks in Claude is now available)",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "publishedAt": "2026-12-08"
+    }
+  ],
+  "visual": [
+    "claude-slack-tag-ga",
+    "claude-quickbooks-plugin"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}

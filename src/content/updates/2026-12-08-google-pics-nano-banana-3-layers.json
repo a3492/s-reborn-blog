@@ -1,0 +1,40 @@
+{
+  "title": "Google Pics, Nano Banana 3로 업그레이드 — 레이어 편집, 원클릭 배경 제거, 영감 갤러리",
+  "description": "Google Workspace Updates의 2026년 12월 8일 공지를 기준으로, Google Pics가 이미지 모델 Nano Banana 3로 업그레이드되고 레이어 기반 편집과 투명 배경, 영감 갤러리가 추가된 내용을 정리합니다.",
+  "date": "2026-12-09",
+  "officialDate": "2026-12-08",
+  "tool": "Google Pics",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "이번 공지 이전의 Google Pics 편집 방식은 공지에 구체적으로 적혀 있지 않습니다. 공지는 이번 변경을 Nano Banana 3로의 ‘업그레이드’와 새 편집 기능 ‘도입’으로 설명합니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 8일 Google은 Google Pics를 Nano Banana 3로 업그레이드하기 시작했으며, 레이어 기반 정밀 편집, 투명 배경, 다시 활용(remix)할 수 있는 영감 갤러리를 도입한다고 밝혔습니다. 독립 Pics 앱과 Google Drive 연동에서 쓸 수 있고, 대부분의 편집 기능은 Slides와 Docs 연동에서도 제공됩니다. [1]",
+    "이미지 생성·편집: 여러 번 이어서 수정해도 일관성이 유지되고, 이미지 속 글자 표현과 자연스러운 조명이 개선됐다고 설명했습니다. [1]",
+    "영감 갤러리: 미리 모아 둔 예시에서 시작해 직접 편집하거나 스타일 참고로 쓸 수 있습니다. [1]",
+    "객체 편집: 이미지 속 객체를 클릭 한 번으로 지우거나 바꿀 수 있고, 부분 편집에 참고 이미지를 쓸 수 있게 됐습니다. [1]",
+    "레이어 편집: 이미지 속 객체를 독립된 레이어로 분리해 실시간으로 옮기고, 크기 조절, 회전, 자르기를 할 수 있습니다. 나머지 이미지에 영향을 주지 않고 레이어에만 프롬프트를 적용하거나 레이어를 추가할 수 있으며, 이후 Nano Banana 3로 레이어를 장면에 다시 합쳐 자연스러운 그림자, 위치, 조명을 맞춥니다. [1]",
+    "원클릭 배경 제거: 클릭 한 번으로 피사체를 투명 배경 위에 분리해 그래픽, 아이콘, 제품 이미지를 프레젠테이션이나 문서에 깔끔하게 넣을 수 있습니다. [1]",
+    "별도 관리자 제어나 이용자 설정은 없습니다. 신속 출시 도메인은 2026년 12월 8일부터, 예약 출시 도메인은 2026년 12월 15일부터 1~3일에 걸쳐 완전 적용됩니다. Nano Banana 3는 Pics에서 이미지 생성을 지원하던 모든 언어로 적용되지만, 새 기능은 현재 영어로만 제공되고 다른 언어는 추후 지원 예정입니다. [1]"
+  ],
+  "impact": [
+    "Slides나 Docs에서 발표 자료나 제안서를 꾸미는 분은 다른 도구로 옮기지 않고 이미지 속 객체를 레이어로 나눠 위치와 크기를 조정할 수 있습니다. [1]",
+    "새 편집 기능이 현재 영어로만 제공되므로, 한국어 환경에서는 일부 기능이 아직 보이지 않을 수 있습니다. 도메인 출시 방식과 에디션별 제공 여부는 공식 공지를 확인하세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "Google Workspace Updates — Google Pics upgrades to Nano Banana 3 with layer editing, one-click image tools, and visual inspiration",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html",
+      "publishedAt": "2026-12-08"
+    }
+  ],
+  "visual": [
+    "pics-nano-banana-3",
+    "pics-layer-editing"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}

@@ -1,0 +1,37 @@
+{
+  "title": "ChatGPT, dot 전용 이메일 주소 추가와 Real Estate Agent 플러그인 출시",
+  "description": "OpenAI ChatGPT 릴리스 노트의 2026년 12월 8일 항목을 기준으로, dot에 이메일 주소를 만들어 받은편지함에서 일을 맡기는 기능과 Real Estate Agent 플러그인을 정리합니다.",
+  "date": "2026-12-09",
+  "officialDate": "2026-12-08",
+  "tool": "ChatGPT",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "dot은 ChatGPT 안에서 대화 사이에도 계속 일하는 능동형 도우미입니다. 이번 발표 이전에는 dot 전용 이메일 주소가 공식 릴리스 노트에 안내되지 않았습니다."
+  ],
+  "after": [
+    "이메일 주소: 2026년 12월 8일 OpenAI는 dot에 전용 이메일 주소를 만들어 받은편지함에서 일을 맡길 수 있다고 밝혔습니다. 메일 스레드나 첨부파일을 전달하거나, 대화에 dot을 참조(CC)로 넣고 어떻게 도울지 알려 주면 됩니다. dot은 이용자에게 답장을 보내고 진행 상황을 알려 줄 수 있습니다. [1]",
+    "받은편지함을 ChatGPT에 연결할 필요는 없으며, dot은 이용자 본인이 보낸 이메일과 지시에만 응답합니다. 예를 들어 견적서와 청구서를 비교해 달라고 하거나, 일정 조율 스레드에서 모두에게 맞는 시간을 찾아 달라고 할 수 있습니다. [1]",
+    "시작하려면 dot에게 이메일 주소 설정을 요청하거나, 웹·데스크톱에서 dot 프로필을 열어 설정합니다. ChatGPT Pro와 Business 요금제에 전 세계적으로 순차 적용되며, Enterprise에서는 미리보기 기간 동안 기본 꺼짐이고 관리자가 워크스페이스 설정에서 켤 수 있습니다. [1]",
+    "Real Estate Agent 플러그인: 같은 날 주거용 부동산 중개인이 매물·마케팅 자료를 준비하고, 부동산을 비교하고, 거래 마감을 정리하고, 고객 후속 연락을 작성하도록 돕는 Real Estate Agent 플러그인이 안내됐습니다. ChatGPT의 Plugins에서 찾거나 Real Estate 모음에서 관련 도구를 볼 수 있습니다. 웹과 데스크톱에서 ChatGPT Plus, Pro, ChatGPT Business Standard·Premium에 제공되며, 일부 작업은 별도 앱 연결이 필요하거나 계정의 도구에 따라 달라집니다. [1]"
+  ],
+  "impact": [
+    "메일로 들어오는 일을 ChatGPT 창을 열지 않고 전달이나 참조만으로 dot에게 넘길 수 있게 됐습니다. dot이 이용자 본인의 메일에만 응답한다는 점은 외부인이 dot에 직접 지시하지 못한다는 뜻이지만, 전달하는 메일에 개인정보가 있다면 보내기 전에 확인하는 것이 좋습니다. [1]",
+    "Enterprise 조직은 기본적으로 꺼져 있으므로, 필요하면 관리자 설정을 확인해야 합니다. 요금제별 제공 여부는 공식 릴리스 노트를 확인하세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "OpenAI Help Center — ChatGPT release notes (December 8, 2026: Email your dot, Real Estate Agent in ChatGPT)",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-08"
+    }
+  ],
+  "visual": [
+    "chatgpt-dot-email",
+    "chatgpt-real-estate-agent"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}

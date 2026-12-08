@@ -1,5 +1,5 @@
 ---
-interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' | 'chatgpt-composer-predictions' | 'chatgpt-composer-predictions-flow' | 'forms-shared-drive-upload' | 'forms-shared-drive-folders' | 'sheets-canvas-languages' | 'sheets-canvas-language-flow' }
+interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' | 'chatgpt-composer-predictions' | 'chatgpt-composer-predictions-flow' | 'forms-shared-drive-upload' | 'forms-shared-drive-folders' | 'sheets-canvas-languages' | 'sheets-canvas-language-flow' | 'gemini-notebook-comics' | 'gemini-notebook-comics-steps' | 'gemini-nano-banana-3' | 'gemini-custom-style-flow' | 'pics-nano-banana-3' | 'pics-layer-editing' | 'meet-notes-languages' | 'meet-notes-format-by-language' | 'chatgpt-dot-email' | 'chatgpt-real-estate-agent' | 'claude-slack-tag-ga' | 'claude-quickbooks-plugin' | 'claude-plugins-page-enterprise' | 'claude-tag-github-readonly' }
 const {kind}=Astro.props;
 ---
 {kind==='gemini-notebook-rename' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
@@ -202,6 +202,133 @@ const {kind}=Astro.props;
 <text x="26" y="214" font-size="14">스프레드시트 데이터</text><text class="editorial-note" x="394" y="214" text-anchor="end" font-size="14">번역 없이 그대로 표시</text>
 </svg>
 <figcaption>직접 제작한 개념도. 공식 화면을 옮긴 것이 아니며, 세부 동작은 공식 공지를 확인하세요.</figcaption>
+</figure> : kind==='gemini-notebook-comics' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 250" role="img" aria-label="Gemini Notebook Studio 패널의 산출물에 만화(Comic)가 새로 추가되어, 노트나 아이디어를 이야기를 전달하거나 핵심 개념을 설명하는 만화로 만들 수 있다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="50" rx="8"/><text x="210" y="43" text-anchor="middle" font-size="17">Gemini Notebook · Studio 패널</text>
+<path class="editorial-accent" d="M210 66v22m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="92" width="192" height="146" rx="8"/><text class="editorial-note" x="26" y="114" font-size="14">기존 산출물</text>
+<text x="26" y="142" font-size="14">오디오 · 동영상 개요</text><text x="26" y="168" font-size="14">인포그래픽 · 슬라이드</text><text x="26" y="194" font-size="14">플래시카드 등</text>
+<rect class="editorial-box" x="216" y="92" width="192" height="146" rx="8"/><text class="editorial-note" x="230" y="114" font-size="14">새로 추가</text>
+<text x="230" y="146" font-size="18">Comic (만화)</text><text x="230" y="176" font-size="14">노트 · 아이디어를</text><text x="230" y="198" font-size="14">만화로 표현</text><text class="editorial-note" x="230" y="224" font-size="13">이미지 모델 Nano Banana 3</text>
+</svg>
+<figcaption>직접 제작한 개념도. 기존 Studio 산출물 목록은 도움말 주제 목록 기준이며, 제공 범위는 공식 발표를 확인하세요.</figcaption>
+</figure> : kind==='gemini-notebook-comics-steps' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 250" role="img" aria-label="Gemini Notebook에서 만화를 만드는 순서. Studio 패널에서 Comic을 선택하고, 그림 스타일, 언어, 형식, 길이를 고른 뒤, 수정하려면 만화를 열고 Revise를 선택한다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="226" rx="8"/><text x="210" y="38" text-anchor="middle" font-size="17">만화 만드는 순서</text><path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">1</text><text x="52" y="78" font-size="15">웹 또는 모바일에서 Gemini Notebook 열기</text>
+<text class="editorial-note" x="26" y="116" font-size="14">2</text><text x="52" y="116" font-size="15">Studio 패널에서 ‘Comic’ 선택</text>
+<text class="editorial-note" x="26" y="154" font-size="14">3</text><text x="52" y="154" font-size="15">그림 스타일 · 언어 · 형식 · 길이 선택</text>
+<text class="editorial-note" x="26" y="192" font-size="14">4</text><text x="52" y="192" font-size="15">고칠 때는 만화를 열고 ‘Revise’ 선택</text>
+<text class="editorial-note" x="52" y="220" font-size="13">모바일은 세로 모드로 쪽 단위 읽기</text>
+</svg>
+<figcaption>직접 제작한 개념도. 공식 화면을 옮긴 것이 아니며, 메뉴 이름은 공식 발표 기준입니다.</figcaption>
+</figure> : kind==='gemini-nano-banana-3' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 260" role="img" aria-label="Gemini 앱에 이미지 모델 Nano Banana 3와 새로 디자인된 이미지 경험이 도입되어 새 갤러리, 맞춤 스타일, 객체별 편집, 투명 배경 생성이 제공된다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="56" rx="8"/><text x="210" y="36" text-anchor="middle" font-size="17">Gemini 앱 · Nano Banana 3</text><text class="editorial-note" x="210" y="57" text-anchor="middle" font-size="13">새 이미지 생성 모델 + 새로 디자인된 이미지 경험</text>
+<path class="editorial-accent" d="M110 72v22m-5-6 5 6 5-6 M310 72v22m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="98" width="192" height="70" rx="8"/><text x="108" y="128" text-anchor="middle" font-size="16">새 갤러리</text><text class="editorial-note" x="108" y="150" text-anchor="middle" font-size="13">템플릿 · 스타일에서 시작</text>
+<rect class="editorial-box" x="216" y="98" width="192" height="70" rx="8"/><text x="312" y="128" text-anchor="middle" font-size="16">맞춤 스타일</text><text class="editorial-note" x="312" y="150" text-anchor="middle" font-size="13">@스타일 이름으로 불러오기</text>
+<rect class="editorial-box" x="12" y="180" width="192" height="70" rx="8"/><text x="108" y="210" text-anchor="middle" font-size="16">객체별 편집</text><text class="editorial-note" x="108" y="232" text-anchor="middle" font-size="13">개별 객체만 골라 수정</text>
+<rect class="editorial-box" x="216" y="180" width="192" height="70" rx="8"/><text x="312" y="210" text-anchor="middle" font-size="16">투명 배경</text><text class="editorial-note" x="312" y="232" text-anchor="middle" font-size="13">스티커 · 아이콘 소재</text>
+</svg>
+<figcaption>직접 제작한 개념도. 생성된 이미지에는 SynthID 워터마크와 C2PA 콘텐츠 자격 증명이 포함되며, 세부 내용은 공식 발표를 확인하세요.</figcaption>
+</figure> : kind==='gemini-custom-style-flow' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="참고 이미지를 올리거나 색과 글꼴을 저장해 맞춤 스타일을 만들고, @스타일 이름으로 부르면 만들거나 편집하는 이미지에 그 스타일이 적용된다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="50" rx="8"/><text x="210" y="42" text-anchor="middle" font-size="15">참고 이미지 올리기 · 좋아하는 색과 글꼴 저장</text>
+<path class="editorial-accent" d="M210 66v24m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="94" width="396" height="50" rx="8"/><text x="210" y="124" text-anchor="middle" font-size="16">맞춤 스타일 만들기 (공유 가능)</text>
+<path class="editorial-accent" d="M210 148v24m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="176" width="396" height="44" rx="8"/><text x="210" y="204" text-anchor="middle" font-size="15">@스타일 이름으로 호출 → 생성 · 편집 이미지에 적용</text>
+</svg>
+<figcaption>직접 제작한 개념도. 스타일 적용 범위는 공식 발표를 확인하세요.</figcaption>
+</figure> : kind==='pics-nano-banana-3' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 250" role="img" aria-label="Google Pics가 Nano Banana 3로 업그레이드되고 레이어 기반 편집, 투명 배경, 영감 갤러리가 추가된다. 독립 앱과 Drive, Slides, Docs 연동에서 쓸 수 있다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="56" rx="8"/><text x="210" y="36" text-anchor="middle" font-size="17">Google Pics → Nano Banana 3</text><text class="editorial-note" x="210" y="57" text-anchor="middle" font-size="13">독립 앱 · Drive 연동 · Slides/Docs 연동(대부분 편집 기능)</text>
+<path class="editorial-accent" d="M210 72v20m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="96" width="126" height="84" rx="8"/><text x="75" y="130" text-anchor="middle" font-size="15">레이어 기반</text><text x="75" y="152" text-anchor="middle" font-size="15">정밀 편집</text>
+<rect class="editorial-box" x="147" y="96" width="126" height="84" rx="8"/><text x="210" y="130" text-anchor="middle" font-size="15">투명 배경</text><text x="210" y="152" text-anchor="middle" font-size="15">원클릭 배경 제거</text>
+<rect class="editorial-box" x="282" y="96" width="126" height="84" rx="8"/><text x="345" y="130" text-anchor="middle" font-size="15">영감 갤러리</text><text x="345" y="152" text-anchor="middle" font-size="15">예시 다시 활용</text>
+<text class="editorial-note" x="210" y="210" text-anchor="middle" font-size="13">새 기능은 현재 영어로만 제공 · 다른 언어는 추후</text>
+</svg>
+<figcaption>직접 제작한 개념도. 출시 일정과 제공 대상 에디션은 공식 공지를 확인하세요.</figcaption>
+</figure> : kind==='pics-layer-editing' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="Google Pics 레이어 편집 흐름. 이미지 속 객체를 독립 레이어로 분리하고, 옮기기, 크기 조절, 회전, 자르기와 레이어별 프롬프트를 적용한 뒤, Nano Banana 3로 장면에 다시 합쳐 그림자와 조명을 맞춘다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="50" rx="8"/><text x="210" y="42" text-anchor="middle" font-size="16">이미지 속 객체를 독립 레이어로 분리</text>
+<path class="editorial-accent" d="M210 66v24m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="94" width="396" height="50" rx="8"/><text x="210" y="116" text-anchor="middle" font-size="15">옮기기 · 크기 조절 · 회전 · 자르기</text><text class="editorial-note" x="210" y="136" text-anchor="middle" font-size="13">레이어에만 프롬프트 · 레이어 추가</text>
+<path class="editorial-accent" d="M210 148v24m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="176" width="396" height="44" rx="8"/><text x="210" y="204" text-anchor="middle" font-size="15">Nano Banana 3로 장면에 다시 합치기 (그림자 · 조명)</text>
+</svg>
+<figcaption>직접 제작한 개념도. 공식 화면을 옮긴 것이 아니며, 세부 동작은 공식 공지를 확인하세요.</figcaption>
+</figure> : kind==='meet-notes-languages' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="Google Meet의 Take notes for me, 회의 스크립트, 녹화 자막의 지원 음성 언어가 한국어를 포함한 8개에서 25개로 확대된다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="84" rx="8"/><text class="editorial-note" x="26" y="33" font-size="14">이전</text><text x="26" y="60" font-size="17">지원 음성 언어 8개</text><text class="editorial-note" x="26" y="82" font-size="13">영어 · 한국어 · 일본어 · 스페인어 등</text>
+<path class="editorial-accent" d="M210 100v22m-5-6 5 6 5-6"/>
+<text class="editorial-note" x="225" y="116" font-size="13">지원 언어 확대</text>
+<rect class="editorial-box" x="12" y="128" width="396" height="90" rx="8"/><text class="editorial-note" x="26" y="149" font-size="14">이후</text><text x="26" y="176" font-size="17">지원 음성 언어 25개</text><text class="editorial-note" x="26" y="200" font-size="13">아랍어 · 중국어 · 베트남어 · 태국어 등 추가</text>
+</svg>
+<figcaption>직접 제작한 개념도. 추가 언어 목록과 제공 대상 에디션은 공식 공지를 확인하세요.</figcaption>
+</figure> : kind==='meet-notes-format-by-language' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 220" role="img" aria-label="기존 8개 언어로 진행한 회의는 Quick notes 요약 탭과 Longer notes 길이 옵션을 쓸 수 있고, 새로 추가된 언어로 진행한 회의는 표준 길이 노트가 생성된다.">
+<rect class="editorial-box" x="8" y="12" width="196" height="196" rx="8"/><text x="106" y="40" text-anchor="middle" font-size="16">기존 8개 언어</text><text class="editorial-note" x="106" y="62" text-anchor="middle" font-size="13">한국어 포함</text><path class="editorial-rule" d="M22 76h168"/>
+<text x="106" y="106" text-anchor="middle" font-size="14">Quick notes 요약 탭</text><text x="106" y="134" text-anchor="middle" font-size="14">Longer notes 길이 옵션</text><text x="106" y="162" text-anchor="middle" font-size="14">표준 길이 노트</text>
+<rect class="editorial-box" x="216" y="12" width="196" height="196" rx="8"/><text x="314" y="40" text-anchor="middle" font-size="16">새로 추가된 언어</text><text class="editorial-note" x="314" y="62" text-anchor="middle" font-size="13">이번 확대분</text><path class="editorial-rule" d="M230 76h168"/>
+<text x="314" y="120" text-anchor="middle" font-size="14">표준(Standard) 길이</text><text x="314" y="146" text-anchor="middle" font-size="14">노트 생성</text>
+</svg>
+<figcaption>직접 제작한 개념도. 회의마다 음성 언어 하나를 고르며, 자동 기록은 주최자가 설정한 회의 언어를 따릅니다.</figcaption>
+</figure> : kind==='chatgpt-dot-email' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="이용자가 메일 스레드를 dot 전용 이메일 주소로 전달하거나 참조로 넣고 할 일을 알려 주면, dot이 이용자에게 답장과 진행 상황을 보낸다. 받은편지함 연결은 필요 없다.">
+<rect class="editorial-box" x="12" y="12" width="180" height="90" rx="8"/><text x="102" y="48" text-anchor="middle" font-size="16">이용자의 받은편지함</text><text class="editorial-note" x="102" y="74" text-anchor="middle" font-size="13">스레드 · 첨부파일</text>
+<rect class="editorial-box" x="228" y="12" width="180" height="90" rx="8"/><text x="318" y="48" text-anchor="middle" font-size="16">dot 전용 이메일</text><text class="editorial-note" x="318" y="74" text-anchor="middle" font-size="13">ChatGPT 안의 dot</text>
+<path class="editorial-accent" d="M194 42h30m-7-5 7 5-7 5"/>
+<text class="editorial-note" x="209" y="30" text-anchor="middle" font-size="11">전달 · CC</text>
+<path class="editorial-accent" d="M226 76h-30m7-5-7 5 7 5"/>
+<rect class="editorial-box" x="12" y="130" width="396" height="88" rx="8"/><text x="210" y="158" text-anchor="middle" font-size="15">받은편지함을 ChatGPT에 연결할 필요 없음</text><text class="editorial-note" x="210" y="184" text-anchor="middle" font-size="13">dot은 이용자 본인이 보낸 이메일과 지시에만 응답</text><text class="editorial-note" x="210" y="206" text-anchor="middle" font-size="13">dot에게 요청하거나 dot 프로필에서 주소 설정</text>
+</svg>
+<figcaption>직접 제작한 개념도. 요금제별 제공 여부와 Enterprise 기본 설정은 공식 릴리스 노트를 확인하세요.</figcaption>
+</figure> : kind==='chatgpt-real-estate-agent' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 220" role="img" aria-label="ChatGPT Plugins에서 Real Estate Agent 플러그인을 찾으면 매물과 마케팅 자료 준비, 부동산 비교, 거래 마감 정리, 고객 후속 연락 작성을 돕는다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="48" rx="8"/><text x="210" y="42" text-anchor="middle" font-size="16">ChatGPT · Plugins → Real Estate Agent</text>
+<path class="editorial-accent" d="M210 64v20m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="88" width="192" height="56" rx="8"/><text x="108" y="122" text-anchor="middle" font-size="15">매물 · 마케팅 자료 준비</text>
+<rect class="editorial-box" x="216" y="88" width="192" height="56" rx="8"/><text x="312" y="122" text-anchor="middle" font-size="15">부동산 비교</text>
+<rect class="editorial-box" x="12" y="152" width="192" height="56" rx="8"/><text x="108" y="186" text-anchor="middle" font-size="15">거래 마감 정리</text>
+<rect class="editorial-box" x="216" y="152" width="192" height="56" rx="8"/><text x="312" y="186" text-anchor="middle" font-size="15">고객 후속 연락 작성</text>
+</svg>
+<figcaption>직접 제작한 개념도. 일부 작업은 별도 앱 연결이 필요할 수 있으며, 제공 대상은 공식 릴리스 노트를 확인하세요.</figcaption>
+</figure> : kind==='claude-slack-tag-ga' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 220" role="img" aria-label="Slack 채널에 추가된 Claude를 태그하면 Claude에게 일을 맡길 수 있다. Claude Tag는 Team과 Enterprise 요금제에서 정식 출시됐다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="56" rx="8"/><text x="210" y="36" text-anchor="middle" font-size="17">Slack 채널 + Claude</text><text class="editorial-note" x="210" y="57" text-anchor="middle" font-size="13">채널에 Claude가 추가되어 있음</text>
+<path class="editorial-accent" d="M210 72v24m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="100" width="396" height="50" rx="8"/><text x="210" y="130" text-anchor="middle" font-size="16">채널에서 Claude 태그 → 일 맡기기</text>
+<path class="editorial-accent" d="M210 154v20m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="178" width="396" height="34" rx="8"/><text x="210" y="200" text-anchor="middle" font-size="14">Team · Enterprise 요금제 정식 출시 (GA)</text>
+</svg>
+<figcaption>직접 제작한 개념도. 제공 대상과 설정은 공식 변경 기록을 확인하세요.</figcaption>
+</figure> : kind==='claude-quickbooks-plugin' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 200" role="img" aria-label="Claude에 Intuit QuickBooks 플러그인을 추가하면 QuickBooks의 거래 분류, 계정 대사, 청구서 관리를 도울 수 있다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="48" rx="8"/><text x="210" y="42" text-anchor="middle" font-size="16">Claude + Intuit QuickBooks 플러그인</text>
+<path class="editorial-accent" d="M75 64v22m-5-6 5 6 5-6 M210 64v22m-5-6 5 6 5-6 M345 64v22m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="90" width="126" height="98" rx="8"/><text x="75" y="144" text-anchor="middle" font-size="15">거래 분류</text>
+<rect class="editorial-box" x="147" y="90" width="126" height="98" rx="8"/><text x="210" y="144" text-anchor="middle" font-size="15">계정 대사</text>
+<rect class="editorial-box" x="282" y="90" width="126" height="98" rx="8"/><text x="345" y="144" text-anchor="middle" font-size="15">청구서 관리</text>
+</svg>
+<figcaption>직접 제작한 개념도. 회계 결과는 원장과 대조해 확인하고, 제공 범위는 공식 변경 기록을 확인하세요.</figcaption>
+</figure> : kind==='claude-plugins-page-enterprise' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 220" role="img" aria-label="Claude Plugins 페이지는 2026년 11월 30일 Team 요금제에 순차 적용되기 시작했고, 2026년 12월 7일 Enterprise 요금제에서도 제공된다. 직접 만든 플러그인이 먼저 표시된다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="70" rx="8"/><text class="editorial-note" x="26" y="34" font-size="14">11월 30일</text><text x="26" y="62" font-size="16">Plugins 페이지 · Team 요금제 순차 적용 시작</text>
+<path class="editorial-accent" d="M210 86v24m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="114" width="396" height="94" rx="8"/><text class="editorial-note" x="26" y="136" font-size="14">12월 7일</text><text x="26" y="164" font-size="16">Enterprise 요금제에서도 제공</text><text class="editorial-note" x="26" y="190" font-size="13">하나의 Plugins 페이지 · 직접 만든 플러그인 먼저 표시</text>
+</svg>
+<figcaption>직접 제작한 개념도. 날짜는 Anthropic Claude 변경 기록 기준입니다.</figcaption>
+</figure> : kind==='claude-tag-github-readonly' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 210" role="img" aria-label="Team과 Enterprise 관리자가 읽기 전용 GitHub 접근을 허용하면, Slack 이용자가 Claude Tag로 GitHub 저장소에 대해 물을 수 있지만 Claude는 저장소를 변경하지 않는다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="50" rx="8"/><text x="210" y="42" text-anchor="middle" font-size="15">관리자: Claude Tag 읽기 전용 GitHub 접근 허용</text>
+<path class="editorial-accent" d="M210 66v22m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="8" y="92" width="196" height="106" rx="8"/><text x="106" y="124" text-anchor="middle" font-size="15">Slack에서 저장소에</text><text x="106" y="148" text-anchor="middle" font-size="15">대해 질문</text><text class="editorial-note" x="106" y="178" text-anchor="middle" font-size="13">가능</text>
+<rect class="editorial-box" x="216" y="92" width="196" height="106" rx="8"/><text x="314" y="124" text-anchor="middle" font-size="15">Claude가 저장소를</text><text x="314" y="148" text-anchor="middle" font-size="15">변경</text><text class="editorial-note" x="314" y="178" text-anchor="middle" font-size="13">하지 않음</text>
+</svg>
+<figcaption>직접 제작한 개념도. 설정 방법은 공식 변경 기록을 확인하세요.</figcaption>
 </figure> : null}
 <style>
 .editorial-figure{--figure-accent:var(--site-mint-text);margin:1.25rem 0;padding:.65rem 0;border-block:1px solid var(--site-border);color:var(--site-text);background:var(--site-bg)}

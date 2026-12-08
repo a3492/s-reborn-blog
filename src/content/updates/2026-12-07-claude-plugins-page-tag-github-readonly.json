@@ -1,0 +1,35 @@
+{
+  "title": "Claude, Enterprise에 Plugins 페이지 제공과 Claude Tag 읽기 전용 GitHub 접근 추가",
+  "description": "Anthropic Claude 변경 기록의 2026년 12월 7일 항목을 기준으로, Enterprise 요금제의 Plugins 페이지와 Slack의 Claude Tag에 추가된 읽기 전용 GitHub 접근을 정리합니다.",
+  "date": "2026-12-09",
+  "officialDate": "2026-12-07",
+  "tool": "Claude",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "Plugins 페이지는 Claude에 추가하는 것을 한곳에서 찾고 추가하고 관리하는 화면으로, 2026년 11월 30일부터 Team 요금제에 순차 적용되기 시작했고 Enterprise는 이후 제공 예정이었습니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 7일 Anthropic은 Plugins 페이지가 Enterprise 요금제에서도 제공된다고 밝혔습니다. Enterprise 요금제는 Claude에 추가하는 모든 것을 위한 하나의 Plugins 페이지를 쓰게 되며, 직접 만든 플러그인이 먼저 표시됩니다. [1]",
+    "같은 날 Claude Tag가 읽기 전용 GitHub 접근을 지원하게 됐습니다. Team·Enterprise 요금제 관리자는 Slack에서 사람들이 GitHub 저장소에 대해 Claude에게 물을 수 있게 하되, Claude가 저장소를 변경하지는 못하도록 설정할 수 있습니다. [1]"
+  ],
+  "impact": [
+    "Enterprise 조직은 플러그인을 한 화면에서 관리할 수 있고, 직접 만든 플러그인을 먼저 보게 됩니다. [1]",
+    "코드 저장소를 Slack에서 참고하려는 팀은 변경 권한 없이 질문만 허용하는 방식을 선택할 수 있습니다. 설정은 관리자가 하며, 세부 설정 방법은 공식 변경 기록을 확인하세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "Claude Help Center — Release notes (The Plugins page is now available on Enterprise plans, Claude Tag now supports read-only GitHub access)",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "publishedAt": "2026-12-07"
+    }
+  ],
+  "visual": [
+    "claude-plugins-page-enterprise",
+    "claude-tag-github-readonly"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}

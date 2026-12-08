@@ -1,0 +1,44 @@
+{
+  "title": "Gemini Notebook, Studio에 ‘Comic’ 추가 — 노트와 자료를 만화로 만들기",
+  "description": "Google의 2026년 12월 8일 공식 발표를 기준으로, Gemini Notebook(구 NotebookLM) Studio 패널에 추가된 만화(Comic) 생성 기능의 사용 순서와 수정 방법을 정리합니다.",
+  "date": "2026-12-09",
+  "officialDate": "2026-12-08",
+  "tool": "Gemini Notebook",
+  "tool_former_names": [
+    "NotebookLM"
+  ],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "Gemini Notebook의 Studio 패널에서는 오디오 개요, 동영상 개요, 인포그래픽, 슬라이드 덱, 플래시카드 같은 산출물을 만들 수 있었습니다. 이번 발표 이전에는 Studio에서 만화(Comic)를 만드는 선택지가 공식 발표에 없었습니다."
+  ],
+  "after": [
+    "2026년 12월 8일 Google은 Gemini Notebook에서 노트나 아이디어를 만화로 바꾸는 기능을 발표했습니다. 이야기를 전달하거나 핵심 개념을 설명하는 만화를 만들 수 있으며, Google의 최신 이미지 모델인 Nano Banana 3를 사용한다고 밝혔습니다. [1]",
+    "만드는 순서는 다음과 같습니다. 웹 또는 모바일(Android·iOS)에서 Gemini Notebook을 열고, 새 노트북이나 기존 노트북의 Studio 패널에서 ‘Comic’을 선택합니다. 이어서 그림 스타일, 언어, 형식, 길이를 고릅니다. [1]",
+    "내용을 고치려면 만든 만화를 열고 ‘Revise’를 선택합니다. Google은 모바일에서 세로 모드로 보면 쪽 단위로 부드럽게 넘겨 읽을 수 있다고 안내했습니다. [1]",
+    "Gemini Notebook 도움말의 주제 목록에도 ‘Generate comics in Gemini Notebook’ 항목이 있습니다. [2]"
+  ],
+  "impact": [
+    "노트북에 올린 자료나 정리한 노트를 글이 아닌 만화 형태로 다시 표현할 수 있게 됐습니다. 기존 Studio 산출물(오디오·동영상 개요, 인포그래픽 등)은 그대로 두고 선택지가 하나 늘어난 것입니다. [1]",
+    "그림 스타일, 언어, 형식, 길이를 생성 전에 고르므로, 어떤 독자에게 어떤 방식으로 보여 줄지 먼저 정해 두면 수정 횟수를 줄일 수 있습니다. 만화 속 내용도 원본 자료와 대조해 확인하는 습관이 필요합니다."
+  ],
+  "official_sources": [
+    {
+      "title": "Google — Create comics with Gemini Notebook",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "title": "Gemini Notebook Help — 도움말 홈(주제 목록에 Generate comics in Gemini Notebook)",
+      "url": "https://support.google.com/gemininotebook/",
+      "publishedAt": null
+    }
+  ],
+  "visual": [
+    "gemini-notebook-comics",
+    "gemini-notebook-comics-steps"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
