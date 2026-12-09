@@ -1,0 +1,38 @@
+{
+  "title": "Claude, Explore 베타·Security Center 정식 출시·IP 허용 목록 API 등 12월 9일 변경",
+  "description": "Anthropic Claude 변경 기록의 2026년 12월 9일 항목을 기준으로, Explore 베타, Security Center 정식 출시, IP 허용 목록 API 베타, 비동기 도구 지원, Microsoft 365 커넥터 쓰기 도구 기본 활성화를 정리합니다.",
+  "date": "2026-12-10",
+  "officialDate": "2026-12-09",
+  "tool": "Claude",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가",
+    "인터페이스"
+  ],
+  "before": [
+    "공식 변경 기록에는 이전 상태가 항목별로 자세히 적혀 있지 않습니다. 아래 기능들은 12월 9일 항목에서 새로 안내된 내용입니다. [1]"
+  ],
+  "after": [
+    "Explore가 웹과 데스크톱에서 베타로 제공됩니다. 동료가 공유한 아티팩트를 찾아 그 위에 이어서 만들 수 있는 새 페이지입니다. [1]",
+    "Security Center가 정식 출시됐습니다. Claude Enterprise의 소유자와 소유자가 지정한 구성원이 채팅, Cowork, Claude Code의 보안 설정을 한곳에서 검토할 수 있습니다. [1]",
+    "Claude Enterprise와 Claude Console 조직이 Admin API로 IP 허용 목록을 관리할 수 있게 됐습니다(베타). 또한 앱이 Claude에 도구가 아직 실행 중임을 알리고 결과를 나중에 보낼 수 있어, 기다리는 동안 Claude가 작업을 계속할 수 있습니다. [1]",
+    "12월 9일부터 Microsoft 365 커넥터가 11월 9일 이전에 추가된 곳에서는 기본으로 꺼져 있던 쓰기 도구가 ‘항상 확인’ 상태로 단계적으로 켜집니다. [1]"
+  ],
+  "impact": [
+    "일반 이용자는 웹·데스크톱에서 Explore로 공유된 아티팩트를 찾아 이어서 작업할 수 있습니다. [1]",
+    "Enterprise·Console 관리자는 Security Center와 IP 허용 목록 API를 확인하세요. Microsoft 365 커넥터를 쓰는 조직은 쓰기 도구가 켜지는 시점과 확인 방식이 달라지므로 관리자 설정을 점검하는 것이 좋습니다. 요금제별 제공 여부는 공식 변경 기록을 확인하세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "Claude Help Center — Release notes (Explore is now in beta, Security Center is now generally available, IP Allowlist API is now available in beta, Async tools now keep Claude working, Microsoft 365 connector write tools turning on by default)",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "publishedAt": "2026-12-09"
+    }
+  ],
+  "visual": [
+    "claude-explore-security-center",
+    "claude-admin-controls-dec9"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}

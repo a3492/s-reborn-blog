@@ -1,0 +1,38 @@
+{
+  "title": "Gemini Notebook, 관리자 콘솔 Gemini 보고서에 사용 지표 추가",
+  "description": "Google Workspace Updates의 2026년 12월 9일 발표를 기준으로, Gemini Notebook 사용 지표가 관리자 콘솔 Gemini 보고서 대시보드에 추가된 내용을 정리합니다.",
+  "date": "2026-12-10",
+  "officialDate": "2026-12-09",
+  "tool": "Gemini Notebook",
+  "tool_former_names": [
+    "NotebookLM"
+  ],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "Gemini Notebook에는 관리자 콘솔의 감사 로그가 이미 제공되고 있었습니다. 조직 단위·사용자 단위 사용 현황을 Gemini 보고서에서 보는 기능은 이번 발표 전에는 없었습니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 9일 Google은 관리자 콘솔의 Gemini 보고서 대시보드에서 Gemini Notebook 사용 지표를 볼 수 있다고 발표했습니다. [1]",
+    "조직 단위 사용 화면에서는 Gemini Notebook에서 콘텐츠가 요약되거나 생성된 횟수와 고유 사용자 수를 날짜 범위, 조직 단위(OU), 그룹별로 볼 수 있습니다. 사용자 단위 화면에서는 개인별 도입 수준을 다른 Workspace 앱과 함께 보고 데이터를 내보낼 수 있습니다. [1]",
+    "Admin SDK Reports API(gemini_in_workspace_apps)나 BigQuery 로그 내보내기로도 사용 이벤트를 조회할 수 있습니다. 이 기능은 기본으로 제공되며 일반 이용자용 설정은 없습니다. [1]"
+  ],
+  "impact": [
+    "일반 이용자의 화면과 사용법은 달라지지 않습니다. 이 변경은 Gemini 보고서에 접근할 수 있는 Workspace 관리자에게 해당합니다. [1]",
+    "조직에서 Gemini Notebook을 쓰고 있다면 관리자가 도입 현황을 확인하고 교육이 필요한 팀을 파악하는 데 쓸 수 있습니다. 제공 대상은 공식 발표를 확인하세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "Google Workspace Updates — View Gemini Notebook usage metrics in the Gemini reports dashboard in the Admin console",
+      "url": "https://workspaceupdates.googleblog.com/",
+      "publishedAt": "2026-12-09"
+    }
+  ],
+  "visual": [
+    "gemini-notebook-admin-usage",
+    "gemini-notebook-admin-usage-flow"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}

@@ -1,0 +1,36 @@
+{
+  "title": "ChatGPT Health, 검사 결과 연결과 예약 찾기 추가(미국)",
+  "description": "OpenAI ChatGPT 릴리스 노트의 2026년 12월 9일 항목을 기준으로, Health에서 Labcorp·Quest Diagnostics 검사 결과를 연결하는 기능과 Zocdoc·검사 기관 예약 찾기 개선을 정리합니다.",
+  "date": "2026-12-10",
+  "officialDate": "2026-12-09",
+  "tool": "ChatGPT",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "12월 9일 항목은 이전 상태를 따로 설명하지 않습니다. 이번 발표로 Health에 검사 결과 연결과 예약 찾기 기능이 추가됐습니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 9일 OpenAI는 ChatGPT Health에서 Labcorp와 Quest Diagnostics의 검사 결과를 연결해 시간에 따른 변화를 보거나 다음 진료 방문 때 물어볼 질문을 준비할 수 있다고 밝혔습니다. [1]",
+    "Zocdoc을 통한 진료 예약 가능 시간과 Labcorp·Quest Diagnostics의 검사 예약을 더 쉽게 찾을 수 있습니다. 예약은 안내된 링크를 따라 해당 사이트에서 진행합니다. [1]",
+    "미국 ChatGPT Free, Go, Plus, Pro 이용자에게 단계적으로 제공됩니다. [1]"
+  ],
+  "impact": [
+    "미국 이용자는 Health에서 검사 결과를 연결하고 예약 가능 시간을 찾는 데 쓸 수 있습니다. 한국을 포함한 다른 지역은 이번 발표의 제공 대상이 아닙니다. [1]",
+    "ChatGPT에 연결하는 개인 건강 정보는 본인이 범위를 확인하고 결정하세요. 이 글은 기능 변경만 정리하며 의학적 판단을 제공하지 않습니다. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "OpenAI Help Center — ChatGPT release notes (Connect your lab results and find healthcare appointments in ChatGPT)",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-09"
+    }
+  ],
+  "visual": [
+    "chatgpt-health-labs",
+    "chatgpt-health-labs-flow"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
