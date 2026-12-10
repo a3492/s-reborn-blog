@@ -1,0 +1,37 @@
+{
+  "title": "Claude Duet 연구 미리보기 종료(12/10)와 12월 9일 변경 — Explore 베타, Security Center 정식 출시 등",
+  "description": "Anthropic Claude 변경 기록을 기준으로, 2026년 12월 10일 Claude Duet의 연구 미리보기 종료와 12월 9일의 주요 변경(Explore 베타, Security Center 정식 출시, Async tools, CMEK 등)을 한 항목으로 정리합니다. 기준일은 12월 10일입니다.",
+  "date": "2026-12-11",
+  "officialDate": "2026-12-10",
+  "tool": "Claude",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "Claude Duet은 연구 미리보기 단계였습니다. 12월 9일 이전에는 Explore 페이지, Security Center 정식 제공, Unified Claude의 고객 관리 암호화 키 지원이 변경 기록에 없었습니다. [1]"
+  ],
+  "after": [
+    "[12월 10일] Claude Duet은 연결된 도구(이메일, 캘린더 등)를 확인하고 요청을 기다리지 않고 일을 이어받는 선제적 에이전트로, 연구 미리보기를 마쳤다고 안내됐습니다. Pro, Max, Ultra, Team 요금제에서 쓸 수 있습니다. [1]",
+    "[12월 9일] Explore가 웹과 데스크톱에서 베타로 열렸습니다. 동료가 공유한 아티팩트를 찾아 이어서 만드는 페이지입니다. [1]",
+    "[12월 9일] Security Center가 정식 출시되어, Claude Enterprise 소유자와 소유자가 지정한 구성원이 채팅, Cowork, Claude Code의 보안 설정을 검토할 수 있습니다. Unified Claude는 고객 관리 암호화 키(CMEK)와 함께 쓸 수 있게 됐습니다. [1]",
+    "[12월 9일] 개발자 쪽에서는 Async tools(도구 실행이 끝나기 전에 앱이 ‘실행 중’을 알리고 결과를 나중에 보내는 방식)와 Claude Managed Agents 사용자 정의 도구의 auto 권한 정책(베타)이 추가됐습니다. 이 밖의 12월 9일 항목은 공식 변경 기록에서 확인하세요. [1]"
+  ],
+  "impact": [
+    "Pro·Max·Ultra·Team 이용자는 Duet을 미리보기가 아닌 정식 기능으로 검토할 수 있습니다. 이메일과 캘린더 같은 도구를 연결하는 기능이므로 연결 범위를 먼저 정하세요. [1]",
+    "Enterprise 관리자는 Security Center와 CMEK 지원으로 보안 설정 검토 방식을 점검할 수 있습니다. Explore는 베타이므로 조직 내 공유 규칙과 함께 시험해 보세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "Claude Help Center — Release notes (Claude Duet is out of research preview; Dec 9 entries)",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "publishedAt": "2026-12-10"
+    }
+  ],
+  "visual": [
+    "claude-duet-and-dec9-changes",
+    "claude-duet-status"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}

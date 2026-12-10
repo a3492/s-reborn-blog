@@ -1,5 +1,5 @@
 ---
-interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' | 'chatgpt-composer-predictions' | 'chatgpt-composer-predictions-flow' | 'forms-shared-drive-upload' | 'forms-shared-drive-folders' | 'sheets-canvas-languages' | 'sheets-canvas-language-flow' | 'gemini-notebook-comics' | 'gemini-notebook-comics-steps' | 'gemini-nano-banana-3' | 'gemini-custom-style-flow' | 'pics-nano-banana-3' | 'pics-layer-editing' | 'meet-notes-languages' | 'meet-notes-format-by-language' | 'chatgpt-dot-email' | 'chatgpt-real-estate-agent' | 'claude-slack-tag-ga' | 'claude-quickbooks-plugin' | 'claude-plugins-page-enterprise' | 'claude-tag-github-readonly' }
+interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' | 'chatgpt-composer-predictions' | 'chatgpt-composer-predictions-flow' | 'forms-shared-drive-upload' | 'forms-shared-drive-folders' | 'sheets-canvas-languages' | 'sheets-canvas-language-flow' | 'gemini-notebook-comics' | 'gemini-notebook-comics-steps' | 'gemini-nano-banana-3' | 'gemini-custom-style-flow' | 'pics-nano-banana-3' | 'pics-layer-editing' | 'meet-notes-languages' | 'meet-notes-format-by-language' | 'chatgpt-dot-email' | 'chatgpt-real-estate-agent' | 'claude-slack-tag-ga' | 'claude-quickbooks-plugin' | 'claude-plugins-page-enterprise' | 'claude-tag-github-readonly' | 'chatgpt-health-labs-appointments' | 'claude-duet-and-dec9-changes' | 'gemini-notebook-usage-metrics' | 'chatgpt-health-labs-flow' | 'claude-duet-status' | 'gemini-notebook-metrics-access' }
 const {kind}=Astro.props;
 ---
 {kind==='gemini-notebook-rename' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
@@ -329,6 +329,101 @@ const {kind}=Astro.props;
 <rect class="editorial-box" x="216" y="92" width="196" height="106" rx="8"/><text x="314" y="124" text-anchor="middle" font-size="15">Claude가 저장소를</text><text x="314" y="148" text-anchor="middle" font-size="15">변경</text><text class="editorial-note" x="314" y="178" text-anchor="middle" font-size="13">하지 않음</text>
 </svg>
 <figcaption>직접 제작한 개념도. 설정 방법은 공식 변경 기록을 확인하세요.</figcaption>
+</figure> : kind==='chatgpt-health-labs-appointments' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 250" role="img" aria-label="ChatGPT Health에서 이전에는 건강 정보를 다루던 화면에, 2026년 12월 9일부터 Labcorp와 Quest Diagnostics 검사결과 연결과 Zocdoc·검사기관 예약 찾기가 더해지는 미국 대상 기능을 보여 주는 개념도.">
+<rect class="editorial-box" x="12" y="12" width="396" height="84" rx="8"/>
+<text class="editorial-note" x="26" y="34" font-size="14">이전</text>
+<text x="26" y="62" font-size="17">ChatGPT Health</text>
+<text class="editorial-note" x="26" y="84" font-size="13">건강 관련 정보를 한곳에서 활용</text>
+<path class="editorial-accent" d="M210 100v22m-5-6 5 6 5-6"/>
+<text class="editorial-note" x="225" y="116" font-size="13">12월 9일 추가</text>
+<rect class="editorial-box" x="12" y="128" width="396" height="110" rx="8"/>
+<text class="editorial-note" x="26" y="150" font-size="14">이후 · 미국 이용자 대상</text>
+<text x="26" y="176" font-size="15">Labcorp · Quest 검사결과 연결</text>
+<text x="26" y="200" font-size="15">Zocdoc 진료 · 검사기관 예약 찾기</text>
+<text class="editorial-note" x="26" y="224" font-size="13">예약은 각 사이트에서 진행</text>
+</svg>
+<figcaption>직접 제작한 개념도. 공식 화면을 옮긴 것이 아니며, 제공 대상과 이용 방법은 공식 릴리스 노트를 확인하세요.</figcaption>
+</figure> : kind==='claude-duet-and-dec9-changes' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 250" role="img" aria-label="Claude 변경 기록 요약. 2026년 12월 9일에는 Explore 베타, Security Center 정식 출시, Async tools, 고객 관리 암호화 키 지원이 있었고, 12월 10일에는 Claude Duet이 연구 미리보기를 마쳤다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="104" rx="8"/>
+<text class="editorial-note" x="26" y="34" font-size="14">12월 9일</text>
+<text x="26" y="60" font-size="15">Explore 베타 · Security Center 정식 출시</text>
+<text x="26" y="84" font-size="15">Async tools · 고객 관리 암호화 키(CMEK)</text>
+<text class="editorial-note" x="26" y="106" font-size="13">변경 기록 중 일부만 정리</text>
+<path class="editorial-accent" d="M210 120v22m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="12" y="146" width="396" height="92" rx="8"/>
+<text class="editorial-note" x="26" y="168" font-size="14">12월 10일</text>
+<text x="26" y="196" font-size="16">Claude Duet · 연구 미리보기 종료</text>
+<text class="editorial-note" x="26" y="222" font-size="13">Pro · Max · Ultra · Team 요금제</text>
+</svg>
+<figcaption>직접 제작한 개념도. 날짜는 Anthropic Claude 변경 기록 기준이며, 전체 목록은 공식 문서를 확인하세요.</figcaption>
+</figure> : kind==='gemini-notebook-usage-metrics' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 250" role="img" aria-label="Google Workspace 관리자가 Admin 콘솔의 Gemini reports에서 Gemini Notebook 사용 지표를 조직 단위와 사용자 단위로 볼 수 있다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="50" rx="8"/>
+<text x="210" y="43" text-anchor="middle" font-size="17">Admin 콘솔 · Gemini reports</text>
+<path class="editorial-accent" d="M210 66v22m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="8" y="92" width="196" height="146" rx="8"/>
+<text class="editorial-note" x="22" y="114" font-size="14">조직 단위</text>
+<text x="22" y="142" font-size="14">Org-level usage</text>
+<text x="22" y="168" font-size="14">요약·생성 횟수와</text>
+<text x="22" y="190" font-size="14">고유 사용자 수</text>
+<rect class="editorial-box" x="216" y="92" width="196" height="146" rx="8"/>
+<text class="editorial-note" x="230" y="114" font-size="14">사용자 단위</text>
+<text x="230" y="142" font-size="14">User-level usage</text>
+<text x="230" y="168" font-size="14">사용자별 도입 수준</text>
+<text x="230" y="190" font-size="14">표·원본 데이터 내보내기</text>
+</svg>
+<figcaption>직접 제작한 개념도. 공식 화면을 옮긴 것이 아니며, 표 이름은 공식 발표 기준입니다.</figcaption>
+</figure> : kind==='chatgpt-health-labs-flow' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 250" role="img" aria-label="ChatGPT에서 검사결과를 연결하고 예약을 찾는 순서. Health를 열어 Labcorp 또는 Quest 검사결과를 연결하고, 대화에서 예약 탐색을 요청한 뒤, 안내된 링크로 Zocdoc 또는 검사기관 웹사이트에서 예약한다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="226" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">연결과 예약 탐색 순서</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">1</text>
+<text x="52" y="78" font-size="15">ChatGPT에서 Health 열기</text>
+<text class="editorial-note" x="26" y="116" font-size="14">2</text>
+<text x="52" y="116" font-size="15">Labcorp · Quest 검사결과 연결</text>
+<text class="editorial-note" x="26" y="154" font-size="14">3</text>
+<text x="52" y="154" font-size="15">대화에서 진료·검사 예약 탐색 요청</text>
+<text class="editorial-note" x="26" y="192" font-size="14">4</text>
+<text x="52" y="192" font-size="15">안내 링크로 Zocdoc·검사기관 사이트 이동</text>
+<text class="editorial-note" x="52" y="220" font-size="13">미국 Free · Go · Plus · Pro 이용자 대상 순차 제공</text>
+</svg>
+<figcaption>직접 제작한 개념도. 공식 화면을 옮긴 것이 아니며, 기능 소개일 뿐 의학적 판단을 담지 않습니다.</figcaption>
+</figure> : kind==='claude-duet-status' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 250" role="img" aria-label="Claude Duet은 연결된 도구를 확인하고 요청을 기다리지 않고 일을 이어받는 에이전트로, 2026년 12월 10일 연구 미리보기를 마쳤으며 Pro, Max, Ultra, Team 요금제에서 쓸 수 있다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="50" rx="8"/>
+<text x="210" y="43" text-anchor="middle" font-size="17">Claude Duet</text>
+<path class="editorial-accent" d="M210 66v22m-5-6 5 6 5-6"/>
+<rect class="editorial-box" x="8" y="92" width="196" height="146" rx="8"/>
+<text class="editorial-note" x="22" y="114" font-size="14">하는 일</text>
+<text x="22" y="142" font-size="14">연결된 도구 확인</text>
+<text x="22" y="168" font-size="14">이메일 · 캘린더 등</text>
+<text x="22" y="194" font-size="14">요청 없이 일 이어받기</text>
+<rect class="editorial-box" x="216" y="92" width="196" height="146" rx="8"/>
+<text class="editorial-note" x="230" y="114" font-size="14">상태 · 요금제</text>
+<text x="230" y="142" font-size="14">연구 미리보기 종료</text>
+<text x="230" y="168" font-size="14">Pro · Max</text>
+<text x="230" y="194" font-size="14">Ultra · Team</text>
+</svg>
+<figcaption>직접 제작한 개념도. 공식 화면을 옮긴 것이 아니며, 연결 범위는 공식 변경 기록을 확인하세요.</figcaption>
+</figure> : kind==='gemini-notebook-metrics-access' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 250" role="img" aria-label="관리자가 Admin 콘솔에서 생성형 AI, Gemini reports를 열어 Org-level usage 또는 User-level usage에서 Gemini Notebook 지표를 보고, 필요하면 Reports API나 BigQuery로 이벤트를 조회한다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="226" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">관리자가 지표를 보는 경로</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">1</text>
+<text x="52" y="78" font-size="15">Admin 콘솔 > 생성형 AI 열기</text>
+<text class="editorial-note" x="26" y="116" font-size="14">2</text>
+<text x="52" y="116" font-size="15">Gemini reports 선택</text>
+<text class="editorial-note" x="26" y="154" font-size="14">3</text>
+<text x="52" y="154" font-size="15">Org-level · User-level usage 확인</text>
+<text class="editorial-note" x="26" y="192" font-size="14">4</text>
+<text x="52" y="192" font-size="15">필요 시 Reports API · BigQuery로 조회</text>
+<text class="editorial-note" x="52" y="220" font-size="13">최종 사용자용 설정은 없음</text>
+</svg>
+<figcaption>직접 제작한 개념도. 메뉴 이름은 공식 발표 기준이며 화면을 옮긴 것이 아닙니다.</figcaption>
 </figure> : null}
 <style>
 .editorial-figure{--figure-accent:var(--site-mint-text);margin:1.25rem 0;padding:.65rem 0;border-block:1px solid var(--site-border);color:var(--site-text);background:var(--site-bg)}
