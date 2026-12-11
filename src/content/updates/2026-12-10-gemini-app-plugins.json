@@ -1,0 +1,37 @@
+{
+  "title": "Gemini 앱에 플러그인 도입 — 연결 앱과 스킬을 묶어 @ 멘션으로 호출",
+  "description": "Google Workspace Updates 블로그의 2026년 12월 10일 발표를 기준으로, Gemini 앱의 새 플러그인 기능과 처음 제공되는 세 가지 플러그인을 정리합니다.",
+  "date": "2026-12-12",
+  "officialDate": "2026-12-10",
+  "tool": "Gemini 앱",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가",
+    "인터페이스"
+  ],
+  "before": [
+    "이번 발표 이전 Gemini 앱에는 연결 앱과 스킬을 주제별로 묶어 설치하는 플러그인이 없었습니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 10일 Google은 Gemini 앱에 플러그인을 도입한다고 밝혔습니다. 플러그인은 비즈니스, 여행 같은 분야의 Connected Apps와 스킬 묶음이며, 설치하면 스킬을 쓰고 추천 앱을 연결할 수 있습니다. 대화에서 @ 멘션으로 직접 불러 씁니다. [1]",
+    "처음 제공되는 플러그인은 세 가지입니다. Productivity suite는 아침 브리핑, 받은편지함 정리, 메일에서 할 일 추출, 캘린더 집중 시간, 주간 요약을 돕습니다. Travel planning & booking은 여행 계획과 예약을, Business는 소상공인을 위한 경쟁사 비교와 마케팅 게시물 작성 등을 돕습니다. [1]",
+    "플러그인은 사용자가 직접 켜야 하며, 만 18세 이상의 모든 Google Workspace 고객, Workspace Individual 구독자, 개인 Google 계정 사용자에게 제공됩니다. 관리자용 별도 제어는 없다고 안내됩니다. [1]"
+  ],
+  "impact": [
+    "메일, 캘린더 같은 계정 데이터에 접근하는 플러그인이므로, 켜기 전에 어떤 앱이 연결되는지 확인하세요. 조직 계정에서는 Gemini 앱 자체의 사용 설정이 적용됩니다. [1]",
+    "현재 공개된 초기 플러그인 세 가지는 일반 업무·여행·소상공인용입니다. 병원 업무에 쓸 때는 환자 정보가 포함된 메일이나 일정이 연결되지 않도록 범위를 먼저 정하세요."
+  ],
+  "official_sources": [
+    {
+      "title": "Google Workspace Updates — Get more out of the Gemini app with new plugins",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+      "publishedAt": "2026-12-10"
+    }
+  ],
+  "visual": [
+    "gemini-plugins-app",
+    "gemini-plugins-initial-three"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
