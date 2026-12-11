@@ -1,5 +1,5 @@
 ---
-interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' | 'chatgpt-composer-predictions' | 'chatgpt-composer-predictions-flow' | 'forms-shared-drive-upload' | 'forms-shared-drive-folders' | 'sheets-canvas-languages' | 'sheets-canvas-language-flow' | 'gemini-notebook-comics' | 'gemini-notebook-comics-steps' | 'gemini-nano-banana-3' | 'gemini-custom-style-flow' | 'pics-nano-banana-3' | 'pics-layer-editing' | 'meet-notes-languages' | 'meet-notes-format-by-language' | 'chatgpt-dot-email' | 'chatgpt-real-estate-agent' | 'claude-slack-tag-ga' | 'claude-quickbooks-plugin' | 'claude-plugins-page-enterprise' | 'claude-tag-github-readonly' | 'chatgpt-health-labs-appointments' | 'claude-duet-and-dec9-changes' | 'gemini-notebook-usage-metrics' | 'chatgpt-health-labs-flow' | 'claude-duet-status' | 'gemini-notebook-metrics-access' }
+interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' | 'chatgpt-composer-predictions' | 'chatgpt-composer-predictions-flow' | 'forms-shared-drive-upload' | 'forms-shared-drive-folders' | 'sheets-canvas-languages' | 'sheets-canvas-language-flow' | 'gemini-notebook-comics' | 'gemini-notebook-comics-steps' | 'gemini-nano-banana-3' | 'gemini-custom-style-flow' | 'pics-nano-banana-3' | 'pics-layer-editing' | 'meet-notes-languages' | 'meet-notes-format-by-language' | 'chatgpt-dot-email' | 'chatgpt-real-estate-agent' | 'claude-slack-tag-ga' | 'claude-quickbooks-plugin' | 'claude-plugins-page-enterprise' | 'claude-tag-github-readonly' | 'chatgpt-health-labs-appointments' | 'claude-duet-and-dec9-changes' | 'gemini-notebook-usage-metrics' | 'chatgpt-health-labs-flow' | 'claude-duet-status' | 'gemini-notebook-metrics-access' | 'chatgpt-astra-6-3' | 'chatgpt-astra-media-notes' | 'chatgpt-voice-retired' | 'claude-dispatch-retired' | 'claude-dispatch-data-paths' | 'chatgpt-images-shop' | 'chatgpt-images-shop-scope' | 'gemini-plugins-app' | 'gemini-plugins-initial-three' }
 const {kind}=Astro.props;
 ---
 {kind==='gemini-notebook-rename' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
@@ -424,6 +424,145 @@ const {kind}=Astro.props;
 <text class="editorial-note" x="52" y="220" font-size="13">최종 사용자용 설정은 없음</text>
 </svg>
 <figcaption>직접 제작한 개념도. 메뉴 이름은 공식 발표 기준이며 화면을 옮긴 것이 아닙니다.</figcaption>
+</figure> : kind==='chatgpt-astra-6-3' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 248" role="img" aria-label="ChatGPT Work의 모델 선택기에서 GPT-6.3 Astra를 고르면 코딩, 시각 디자인, 분석 개선과 함께 업로드한 영상과 오디오를 분석할 수 있다. 접근은 단계적으로 열린다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="224" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">GPT-6.3 Astra: 어디서 쓰나</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">위치</text>
+<text x="70" y="78" font-size="14">Work · Codex (ChatGPT 앱)</text>
+<text class="editorial-note" x="26" y="116" font-size="14">선택</text>
+<text x="70" y="116" font-size="14">모델 선택기에서 GPT-6.3 Astra</text>
+<text class="editorial-note" x="26" y="154" font-size="14">개선</text>
+<text x="70" y="154" font-size="14">코딩 · 시각 디자인 · 분석</text>
+<text class="editorial-note" x="26" y="192" font-size="14">입력</text>
+<text x="70" y="192" font-size="14">업로드한 영상 · 오디오 분석</text>
+<text class="editorial-note" x="26" y="230" font-size="14">제공</text>
+<text x="70" y="230" font-size="14">Plus · Pro · Business · Enterprise</text>
+</svg>
+<figcaption>직접 제작한 개념도. 공식 화면을 옮긴 것이 아니며, 접근은 계정·클라이언트별로 단계적으로 열립니다.</figcaption>
+</figure> : kind==='chatgpt-astra-media-notes' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 248" role="img" aria-label="업로드한 영상과 오디오 분석은 Work와 Codex에서 접근 범위가 다를 수 있고, 중요한 내용은 원본으로 확인해야 한다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="224" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">영상·오디오 분석 사용 시 유의점</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">1</text>
+<text x="70" y="78" font-size="14">Work 또는 Codex에서 새 대화 시작</text>
+<text class="editorial-note" x="26" y="116" font-size="14">2</text>
+<text x="70" y="116" font-size="14">GPT-6.3 Astra 선택 후 파일 첨부</text>
+<text class="editorial-note" x="26" y="154" font-size="14">3</text>
+<text x="70" y="154" font-size="14">시점(타임스탬프)을 함께 적어 질문</text>
+<text class="editorial-note" x="26" y="192" font-size="14">4</text>
+<text x="70" y="192" font-size="14">중요한 내용은 원본과 대조</text>
+<text class="editorial-note" x="26" y="230" font-size="14">5</text>
+<text x="70" y="230" font-size="14">Work와 Codex의 접근 범위는 다를 수 있음</text>
+</svg>
+<figcaption>직접 제작한 개념도. 분석 결과는 불완전하거나 부정확할 수 있다는 공식 안내를 요약했습니다.</figcaption>
+</figure> : kind==='chatgpt-voice-retired' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 210" role="img" aria-label="Advanced Voice와 Standard Voice가 종료되고 ChatGPT Voice는 기본으로 GPT-Live를 쓰며, 영상 공유와 화면 공유는 모바일 앱의 Voice에서 계속 쓸 수 있다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="186" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">Voice 변경 요약</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">종료</text>
+<text x="70" y="78" font-size="14">Advanced Voice · Standard Voice</text>
+<text class="editorial-note" x="26" y="116" font-size="14">기본</text>
+<text x="70" y="116" font-size="14">ChatGPT Voice = GPT-Live</text>
+<text class="editorial-note" x="26" y="154" font-size="14">유지</text>
+<text x="70" y="154" font-size="14">영상·화면 공유 (iOS·Android 앱)</text>
+<text class="editorial-note" x="26" y="192" font-size="14">경로</text>
+<text x="70" y="192" font-size="14">Voice &gt; + &gt; More &gt; Live video</text>
+</svg>
+<figcaption>직접 제작한 개념도. 구형 앱은 설정 또는 앱 업데이트를 안내받을 수 있습니다.</figcaption>
+</figure> : kind==='claude-dispatch-retired' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 210" role="img" aria-label="Claude Cowork의 Dispatch가 모두에게 종료되어 Dispatch 메시지를 보낼 수 없고, 대신 클라우드의 Cowork나 Projects 베타를 쓴다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="186" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">Dispatch 종료 전후</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">이전</text>
+<text x="70" y="78" font-size="14">Dispatch로 PC의 작업을 원격 지시</text>
+<text class="editorial-note" x="26" y="116" font-size="14">이후</text>
+<text x="70" y="116" font-size="14">Dispatch 메시지 전송 불가</text>
+<text class="editorial-note" x="26" y="154" font-size="14">이후</text>
+<text x="70" y="154" font-size="14">Dispatch로 만든 예약 작업은 PC에서 실행 안 됨</text>
+<text class="editorial-note" x="26" y="192" font-size="14">대안</text>
+<text x="70" y="192" font-size="14">클라우드 Cowork · Projects(베타)</text>
+</svg>
+<figcaption>직접 제작한 개념도. 대안 제공 범위는 요금제에 따라 다르므로 공식 안내를 확인하세요.</figcaption>
+</figure> : kind==='claude-dispatch-data-paths' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 248" role="img" aria-label="Dispatch 데이터 저장은 데스크톱 앱 설정에서 하며, 메모리·채팅·작업 목록을 내려받거나 일부 요금제에서는 비공개 프로젝트로 복사할 수 있다. 조직 정책이 허용하는 경우에 한한다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="224" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">Dispatch 데이터 보관 경로</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">1</text>
+<text x="70" y="78" font-size="14">Dispatch를 쓰던 PC의 데스크톱 앱 열기</text>
+<text class="editorial-note" x="26" y="116" font-size="14">2</text>
+<text x="70" y="116" font-size="14">Settings &gt; Desktop app</text>
+<text class="editorial-note" x="26" y="154" font-size="14">3</text>
+<text x="70" y="154" font-size="14">메모리 · 채팅 · 작업 목록 다운로드</text>
+<text class="editorial-note" x="26" y="192" font-size="14">3</text>
+<text x="70" y="192" font-size="14">또는 Pro·Max·Ultra에서 비공개 프로젝트로 복사</text>
+<text class="editorial-note" x="26" y="230" font-size="14">참고</text>
+<text x="70" y="230" font-size="14">조직이 허용하는 경우에 한하며 기간 제한 있음</text>
+</svg>
+<figcaption>직접 제작한 개념도. 메뉴 이름은 공식 안내 기준이며 화면을 옮긴 것이 아닙니다.</figcaption>
+</figure> : kind==='chatgpt-images-shop' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 210" role="img" aria-label="ChatGPT Images로 만든 디자인을 Fourthwall을 통해 맞춤 상품으로 주문할 수 있게 됐으며 미국에서만 순차 제공된다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="186" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">Images 디자인 → 상품 주문</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">1</text>
+<text x="70" y="78" font-size="14">Instant에서 새 이미지 생성</text>
+<text class="editorial-note" x="26" y="116" font-size="14">2</text>
+<text x="70" y="116" font-size="14">웹: 이미지 위 Shop · 모바일: 쇼핑백</text>
+<text class="editorial-note" x="26" y="154" font-size="14">3</text>
+<text x="70" y="154" font-size="14">상품 선택 · 미리보기 · 장바구니</text>
+<text class="editorial-note" x="26" y="192" font-size="14">4</text>
+<text x="70" y="192" font-size="14">Fourthwall에서 결제·인쇄·배송</text>
+</svg>
+<figcaption>직접 제작한 개념도. 제공 지역은 미국으로 한정되며 지원 상품은 일부입니다.</figcaption>
+</figure> : kind==='chatgpt-images-shop-scope' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 210" role="img" aria-label="주문은 해당 대화에서 새로 만든 이미지에 적용되고, 기존 이미지는 업로드하거나 라이브러리에서 골라 다시 만들어 달라고 요청해야 한다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="186" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">주문 가능한 이미지 범위</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">가능</text>
+<text x="70" y="78" font-size="14">같은 대화에서 새로 만든 이미지</text>
+<text class="editorial-note" x="26" y="116" font-size="14">방법</text>
+<text x="70" y="116" font-size="14">기존 이미지는 업로드 또는 Library에서 선택</text>
+<text class="editorial-note" x="26" y="154" font-size="14">방법</text>
+<text x="70" y="154" font-size="14">ChatGPT에 다시 만들어 달라고 요청</text>
+<text class="editorial-note" x="26" y="192" font-size="14">제한</text>
+<text x="70" y="192" font-size="14">미국만 · 일부 상품만 지원</text>
+</svg>
+<figcaption>직접 제작한 개념도. 상품 종류는 앞으로 늘릴 계획이라고 안내됐습니다.</figcaption>
+</figure> : kind==='gemini-plugins-app' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 210" role="img" aria-label="Gemini 앱에 플러그인이 도입되어 연결 앱과 스킬 묶음을 설치하고 대화에서 @ 멘션으로 불러 쓴다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="186" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">Gemini 앱 플러그인 구조</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">구성</text>
+<text x="70" y="78" font-size="14">Connected Apps + 스킬 묶음</text>
+<text class="editorial-note" x="26" y="116" font-size="14">설치</text>
+<text x="70" y="116" font-size="14">사용자가 직접 켜야 사용</text>
+<text class="editorial-note" x="26" y="154" font-size="14">호출</text>
+<text x="70" y="154" font-size="14">대화에서 @ 멘션</text>
+<text class="editorial-note" x="26" y="192" font-size="14">대상</text>
+<text x="70" y="192" font-size="14">만 18세 이상 사용자</text>
+</svg>
+<figcaption>직접 제작한 개념도. 공식 화면을 옮긴 것이 아니며, 설치는 사용자가 직접 켜는 방식입니다.</figcaption>
+</figure> : kind==='gemini-plugins-initial-three' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 172" role="img" aria-label="처음 제공되는 플러그인은 Productivity suite, Travel planning &amp; booking, Business 세 가지이다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="148" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">처음 제공되는 플러그인 3종</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="78" font-size="14">1</text>
+<text x="70" y="78" font-size="14">Productivity suite: 아침 브리핑 · 메일 분류</text>
+<text class="editorial-note" x="26" y="116" font-size="14">2</text>
+<text x="70" y="116" font-size="14">Travel planning &amp; booking: 여행 준비</text>
+<text class="editorial-note" x="26" y="154" font-size="14">3</text>
+<text x="70" y="154" font-size="14">Business: 소상공인용 비교 · 마케팅 글</text>
+</svg>
+<figcaption>직접 제작한 개념도. 각 플러그인의 세부 기능은 공식 발표를 확인하세요.</figcaption>
 </figure> : null}
 <style>
 .editorial-figure{--figure-accent:var(--site-mint-text);margin:1.25rem 0;padding:.65rem 0;border-block:1px solid var(--site-border);color:var(--site-text);background:var(--site-bg)}

@@ -1,0 +1,39 @@
+{
+  "title": "ChatGPT, GPT-6.3 Astra 도입과 영상·오디오 분석 추가 — Advanced·Standard Voice 종료",
+  "description": "OpenAI ChatGPT 릴리스 노트의 2026년 12월 11일 항목을 기준으로, GPT-6.3 Astra 제공, 업로드한 영상·오디오 분석, Advanced Voice와 Standard Voice 종료를 정리합니다.",
+  "date": "2026-12-12",
+  "officialDate": "2026-12-11",
+  "tool": "ChatGPT",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가",
+    "종료"
+  ],
+  "before": [
+    "이번 공지 이전에는 GPT-6.3 Astra와 이를 이용한 영상·오디오 분석이 이 릴리스 노트에 안내되어 있지 않았고, 일부 계정은 GPT-6.2 Astra를 선택해 쓰고 있었습니다. [1]",
+    "Advanced Voice와 Standard Voice는 이전 공지에서 종료가 예고된 상태였습니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 11일 OpenAI는 코딩, 시각 디자인, 분석이 개선된 GPT-6.3 Astra를 ChatGPT에 순차 제공한다고 밝혔습니다. Work에서 모델 선택기로 GPT-6.3 Astra를 고르고, Codex에서는 앱의 모델 선택이나 CLI의 /model로 고릅니다. 접근은 Plus, Pro, Business, Enterprise, Edu 계정에 단계적으로 열리며, 기존 대화에는 GPT-6.2 Astra가 계속 보일 수 있다고 안내됩니다. [1]",
+    "같은 날 GPT-6.3 Astra로 업로드한 영상과 오디오를 분석하는 기능이 안내됐습니다. 영상 이해는 Work와 Codex의 Plus, Pro, Business, Enterprise 이용자에게, 오디오 이해는 순차적으로 제공 중입니다. Work와 Codex 사이에 접근 범위가 다를 수 있고, 관리형 워크스페이스에서는 워크스페이스 설정에 따라 달라질 수 있습니다. [1]",
+    "Advanced Voice와 Standard Voice가 종료되어 ChatGPT Voice는 기본으로 GPT-Live를 씁니다. iOS와 Android 앱에서는 Voice에서 영상 공유와 화면 공유를 계속 쓸 수 있습니다. [1]"
+  ],
+  "impact": [
+    "강의 녹화본이나 화면 녹화를 올려 내용을 물어볼 수 있게 되지만, 공식 안내는 분석이 불완전하거나 부정확할 수 있으니 시점을 함께 적고 중요한 내용은 원본과 대조하라고 합니다. 환자 영상이나 녹음 등 민감한 자료는 조직의 개인정보 지침을 먼저 확인하세요. [1]",
+    "모델 선택기에 GPT-6.3 Astra가 보이지 않으면 아직 접근이 열리지 않은 것일 수 있습니다. 음성 기능을 쓰던 분은 구형 Voice 선택지가 사라졌다는 점을 알아두세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "OpenAI Help Center — ChatGPT release notes (GPT-6.3 Astra in ChatGPT; Analyze uploaded videos and audio; Advanced and Standard Voice retired)",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-11"
+    }
+  ],
+  "visual": [
+    "chatgpt-astra-6-3",
+    "chatgpt-astra-media-notes",
+    "chatgpt-voice-retired"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
