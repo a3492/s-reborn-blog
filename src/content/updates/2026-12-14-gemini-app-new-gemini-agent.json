@@ -1,0 +1,44 @@
+{
+  "title": "Gemini 앱에 새 Gemini 에이전트 — 왼쪽 메뉴 ‘Agent’에서 이어지는 하나의 대화",
+  "description": "Google 공식 블로그와 Gemini 앱 릴리스 노트의 2026년 12월 14일 발표를 기준으로, 새 Gemini 에이전트의 위치와 동작 방식, 제공 범위를 정리합니다.",
+  "date": "2026-12-15",
+  "officialDate": "2026-12-14",
+  "tool": "Gemini 앱",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가",
+    "인터페이스"
+  ],
+  "before": [
+    "Gemini 앱에서는 개별 채팅을 열어 질문하고, 필요한 작업은 별도 흐름으로 맡겨야 했습니다. 질문, 일정, 심부름이 여러 채팅에 흩어지기 쉬웠습니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 14일 Google은 새 Gemini 에이전트를 발표했습니다. Gemini 앱 왼쪽 메뉴의 ‘Agent’를 눌러 시작하며, 간단한 질문과 진행 중인 계획, 백그라운드 작업이 하나의 연속된 대화에 모입니다. [1][2]",
+    "Gmail과 Calendar를 연결하면 아침 브리핑과 급한 소식 알림을 받을 수 있고, 진행 상황은 Activity에서 실시간으로 확인합니다. 메시지 전송이나 결제처럼 중요한 동작은 실행 전에 사용자 확인을 거친다고 안내됩니다. [1][2]",
+    "기존의 개별 채팅과 Notebook은 그대로 남아 있습니다. 복잡한 문제를 따로 풀거나 글을 쓸 때는 기존 채팅을 계속 쓸 수 있다고 안내됩니다. [1]",
+    "같은 날 Gemini Live도 한 번에 여러 할 일을 맡기고 통화를 끊은 뒤에도 작업이 이어지는 방식으로 바뀌었습니다. 모바일(Android, iOS)에 순차 제공됩니다. [2]",
+    "제공 범위는 미국, 캐나다, 호주, 한국(한국어)을 포함한 일부 지역·언어의 만 18세 이상 개인 Google 계정이며 웹, Android, iOS, 데스크톱에서 순차 제공됩니다. [2]"
+  ],
+  "impact": [
+    "한국어 개인 계정 이용자는 왼쪽 메뉴에서 Agent 항목이 보이는지 확인하세요. 롤아웃 중이라 계정에 따라 아직 보이지 않을 수 있습니다. [2]",
+    "병원 업무 메일이나 환자 관련 정보를 연결하기 전에는 소속 기관의 보안·개인정보 정책을 먼저 확인하세요. 이 기능은 개인 Google 계정 대상으로 안내되었습니다. [2]"
+  ],
+  "official_sources": [
+    {
+      "title": "Google Blog — Meet the new Gemini agent",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "title": "Google Blog — Gemini 앱 소식",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/",
+      "publishedAt": "2026-12-14"
+    }
+  ],
+  "visual": [
+    "gemini-agent-tab",
+    "gemini-agent-scope"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
