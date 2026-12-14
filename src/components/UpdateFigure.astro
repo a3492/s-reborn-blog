@@ -1,5 +1,5 @@
 ---
-interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' | 'chatgpt-composer-predictions' | 'chatgpt-composer-predictions-flow' | 'forms-shared-drive-upload' | 'forms-shared-drive-folders' | 'sheets-canvas-languages' | 'sheets-canvas-language-flow' | 'gemini-notebook-comics' | 'gemini-notebook-comics-steps' | 'gemini-nano-banana-3' | 'gemini-custom-style-flow' | 'pics-nano-banana-3' | 'pics-layer-editing' | 'meet-notes-languages' | 'meet-notes-format-by-language' | 'chatgpt-dot-email' | 'chatgpt-real-estate-agent' | 'claude-slack-tag-ga' | 'claude-quickbooks-plugin' | 'claude-plugins-page-enterprise' | 'claude-tag-github-readonly' | 'chatgpt-health-labs-appointments' | 'claude-duet-and-dec9-changes' | 'gemini-notebook-usage-metrics' | 'chatgpt-health-labs-flow' | 'claude-duet-status' | 'gemini-notebook-metrics-access' | 'chatgpt-astra-6-3' | 'chatgpt-astra-media-notes' | 'chatgpt-voice-retired' | 'claude-dispatch-retired' | 'claude-dispatch-data-paths' | 'chatgpt-images-shop' | 'chatgpt-images-shop-scope' | 'gemini-plugins-app' | 'gemini-plugins-initial-three' }
+interface Props { kind: 'gemini-notebook-rename' | 'gemini-notebook-sync' | 'claude-science-access' | 'claude-science-surfaces' | 'meet-hardware-agenda' | 'meet-translate-latency' | 'chatgpt-dots-availability' | 'chatgpt-dots-activity' | 'chatgpt-plugin-edit' | 'claude-inference-file-checks' | 'chatgpt-plugin-edit-paths' | 'claude-file-checks-admin' | 'chatgpt-composer-predictions' | 'chatgpt-composer-predictions-flow' | 'forms-shared-drive-upload' | 'forms-shared-drive-folders' | 'sheets-canvas-languages' | 'sheets-canvas-language-flow' | 'gemini-notebook-comics' | 'gemini-notebook-comics-steps' | 'gemini-nano-banana-3' | 'gemini-custom-style-flow' | 'pics-nano-banana-3' | 'pics-layer-editing' | 'meet-notes-languages' | 'meet-notes-format-by-language' | 'chatgpt-dot-email' | 'chatgpt-real-estate-agent' | 'claude-slack-tag-ga' | 'claude-quickbooks-plugin' | 'claude-plugins-page-enterprise' | 'claude-tag-github-readonly' | 'chatgpt-health-labs-appointments' | 'claude-duet-and-dec9-changes' | 'gemini-notebook-usage-metrics' | 'chatgpt-health-labs-flow' | 'claude-duet-status' | 'gemini-notebook-metrics-access' | 'chatgpt-astra-6-3' | 'chatgpt-astra-media-notes' | 'chatgpt-voice-retired' | 'claude-dispatch-retired' | 'claude-dispatch-data-paths' | 'chatgpt-images-shop' | 'chatgpt-images-shop-scope' | 'gemini-plugins-app' | 'gemini-plugins-initial-three' | 'gemini-agent-tab' | 'chatgpt-chat-work-unified' | 'claude-chats-into-projects' | 'workspace-studio-step-approval' | 'gemini-agent-scope' | 'chatgpt-skydive-mac' | 'claude-admin-home-router' | 'workspace-studio-triggers-headers' }
 const {kind}=Astro.props;
 ---
 {kind==='gemini-notebook-rename' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
@@ -563,6 +563,130 @@ const {kind}=Astro.props;
 <text x="70" y="154" font-size="14">Business: 소상공인용 비교 · 마케팅 글</text>
 </svg>
 <figcaption>직접 제작한 개념도. 각 플러그인의 세부 기능은 공식 발표를 확인하세요.</figcaption>
+</figure> : kind==='gemini-agent-tab' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 200" role="img" aria-label="Gemini 앱 왼쪽 메뉴의 Agent에서 질문, 계획, 백그라운드 작업이 하나의 연속된 대화로 모이고 기존 채팅은 그대로 남는다.">
+<rect class="editorial-box" x="12" y="12" width="120" height="176" rx="8"/>
+<text class="editorial-note" x="24" y="36" font-size="13">왼쪽 메뉴</text>
+<rect class="editorial-box" x="22" y="48" width="100" height="34" rx="6"/>
+<text x="72" y="70" text-anchor="middle" font-size="15">Agent</text>
+<text x="72" y="112" text-anchor="middle" font-size="13">개별 채팅</text>
+<text x="72" y="140" text-anchor="middle" font-size="13">Notebook</text>
+<path class="editorial-accent" d="M136 65h40m-7-6 7 6-7 6"/>
+<rect class="editorial-box" x="182" y="12" width="226" height="176" rx="8"/>
+<text x="295" y="38" text-anchor="middle" font-size="16">하나의 연속된 대화</text>
+<path class="editorial-rule" d="M196 50h198"/>
+<text x="196" y="78" font-size="14">· 간단한 질문</text>
+<text x="196" y="104" font-size="14">· 진행 중인 계획</text>
+<text x="196" y="130" font-size="14">· 백그라운드 작업</text>
+<text class="editorial-note" x="196" y="166" font-size="13">중요한 동작은 실행 전 확인</text>
+</svg>
+<figcaption>직접 제작한 개념도. 기존 채팅과 Notebook이 남아 있다는 점과 제공 범위는 Google 공식 안내 기준입니다.</figcaption>
+</figure> : kind==='chatgpt-chat-work-unified' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 230" role="img" aria-label="ChatGPT의 Chat 탭과 Work 탭이 하나의 대화로 합쳐지고 추론 수준 슬라이더로 파일 작업과 웹 작업을 쓴다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="78" rx="8"/>
+<text class="editorial-note" x="26" y="33" font-size="14">변경 전</text>
+<text x="26" y="62" font-size="18">Chat 탭  +  Work 탭</text>
+<text class="editorial-note" x="26" y="80" font-size="13">탭을 오가며 작업</text>
+<path class="editorial-accent" d="M210 94v38m-8-8 8 8 8-8"/>
+<text class="editorial-note" x="225" y="116" font-size="13">하나로 통합</text>
+<rect class="editorial-box" x="12" y="140" width="396" height="78" rx="8"/>
+<text class="editorial-note" x="26" y="161" font-size="14">변경 후</text>
+<text x="26" y="188" font-size="18">한 대화 + 추론 수준 슬라이더</text>
+<text class="editorial-note" x="26" y="208" font-size="13">Instant ↔ 높은 추론: 파일 · 웹 작업</text>
+</svg>
+<figcaption>직접 제작한 개념도. 제공 요금제와 Enterprise 베타 여부는 OpenAI 공식 릴리스 노트를 확인하세요.</figcaption>
+</figure> : kind==='claude-chats-into-projects' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 200" role="img" aria-label="Claude에서 기존 채팅을 내 비공개 프로젝트로 옮길 수 있고, 모바일 앱에서 홈 화면 위젯을 요청할 수 있으며 둘 다 베타이다.">
+<rect class="editorial-box" x="12" y="12" width="150" height="60" rx="8"/>
+<text x="87" y="48" text-anchor="middle" font-size="16">내 채팅</text>
+<path class="editorial-accent" d="M166 42h74m-7-6 7 6-7 6"/>
+<text class="editorial-note" x="203" y="30" text-anchor="middle" font-size="12">이동(베타)</text>
+<rect class="editorial-box" x="246" y="12" width="162" height="60" rx="8"/>
+<text x="327" y="48" text-anchor="middle" font-size="16">비공개 프로젝트</text>
+<path class="editorial-rule" d="M12 96h396"/>
+<rect class="editorial-box" x="12" y="116" width="150" height="72" rx="8"/>
+<text x="87" y="146" text-anchor="middle" font-size="15">모바일 앱에서</text>
+<text x="87" y="168" text-anchor="middle" font-size="15">위젯 요청</text>
+<path class="editorial-accent" d="M166 152h74m-7-6 7 6-7 6"/>
+<rect class="editorial-box" x="246" y="116" width="162" height="72" rx="8"/>
+<text x="327" y="158" text-anchor="middle" font-size="16">개인 홈 화면 위젯</text>
+</svg>
+<figcaption>직접 제작한 개념도. 두 기능 모두 베타이며 요금제별 제공 여부는 Claude 공식 변경 기록을 확인하세요.</figcaption>
+</figure> : kind==='workspace-studio-step-approval' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 190" role="img" aria-label="Workspace Studio 플로우에서 승인을 켠 단계는 실행 전에 멈추고 사용자 승인 후 다음 단계로 이어진다.">
+<rect class="editorial-box" x="12" y="60" width="104" height="60" rx="8"/>
+<text x="64" y="94" text-anchor="middle" font-size="14">메일 수신</text>
+<path class="editorial-accent" d="M118 90h30m-7-6 7 6-7 6"/>
+<rect class="editorial-box" x="152" y="40" width="116" height="100" rx="8"/>
+<text x="210" y="72" text-anchor="middle" font-size="14">외부 발송 단계</text>
+<text class="editorial-note" x="210" y="96" text-anchor="middle" font-size="12">Approval required</text>
+<text x="210" y="122" text-anchor="middle" font-size="13">내 승인 대기</text>
+<path class="editorial-accent" d="M270 90h30m-7-6 7 6-7 6"/>
+<rect class="editorial-box" x="304" y="60" width="104" height="60" rx="8"/>
+<text x="356" y="94" text-anchor="middle" font-size="14">다음 단계</text>
+<text class="editorial-note" x="210" y="172" text-anchor="middle" font-size="13">승인 후에만 실행 (토글은 기본 꺼짐)</text>
+</svg>
+<figcaption>직접 제작한 개념도. 단계 이름은 설명용 예시이며 실제 화면과 다를 수 있습니다.</figcaption>
+</figure> : kind==='gemini-agent-scope' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 190" role="img" aria-label="새 Gemini 에이전트는 Gmail과 Calendar를 연결해 아침 브리핑을 주고 중요한 동작 전에는 사용자 확인을 거친다.">
+<rect class="editorial-box" x="12" y="12" width="396" height="40" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="15">연결한 Gmail · Calendar</text>
+<path class="editorial-accent" d="M210 56v26m-6-7 6 7 6-7"/>
+<rect class="editorial-box" x="12" y="86" width="396" height="40" rx="8"/>
+<text x="210" y="112" text-anchor="middle" font-size="15">아침 브리핑 · 필요할 때만 알림</text>
+<path class="editorial-accent" d="M210 130v26m-6-7 6 7 6-7"/>
+<rect class="editorial-box" x="12" y="160" width="396" height="26" rx="8"/>
+<text x="210" y="178" text-anchor="middle" font-size="13">전송 · 결제 등 중요한 동작은 확인 후 실행</text>
+</svg>
+<figcaption>직접 제작한 개념도. 연결 가능한 앱과 제공 지역은 Google 공식 안내를 확인하세요.</figcaption>
+</figure> : kind==='chatgpt-skydive-mac' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 170" role="img" aria-label="Mac용 ChatGPT 앱의 Skydive는 화면 보기와 앱 조작 권한을 허용하면 조작 방법을 안내하거나 대신 수행하며 언제든 중지할 수 있다.">
+<rect class="editorial-box" x="12" y="12" width="120" height="146" rx="8"/>
+<text x="72" y="40" text-anchor="middle" font-size="14">1. 사이드바</text>
+<text x="72" y="64" text-anchor="middle" font-size="14">Skydive 선택</text>
+<text class="editorial-note" x="72" y="100" text-anchor="middle" font-size="12">화면 보기 · 앱 조작</text>
+<text class="editorial-note" x="72" y="120" text-anchor="middle" font-size="12">권한 허용</text>
+<path class="editorial-accent" d="M136 85h20m-7-6 7 6-7 6"/>
+<rect class="editorial-box" x="160" y="12" width="120" height="146" rx="8"/>
+<text x="220" y="40" text-anchor="middle" font-size="14">2. 말하거나 입력</text>
+<text class="editorial-note" x="220" y="76" text-anchor="middle" font-size="12">조작 위치 안내</text>
+<text class="editorial-note" x="220" y="98" text-anchor="middle" font-size="12">또는 대신 수행</text>
+<path class="editorial-accent" d="M284 85h20m-7-6 7 6-7 6"/>
+<rect class="editorial-box" x="308" y="12" width="100" height="146" rx="8"/>
+<text x="358" y="40" text-anchor="middle" font-size="14">3. 중지</text>
+<text class="editorial-note" x="358" y="76" text-anchor="middle" font-size="12">언제든 Stop</text>
+</svg>
+<figcaption>직접 제작한 개념도. 제공 대상 요금제와 지역은 OpenAI 공식 릴리스 노트를 확인하세요.</figcaption>
+</figure> : kind==='claude-admin-home-router' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 140" role="img" aria-label="Claude 조직 설정에 Home 페이지가 생기고 적격 Enterprise 조직 관리자는 모델 라우터 Auto를 베타로 켤 수 있다.">
+<rect class="editorial-box" x="12" y="12" width="190" height="116" rx="8"/>
+<text x="107" y="40" text-anchor="middle" font-size="15">Organization settings</text>
+<path class="editorial-rule" d="M26 52h162"/>
+<text x="107" y="82" text-anchor="middle" font-size="16">Home (신규)</text>
+<text class="editorial-note" x="107" y="106" text-anchor="middle" font-size="12">다음 단계를 한 페이지에</text>
+<rect class="editorial-box" x="218" y="12" width="190" height="116" rx="8"/>
+<text x="313" y="40" text-anchor="middle" font-size="15">모델 라우터 (베타)</text>
+<path class="editorial-rule" d="M232 52h162"/>
+<text x="313" y="82" text-anchor="middle" font-size="16">Auto</text>
+<text class="editorial-note" x="313" y="106" text-anchor="middle" font-size="12">새 채팅마다 모델·추론 선택</text>
+</svg>
+<figcaption>직접 제작한 개념도. 관리자용 변경이며 적용 대상 조직은 Claude 공식 변경 기록을 확인하세요.</figcaption>
+</figure> : kind==='workspace-studio-triggers-headers' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 150" role="img" aria-label="Workspace Studio에서 사용자 지정 Gmail 라벨이 트리거 목록에 추가되고 웹훅 단계에 암호화되는 사용자 지정 헤더를 넣을 수 있다.">
+<rect class="editorial-box" x="12" y="12" width="190" height="126" rx="8"/>
+<text x="107" y="38" text-anchor="middle" font-size="15">Gmail 라벨 트리거</text>
+<path class="editorial-rule" d="M26 50h162"/>
+<text x="107" y="76" text-anchor="middle" font-size="13">기본 라벨</text>
+<text x="107" y="98" text-anchor="middle" font-size="13">+ 내가 만든 라벨 (신규)</text>
+<text class="editorial-note" x="107" y="124" text-anchor="middle" font-size="12">필터 자동 적용 시에만 시작</text>
+<rect class="editorial-box" x="218" y="12" width="190" height="126" rx="8"/>
+<text x="313" y="38" text-anchor="middle" font-size="15">웹훅 보내기</text>
+<path class="editorial-rule" d="M232 50h162"/>
+<text x="313" y="76" text-anchor="middle" font-size="13">Show more → HTTP 헤더</text>
+<text x="313" y="98" text-anchor="middle" font-size="13">키 · 값 추가 (신규)</text>
+<text class="editorial-note" x="313" y="124" text-anchor="middle" font-size="12">값은 암호화·로그 제외</text>
+</svg>
+<figcaption>직접 제작한 개념도. 웹훅은 관리자 설정과 URL 허용 목록을 따릅니다.</figcaption>
 </figure> : null}
 <style>
 .editorial-figure{--figure-accent:var(--site-mint-text);margin:1.25rem 0;padding:.65rem 0;border-block:1px solid var(--site-border);color:var(--site-text);background:var(--site-bg)}

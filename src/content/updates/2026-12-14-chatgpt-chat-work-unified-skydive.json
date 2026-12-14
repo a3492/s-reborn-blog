@@ -1,0 +1,39 @@
+{
+  "title": "ChatGPT의 Chat·Work 탭 통합 — 한 대화에서 추론 수준을 올려 파일 작업과 웹 작업까지",
+  "description": "OpenAI Help Center ChatGPT 릴리스 노트의 2026년 12월 14일 항목을 기준으로, Chat과 Work 탭이 하나로 합쳐진 변경과 Mac용 Skydive 추가를 정리합니다.",
+  "date": "2026-12-15",
+  "officialDate": "2026-12-14",
+  "tool": "ChatGPT",
+  "tool_former_names": [],
+  "change_types": [
+    "인터페이스",
+    "기능추가"
+  ],
+  "before": [
+    "ChatGPT에는 Chat 탭과 Work 탭이 따로 있어, 복잡한 작업을 하려면 탭을 오가야 했습니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 14일 OpenAI는 Chat과 Work를 한 곳으로 합치고 별도의 Chat·Work 탭을 없앴다고 밝혔습니다. 간단한 질문부터 큰 프로젝트까지 한 대화에서 처리합니다. [1]",
+    "복잡한 작업에서는 ChatGPT가 Instant에서 더 높은 추론으로 자동 전환할 수 있습니다. 중간 이상의 추론에서는 어떤 모델이든 클라우드 파일을 만들거나 편집하고, 내장 브라우저로 웹에서 작업할 수 있습니다. 메시지 입력창의 모델 이름을 눌러 슬라이더로 수준을 고르며, 처음부터 높은 추론을 고르거나 언제든 Instant로 돌아갈 수 있습니다. [1]",
+    "ChatGPT와 Codex가 하나의 사용 허용량을 함께 쓰도록 바뀌었고, 남은 양은 Settings → Usage에서 확인합니다. Codex는 ChatGPT 데스크톱 앱 안에서 별도 경험으로 유지됩니다. [1]",
+    "통합 경험은 Plus, Pro, Business에 모바일·웹·데스크톱으로 순차 제공되고, Enterprise는 베타로 시작하며 관리자가 대상 역할을 정합니다. [1]",
+    "같은 날 Mac용 ChatGPT 앱에 Skydive가 추가됐습니다. 사이드바 하단에서 선택해 화면 보기와 앱 조작 권한을 허용하면, 화면의 조작 방법을 안내하거나 대신 수행합니다. 언제든 중지할 수 있고, 일부 요금제·지역에 한해 제공됩니다. [1]"
+  ],
+  "impact": [
+    "이전에 Work 탭에서 하던 파일 작업과 웹 작업은 이제 같은 대화에서 높은 추론을 고르면 됩니다. 탭이 보이지 않아도 기능이 사라진 것이 아닙니다. [1]",
+    "Skydive는 화면 보기와 앱 조작 권한을 요구합니다. 환자 정보가 열려 있는 화면에서는 사용하지 마세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "OpenAI Help Center — ChatGPT release notes (Chat and Work are now in one place; Skydive in ChatGPT for Mac)",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-14"
+    }
+  ],
+  "visual": [
+    "chatgpt-chat-work-unified",
+    "chatgpt-skydive-mac"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
