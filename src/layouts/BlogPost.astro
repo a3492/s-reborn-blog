@@ -16,6 +16,7 @@ import BlogSidebar from '../components/BlogSidebar.astro';
 import { buildCrumbs } from '../data/breadcrumbs';
 import { localizeHref } from '../data/site-nav';
 import { ACADEMY_COURSE, COURSE_LIST_HREF, countTopics } from '../data/taxonomy';
+import { personRef, websiteRef } from '../data/site-entity';
 
 type Props = CollectionEntry<'blog'>['data'] & { postId?: string; lang?: 'ko' | 'en'; title_en?: string; description_en?: string; translated?: boolean; translatedTags?: string[] };
 
@@ -35,6 +36,11 @@ const articleSchema = {
 	datePublished: date.toISOString(),
 	dateModified: updatedDate?.toISOString(),
 	timeRequired: Astro.props.read_time ? `PT${Astro.props.read_time}M` : undefined,
+	inLanguage: isEn && translated ? 'en' : 'ko-KR',
+	image: thumbnail ? new URL(thumbnail, Astro.site).href : new URL('/blog-og-default.jpg', Astro.site).href,
+	author: personRef,
+	publisher: personRef,
+	isPartOf: websiteRef,
 };
 const slug = Astro.url.pathname.replace(/^\/(?:en\/)?blog\//, '').replace(/\/$/, '');
 

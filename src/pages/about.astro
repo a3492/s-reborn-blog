@@ -5,9 +5,20 @@
 */
 import BrandIcons from '../components/preview/BrandIcons.astro';
 import SiteHeader from '../components/SiteHeader.astro';
+import SiteEntityJsonLd from '../components/SiteEntityJsonLd.astro';
+import { personRef, websiteRef } from '../data/site-entity';
 import '../styles/brand-home.css';
 
 const HOME_HREF = '/';
+const profilePage = {
+	'@type': 'ProfilePage',
+	'@id': 'https://sreborn.net/about/#page',
+	url: 'https://sreborn.net/about/',
+	name: '김도위 소개',
+	inLanguage: 'ko-KR',
+	isPartOf: websiteRef,
+	mainEntity: personRef,
+};
 ---
 
 <!doctype html>
@@ -28,6 +39,16 @@ const HOME_HREF = '/';
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<title>김도위 소개 | S—REBORN</title>
 		<meta name="description" content="가정의학과 전문의 김도위의 공개 프로필. 진료, AI 교육, 연구와 기록을 연결하는 자리." />
+		<link rel="canonical" href="https://sreborn.net/about/" />
+		<meta property="og:type" content="profile" />
+		<meta property="og:url" content="https://sreborn.net/about/" />
+		<meta property="og:site_name" content="S—REBORN" />
+		<meta property="og:title" content="김도위 소개 | S—REBORN" />
+		<meta property="og:description" content="가정의학과 전문의 김도위(에스리본의원 홍대점 대표원장)의 공개 프로필. 진료, AI 교육, 연구와 기록을 연결하는 자리." />
+		<meta property="og:image" content="https://sreborn.net/preview/profile-figure-v2.jpg" />
+		<meta property="og:locale" content="ko_KR" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<SiteEntityJsonLd extra={[profilePage]} />
 		<BrandIcons />
 	</head>
 	<body>
@@ -145,6 +166,7 @@ const HOME_HREF = '/';
 
 			<footer class="footer">
 				<b>S—REBORN</b>
+				<span>운영 김도위 · <a href="https://www.s-reborn.com/" target="_blank" rel="noopener">에스리본의원 홍대점 (S-Reborn Clinic Hongdae)</a> 대표원장</span>
 				<span>© S-REBORN</span>
 			</footer>
 		</div>

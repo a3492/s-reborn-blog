@@ -8,6 +8,7 @@ import BrandIcons from '../components/preview/BrandIcons.astro';
 import BlogSearchScript from '../components/BlogSearchScript.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import SiteHeader from '../components/SiteHeader.astro';
+import SiteEntityJsonLd from '../components/SiteEntityJsonLd.astro';
 import { CONTACT_EMAIL } from '../consts';
 import { HOME_STARTER_IDS, cellOf, taxonomyLinkForCell } from '../data/taxonomy';
 import { portalCopy } from '../i18n/ui';
@@ -40,8 +41,18 @@ const reading = posts
 <link rel="stylesheet" href="/assets/sreborn-theme-tokens.css" />
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>S—REBORN | Kim Dowi's AI Lab</title>
-		<meta name="description" content="김도위의 AI 연구와 글을 잇는 공간." />
+		<title>S—REBORN | 김도위의 AI 연구소 · 에스리본의원 홍대점 대표원장</title>
+		<meta name="description" content="가정의학과 전문의 김도위(에스리본의원 홍대점 대표원장)의 AI 연구와 글을 잇는 공간." />
+		<link rel="canonical" href="https://sreborn.net/" />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://sreborn.net/" />
+		<meta property="og:site_name" content="S—REBORN" />
+		<meta property="og:title" content="S—REBORN | 김도위의 AI 연구소 · 에스리본의원 홍대점 대표원장" />
+		<meta property="og:description" content="가정의학과 전문의 김도위(에스리본의원 홍대점 대표원장)의 AI 연구와 글을 잇는 공간." />
+		<meta property="og:image" content="https://sreborn.net/blog-og-default.jpg" />
+		<meta property="og:locale" content="ko_KR" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<SiteEntityJsonLd />
 		<BrandIcons />
 	</head>
 	<body>
@@ -174,6 +185,7 @@ const reading = posts
 
 			<footer class="footer">
 				<b>S—REBORN</b>
+				<span>운영 김도위 · <a href="https://www.s-reborn.com/" target="_blank" rel="noopener">에스리본의원 홍대점 (S-Reborn Clinic Hongdae)</a> 대표원장</span>
 				<span>© S-REBORN</span>
 			</footer>
 		</div>

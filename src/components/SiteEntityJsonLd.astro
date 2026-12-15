@@ -1,0 +1,12 @@
+---
+/* 사이트 공통 신원 그래프(WebSite·Person·MedicalClinic). 설명은 src/data/site-entity.ts */
+import { siteEntityGraph, toJsonLd } from '../data/site-entity';
+
+interface Props {
+	extra?: Record<string, unknown>[];
+}
+
+const { extra = [] } = Astro.props;
+---
+
+<script type="application/ld+json" is:inline id="site-entity-json-ld" set:html={toJsonLd(siteEntityGraph(extra))}></script>

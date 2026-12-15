@@ -1,6 +1,7 @@
 ---
 import { SITE_TITLE } from '../consts';
 import translatedArticles from '../data/blog-translations-en.json';
+import SiteEntityJsonLd from './SiteEntityJsonLd.astro';
 
 
 interface Props {
@@ -95,3 +96,6 @@ const ogImage = image
 <meta property="twitter:title" content={title} />
 <meta property="twitter:description" content={description} />
 <meta property="twitter:image" content={ogImage} />
+
+<!-- 사이트 신원(김도위·에스리본의원 홍대점) 구조화 데이터 -->
+<SiteEntityJsonLd />
