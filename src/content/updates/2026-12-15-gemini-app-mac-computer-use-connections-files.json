@@ -1,0 +1,39 @@
+{
+  "title": "Gemini 앱(Mac), computer use 무료 확대·Apple 앱 연결·파일 작업공간",
+  "description": "Gemini 앱 릴리스 노트의 2026.12.15 항목 중 Mac용 변경(무료 computer use 확대, Apple Mail·Notes·Reminders·Calendar·Messages 연결, 파일 생성과 탭 작업공간)을 정리합니다.",
+  "date": "2026-12-16",
+  "officialDate": "2026-12-15",
+  "tool": "Gemini 앱",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가",
+    "인터페이스"
+  ],
+  "before": [
+    "Mac용 Gemini 앱의 computer use는 2026.11.19 릴리스 노트에서 소개됐고, 무료 사용자는 쓸 수 없었습니다. [1]",
+    "Mac용 Gemini 앱이 Apple Mail, Notes, Reminders, Calendar, Messages에 직접 연결된다는 안내는 없었습니다. [1]"
+  ],
+  "after": [
+    "[computer use 무료 확대] 유료 요금제를 넘어 무료 사용자도 Mac용 Gemini 앱에서 로컬 파일, 데스크톱 앱, 웹을 오가는 반복 작업을 맡길 수 있습니다. 작업은 Gemini 자체 가상 디스플레이에서 실행되어 내 화면과 커서는 그대로 쓸 수 있고, 접근할 앱을 직접 고르며, 채팅에서 실시간으로 지켜보다가 한 번의 클릭으로 멈출 수 있습니다. 민감한 작업은 확인을 거칩니다. 영어, 만 18세 이상 개인 Google 계정, 미국·인도·일본·한국에서 무료로 순차 제공됩니다. [1]",
+    "[Apple 앱 연결] Mac용 Gemini 앱이 Apple Mail, Notes, Reminders, Calendar, Messages에 직접 연결됩니다. 최근 문자와 메일에서 약속한 후속 작업을 Reminders로 가져오거나, Notes의 여행 정보를 Calendar 일정으로 바꾸거나, 내일 회의와 Notes를 대조해 준비 메일 초안을 쓰는 식으로 쓸 수 있습니다. 영어, 만 18세 이상 개인 Google 계정, 미국에서 먼저 제공되며 다른 국가는 이후 추가됩니다. [1]",
+    "[파일 생성과 탭 작업공간] 연결 폴더, CSV, 노트, PDF에서 문서·발표자료·스프레드시트·PDF·대화형 웹앱을 만들 수 있고, Google Workspace 형식 또는 .docx, .pptx, .xlsx, .csv, .md, .pdf로 받을 수 있습니다. 생성된 파일은 채팅 옆 탭 작업공간에서 macOS 미리보기나 Google Docs·Sheets 실시간 편집으로 열리고, 완성본은 Drive나 Mac에 저장합니다. 채팅의 파일 생성과 나란히 보기는 Mac 앱에 전 세계적으로 순차 제공되고, 연결 폴더에서의 파일 생성(Task 모드)은 만 18세 이상 개인 계정에 EEA·나이지리아·스위스·영국을 제외한 Gemini 앱 지원 지역에서 제공됩니다. [1]",
+    "같은 릴리스 노트에는 Windows용 Gemini 앱의 미니 채팅(Alt+G), 창 공유, 연결된 로컬 폴더도 함께 안내됐습니다. 이 항목은 Mac 변경을 중심으로 정리했으며 Windows 내용은 공식 노트를 확인하세요. [1]"
+  ],
+  "impact": [
+    "한국 개인 계정의 Mac 사용자라면 영어로 요청하는 조건에서 computer use를 무료로 써 볼 수 있게 됐습니다. 이전에 있던 변경이 아니라 대상 확대입니다. 화면 밖에서 앱을 조작하므로, 허용할 앱을 최소한으로 고르고 작업 과정을 지켜보는 습관이 안전합니다. [1]",
+    "Mail·Messages·Notes에는 개인 정보가 섞여 있을 수 있습니다. 환자 정보나 업무용 자료가 든 계정·폴더는 연결하지 말고, 보내기·저장 전 확인 단계에서 내용을 직접 살펴보세요. 연결과 파일 기능은 지역·계정 조건이 달라 보이지 않을 수 있습니다. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "Gemini Apps’ release updates & improvements — 2026.12.15 (computer use for Mac free, Apple apps connections, files and side-by-side workspace)",
+      "url": "https://gemini.google/release-notes/",
+      "publishedAt": "2026-12-15"
+    }
+  ],
+  "visual": [
+    "gemini-mac-computer-use-free",
+    "gemini-mac-apple-apps-files"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
