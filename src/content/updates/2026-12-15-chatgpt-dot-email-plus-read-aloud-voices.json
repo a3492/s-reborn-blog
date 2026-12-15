@@ -1,0 +1,39 @@
+{
+  "title": "ChatGPT, Plus로 dot 이메일 확대·대신 메일 발송 안내, Read Aloud 새 음성",
+  "description": "OpenAI ChatGPT 릴리스 노트의 2026년 12월 15일 항목 중 ChatGPT Plus의 dot 이메일 확대와 Read Aloud 새 음성·Legacy 전환 기간을 정리합니다.",
+  "date": "2026-12-16",
+  "officialDate": "2026-12-15",
+  "tool": "ChatGPT",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가",
+    "인터페이스"
+  ],
+  "before": [
+    "12월 8일 릴리스 노트에서는 dot 전용 이메일이 ChatGPT Pro와 Business에 순차 제공된다고 안내됐고, Plus는 포함되지 않았습니다. 기존 정리는 12월 8일 항목에 있습니다. [1]",
+    "Read Aloud는 기존 음성으로 제공됐습니다. [1]"
+  ],
+  "after": [
+    "[Plus로 확대] 12월 15일 OpenAI는 ChatGPT Plus에서도 dot 이메일을 롤아웃한다고 밝혔습니다. 접근 권한이 생기면 dot의 이메일 주소를 만들고, 받은편지함에서 일을 보내거나, 스레드·첨부파일을 전달하거나, 대화에 dot을 참조(CC)로 넣어 도울 방법을 알려 줄 수 있습니다. 받은편지함을 ChatGPT에 연결할 필요는 없습니다. [1]",
+    "[대신 메일 보내기] Plus, Pro, Business에서는 dot에게 다른 사람에게 이메일을 보내 달라고 요청할 수도 있습니다. dot이 자기 주소로 메일을 보내고 답장을 읽어 가격과 가능 여부를 비교해 줄 수 있습니다. 누구든 dot에게 보낸 메일에 답장할 수는 있지만 지시는 본인만 할 수 있고, 보낼 내용과 받는 사람을 이미 승인했다면 dot이 다시 묻지 않고 보낼 수 있습니다. 기본적으로 본인이 참조에 포함됩니다. [1]",
+    "[Enterprise] Enterprise에서는 dot이 본인에게서만 메일을 받고, To나 Cc에 넣은 사람에게 답장할 수 있습니다. 미리보기 기간에는 기본 꺼짐이며 관리자가 Workspace settings에서 켭니다. [1]",
+    "[Read Aloud 새 음성] 개선된 음성이 순차 적용됩니다. 이전 음성이 필요하면 웹에서 Settings → Voice → Read Aloud → Model에서 Legacy를 선택해 21일 동안 되돌릴 수 있고, 모바일 앱에서는 이 설정이 없지만 선택은 모든 기기에 적용됩니다. 2027년 1월 5일에 Legacy가 종료되어 선택 설정이 사라지고 새 모델로 자동 전환됩니다. [1]"
+  ],
+  "impact": [
+    "Plus 요금제 사용자도 접근 권한이 열리면 메일 전달·참조만으로 dot에게 일을 맡길 수 있습니다. 대신 메일 발송은 외부인에게 나가는 내용이므로, 미리 승인한 내용과 수신자가 맞는지 확인한 뒤 사용하세요. 환자 정보 등 민감한 내용이 든 메일은 전달하지 않는 편이 안전합니다. [1]",
+    "새 음성이 낯설다면 2027년 1월 5일 전에 웹에서 Legacy와 비교해 보세요. Enterprise는 관리자 설정을 먼저 확인해야 합니다. 요금제별 제공 시점은 공식 릴리스 노트를 확인하세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "OpenAI Help Center — ChatGPT release notes (December 15, 2026: Email your dot on ChatGPT Plus, Updated voices in Read Aloud)",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-15"
+    }
+  ],
+  "visual": [
+    "chatgpt-dot-email-plus-flow",
+    "chatgpt-read-aloud-legacy-window"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
