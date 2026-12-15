@@ -33,7 +33,8 @@ const html = renderConsultMarkdown(source);
 const downloadHref = `/downloads/consult-archive/${file.split('/').map((part) => encodeURIComponent(part)).join('/')}`;
 ---
 
-<Layout title={title} description={`${title} 원문을 읽어 보는 페이지입니다.`}>
+{/* 가상 상담 기록: 사이트 안에서는 그대로 보이고, 검색 색인에서만 뺀다(실제 후기로 오인 방지). 연습 가이드는 색인 유지. */}
+<Layout title={title} description={`${title} 원문을 읽어 보는 페이지입니다.`} noindex={Astro.params.id !== 'guide'}>
 	<article class="reader" data-tool-page="consult-archive">
 		<p class="reader-kicker">
 			<a href="/tools/consult-archive/">상담데이터 아카이브</a>

@@ -387,6 +387,8 @@ h1 {
 	font-size: 11px;
 }
 .footer b { color: var(--ink); font-size: 18px; letter-spacing: -0.06em; }
+.footer { flex-wrap: wrap; column-gap: 20px; row-gap: 10px; }
+.footer a { text-decoration: underline; text-underline-offset: 2px; }
 
 @media (max-width: 820px) {
 	.shell {

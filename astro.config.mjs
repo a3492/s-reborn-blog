@@ -44,6 +44,9 @@ export default defineConfig({
 				if (path === '/docs' || path.startsWith('/docs/')) return false;
 				if ((path === '/en' || path.startsWith('/en/')) && !/^\/en\/technology\/?$/.test(path) && !translatedIds.has(path.replace(/^\/en\/blog\//,'').replace(/\/$/,''))) return false;
 				if (path === '/404' || path === '/404.html') return false;
+				// 가상 상담·시술 기록 낱장은 noindex라 사이트맵에서도 뺀다. 상담 연습 가이드는 남긴다.
+				if (path.startsWith('/tools/consult-archive/view/') && !/^\/tools\/consult-archive\/view\/guide\/?$/.test(path)) return false;
+				if (path.startsWith('/tools/procedure-archive/view/')) return false;
 				if (path === '/preview' || path.startsWith('/preview/')) return false;
 				if (path === '/coming-soon' || path.startsWith('/coming-soon/')) return false;
 				return true;

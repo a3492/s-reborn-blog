@@ -14,6 +14,7 @@ const socialEntries = Object.entries(socialLinks).filter(([, value]) => value);
   <span class="foot-copy">{SITE_BRAND.copyrightEntityLine}</span>
   <nav class="foot-links" aria-label="Footer links">
     <span class="foot-brand">{siteTitle}</span>
+    <a class="foot-link" href="https://www.s-reborn.com/" target="_blank" rel="noopener">운영 김도위 · 에스리본의원 홍대점 (S-Reborn Clinic Hongdae) 대표원장</a>
     {socialEntries.length > 0 && (
       <span class="foot-socials">
         {socialEntries.map(([label, href]) => (
