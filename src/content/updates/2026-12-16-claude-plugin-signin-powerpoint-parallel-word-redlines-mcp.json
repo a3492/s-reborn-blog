@@ -1,0 +1,41 @@
+{
+  "title": "Claude 업데이트 — 플러그인 Claude 계정 로그인, PowerPoint 슬라이드 병렬 생성, Word 수정 목록, MCP 터널 정식 제공",
+  "description": "Claude 변경 기록의 2026년 12월 16일 항목 중 플러그인 Claude 계정 로그인(베타), Claude Platform OpenTelemetry 정식 제공, Rust SDK 공개 베타, PowerPoint 슬라이드 병렬 생성, Security center의 Microsoft 365 범위 확대, MCP 터널 정식 제공, Word 수정 사항 목록, 3P 데스크톱의 관리형 MCP 서버 파일 전송을 정리합니다.",
+  "date": "2026-12-17",
+  "officialDate": "2026-12-16",
+  "tool": "Claude",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가",
+    "인터페이스"
+  ],
+  "before": [
+    "지원되는 플러그인에 Claude 계정으로 가입하거나 로그인하는 방법은 변경 기록에 안내되어 있지 않았습니다. [1]",
+    "Claude for PowerPoint가 여러 슬라이드를 동시에 만든다는 안내와, Security center에서 Claude for Microsoft 365의 보안 설정을 확인한다는 안내는 없었습니다. [1]"
+  ],
+  "after": [
+    "[플러그인 로그인 베타] 지원되는 플러그인에 Claude 계정으로 가입하거나 로그인할 수 있어 관리할 로그인이 하나 줄어듭니다. 베타입니다. [1]",
+    "[Claude Platform] Claude Platform용 OpenTelemetry가 정식 제공되어, 이미 쓰고 있는 관측(observability) 플랫폼에서 Claude 요청을 추적할 수 있습니다. Claude API용 Rust SDK는 공개 베타로 제공되며, 타입이 지정된 요청과 응답으로 Rust에서 Claude를 활용할 수 있습니다. [1]",
+    "[Claude for PowerPoint·Word] Claude for PowerPoint가 여러 슬라이드를 동시에 만들어 전체 발표자료를 더 빨리 받을 수 있습니다. Claude for Word는 상대방 수정 표시(markup)에 대한 자신의 편집 내용을 변경 내용 추적(tracked changes)으로 한곳에 모아 보여 주며, 각각 수락하거나 거부할 수 있습니다. [1]",
+    "[Enterprise 관리·MCP] Claude Enterprise 관리자는 Security center에서 Excel, Word, PowerPoint, Outlook 안의 Claude에 대한 보안 설정을 확인할 수 있습니다. MCP 터널은 Claude Enterprise에서 정식 제공되며, 사설 네트워크 안의 MCP 서버에 Claude를 연결하는 기능입니다. [1]",
+    "[3P 데스크톱 파일] 서드파티(3P) 환경의 Claude Desktop에서 관리형 MCP 서버 중 HTTP 서버로 파일을 보내고, 서버가 돌려주는 파일을 저장할 수 있습니다. [1]"
+  ],
+  "impact": [
+    "플러그인에 Claude 계정으로 로그인하는 기능은 베타이므로 동작이 바뀔 수 있습니다. 로그인 방식이 달라지면 플러그인에 허용한 접근 범위를 한 번 확인하는 것이 좋습니다. [1]",
+    "PowerPoint와 Word 변경은 발표자료 작성과 계약서 검토처럼 편집을 반복하는 작업에 해당합니다. Word의 수정 사항은 한곳에서 보이더라도 수락·거부 전에 원문과 하나씩 대조하세요. [1]",
+    "Security center 확대, MCP 터널, 3P 데스크톱 파일 전송은 조직 관리자나 개발자가 주로 다루는 항목입니다. 사설 네트워크나 업무 파일을 연결할 때는 조직의 보안 정책을 먼저 확인하세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "Claude Changelog — Sign in to plugins with your Claude account; OpenTelemetry GA; Rust SDK public beta; PowerPoint parallel slides; Security center for Microsoft 365; MCP tunnels GA; Word redlines; managed MCP server files (December 16, 2026)",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "publishedAt": "2026-12-16"
+    }
+  ],
+  "visual": [
+    "claude-dec16-plugin-platform",
+    "claude-dec16-m365-mcp"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}

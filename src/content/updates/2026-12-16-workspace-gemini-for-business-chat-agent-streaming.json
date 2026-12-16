@@ -1,0 +1,46 @@
+{
+  "title": "Google Workspace — Business 요금제에 Gemini for business 포함·새 관리 콘솔, Chat AI 에이전트 메시지 스트리밍·세션",
+  "description": "Google Workspace Updates 블로그의 2026년 12월 16일 발표 두 건을 기준으로, Workspace Business 요금제에 포함되는 Gemini for business와 관리자 옵트인, Google Chat AI 에이전트의 메시지 스트리밍·세션 기능을 정리합니다.",
+  "date": "2026-12-17",
+  "officialDate": "2026-12-16",
+  "tool": "Google Workspace",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가",
+    "인터페이스"
+  ],
+  "before": [
+    "Gemini for business는 조건을 충족하는 Workspace Business 요금제에 포함된다고 안내되지 않았습니다. [1]",
+    "Google Chat의 AI 에이전트가 실시간 메시지 스트리밍과 대화 세션을 지원한다는 안내는 없었습니다. [2]"
+  ],
+  "after": [
+    "[Gemini for business 포함] 2026년 12월 16일 Google은 업무용 개인정보 보호와 관리자 통제를 갖춘 AI 어시스턴트·에이전트인 Gemini for business를 조건을 충족하는 Google Workspace Business 요금제에 포함한다고 발표했습니다. Business Standard와 Business Plus는 웹과 모바일에서 쓸 수 있고, 같은 Gemini 에이전트를 Gmail, Docs, Drive, Calendar, Chat 1:1 대화, Workspace Studio 안에서 사용합니다. 에이전트는 앱 사이에서 공유 맥락을 이어 가고, 여러 단계 작업과 예약 작업을 실행하며, 관리자가 승인한 커넥터를 하나의 정책 아래 사용합니다. Business Starter는 웹과 모바일에서 제공됩니다. [1]",
+    "[기존 Gemini 앱과 약관] 옵트인한 계정은 이전 대화와 Gems를 포함해 기존(classic) Gemini 앱에 계속 접근할 수 있습니다. Google은 출시 시점에 Google Vault, Data Regions, 셀프서비스 Google Takeout이 적용되지 않으며 수동 내보내기는 Workspace 지원팀이 처리한다고 안내했으므로, 최고 관리자는 옵트인 전에 약관을 확인하라고 안내했습니다. [1]",
+    "[관리자 옵트인] 기존 직접 셀프서비스 Business 계정은 관리자가 한 번 옵트인할 때까지 꺼진 상태로 유지되고, 새로 만든 직접 셀프서비스 Business 계정은 순차 제공이 도달하면 기본으로 켜집니다. 최고 관리자는 admin.google.com의 AI and agents > Settings > Gemini for business에서 확인합니다. 커넥터, 사용량, 지출 한도, 관리자 승인 정책은 새 Gemini Admin console(gemini.admin.google.com)에서 관리하며, 이 페이지에 접근하려면 먼저 옵트인이 필요합니다. 기존 고객의 관리자 옵트인 방식 제공은 12월 16일 시작해 2027년 1월까지 확대됩니다. [1]",
+    "[Chat 에이전트 세션] Google Chat API 개선으로 개발자는 Google Chat에서 실시간 메시지 스트리밍과 대화 세션을 쓰는 AI 에이전트를 만들 수 있습니다. Google Cloud 콘솔에서 Agentic features를 켜면 Chat 앱에 Agent 라벨이 붙고 앱이 Agents 영역으로 옮겨지며, 1:1 대화가 별도 세션으로 정리됩니다. 에이전트는 Chat API로 세션을 시작하고, 스레드를 나열하고, 세션 제목과 아이콘을 바꿀 수 있습니다. [2]",
+    "[Chat 메시지 스트리밍] 스트리밍은 1:1 대화, 그룹 대화, 스페이스에서 동작하며, ‘Thinking…’ 같은 실시간 상태 표시와 중간 단계 목록을 보여 주고, 응답 전체를 기다리지 않고 생성되는 대로 텍스트를 보여 줍니다. 사용자는 언제든 Stop을 눌러 멈출 수 있고, 에이전트는 부분 응답을 저장하거나 버릴 수 있습니다. 지금 사용할 수 있습니다. 관리자나 사용자 설정은 없으며, 개발자가 켠 Chat 앱에서만 보이고 이전 버전의 모바일 앱은 업데이트가 필요할 수 있습니다. [2]"
+  ],
+  "impact": [
+    "Business 요금제를 쓰는 조직의 관리자라면 옵트인 여부가 조직 전체 접근을 결정합니다. 옵트인 전에 약관과 출시 시점에 적용되지 않는 기능(Vault, Data Regions 등)을 확인하고, 필요하면 조직 단위나 그룹별로 접근을 조정하세요. [1]",
+    "사용자는 관리자가 켠 뒤 Google 앱 메뉴에서 Gemini를 열어 시작할 수 있고, 이전 대화와 Gems는 기존 Gemini 앱에서 계속 볼 수 있습니다. [1]",
+    "Chat 에이전트의 스트리밍과 세션은 개발자가 기능을 켠 앱에서만 나타납니다. 에이전트 응답은 중간 결과를 보여 주므로, 업무 판단에 쓸 때는 최종 응답과 근거를 확인하세요. [2]"
+  ],
+  "official_sources": [
+    {
+      "title": "Google Workspace Updates — Bringing the Gemini agent and new admin controls to Google Workspace Business plans",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "title": "Google Workspace Updates — AI agents in Google Chat now support message streaming and sessions for an improved experience",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html",
+      "publishedAt": "2026-12-16"
+    }
+  ],
+  "visual": [
+    "workspace-gemini-business-opt-in",
+    "workspace-chat-agent-streaming-sessions"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
