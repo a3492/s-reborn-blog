@@ -1,0 +1,39 @@
+{
+  "title": "Google Workspace — 기존 Workspace 계정으로 Google Antigravity 사용, 조직의 AI 도구를 모은 AI discovery hub",
+  "description": "Google Workspace Updates 블로그의 2026년 12월 15일 발표를 기준으로, 기존 Workspace 계정으로 Google Antigravity를 쓰는 방법과 관리 위치, 새로운 AI discovery hub를 정리합니다.",
+  "date": "2026-12-17",
+  "officialDate": "2026-12-15",
+  "tool": "Google Workspace",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가",
+    "인터페이스"
+  ],
+  "before": [
+    "Google은 이번 발표에서, 개발자가 개인 계정으로 바꾸거나 관리자에게 클라우드 인프라 설정을 요청하지 않고 업무 계정으로 AI 에이전트 개발을 시작할 수 있는 경로를 이번 업데이트로 제공한다고 설명했습니다. [1]",
+    "조직에서 쓸 수 있는 Google AI 앱, Workspace AI 기능, AI 모델을 한곳에서 보여 주는 AI discovery hub는 이번 발표에서 새로 소개됐습니다. [1]"
+  ],
+  "after": [
+    "2026년 12월 15일 Google은 조건을 충족하는 Workspace 고객이 별도의 Google Cloud 프로젝트 없이 기존 Workspace 계정으로 팀이 Google Antigravity를 쓰도록 설정할 수 있다고 발표했습니다. Antigravity는 Google의 에이전트형 개발 플랫폼으로, 기술 팀이 AI 에이전트와 함께 코드를 작성하도록 만들어졌습니다. [1]",
+    "개발자는 Antigravity 데스크톱 앱, Antigravity CLI, 지원되는 IDE 확장 프로그램에서 Workspace 계정으로 로그인할 수 있습니다. 대상은 직접 계약하고 온라인으로 결제하는 Workspace Business·Enterprise 고객이며, Education, Frontline, Essentials, Nonprofits는 현재 대상이 아닙니다. [1]",
+    "관리 기능은 두 곳으로 나뉩니다. Workspace 구독, Gemini for business 요금제, 결제 수단, Antigravity 접근 켜기·끄기는 Google Admin console에 남고, 선불 크레딧·사용량·조직 전체 Antigravity 개발자 설정은 Gemini의 새 관리 콘솔에서 관리합니다. Antigravity 접근은 대상 조직에서 기본으로 켜져 있고 조직 단위나 그룹별로 켜고 끌 수 있으며, 유료 결제는 기본으로 꺼져 있습니다. [1]",
+    "함께 소개된 AI discovery hub는 조직 사용자가 쓸 수 있는 Google AI 앱, Workspace AI 기능, AI 모델을 한곳에 모읍니다. 켜져 있는 AI 앱을 바로 열고, Docs의 ‘Help me write’ 같은 Workspace AI 기능을 살펴보고, 조직이 허용한 모델을 확인할 수 있습니다. 조건을 충족하는 직접 계약 조직의 최고 관리자는 Google Admin console 안에서 조직 전체 보기도 볼 수 있습니다. hub는 기존 조직 설정을 보여 줄 뿐 관리자 설정, 사용자 권한, 결제를 바꾸지 않으며, 켜기 위한 별도 조치는 필요 없습니다. [1]"
+  ],
+  "impact": [
+    "조직의 개발자는 개인 계정이 아닌 업무용 Workspace 계정으로 Antigravity를 시작할 수 있습니다. 관리자는 Antigravity 접근이 기본으로 켜져 있으므로, 조직 단위나 그룹별로 접근을 허용할지 먼저 확인하세요. [1]",
+    "관리 위치가 Google Admin console과 Gemini의 새 관리 콘솔로 나뉘므로, 설정 항목이 어느 콘솔에 있는지 확인한 뒤 변경하세요. AI discovery hub에서는 내 계정에서 쓸 수 있는 AI 도구를 한 번에 확인할 수 있습니다. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "Google Workspace Updates — Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
+      "publishedAt": "2026-12-15"
+    }
+  ],
+  "visual": [
+    "workspace-antigravity-signin-admin",
+    "workspace-ai-discovery-hub"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
