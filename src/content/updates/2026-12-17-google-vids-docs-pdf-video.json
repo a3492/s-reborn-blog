@@ -1,0 +1,38 @@
+{
+  "title": "Google Vids — Google 문서·PDF를 영상으로 만들 때 유형·길이·스타일 선택과 문서 이미지 활용",
+  "description": "Google Workspace Updates 블로그의 2026년 12월 17일 발표를 기준으로, Google Docs 또는 PDF를 Google Vids 영상으로 바꿀 때 영상 유형, 길이, 시각 스타일을 고르고 문서 속 이미지를 가져오는 기능과 제공 범위를 정리합니다.",
+  "date": "2026-12-18",
+  "officialDate": "2026-12-17",
+  "tool": "Google Workspace",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가",
+    "인터페이스"
+  ],
+  "before": [
+    "Google Vids로 Google 문서나 PDF를 영상으로 바꾸는 기능에서 영상 유형, 길이, 모양을 더 세밀하게 고르거나 문서의 이미지를 영상에 가져온다는 안내는 이번 발표 전까지 없었습니다. [1]"
+  ],
+  "after": [
+    "[기능 개선] 2026년 12월 17일 Google은 Google Vids로 Google 문서나 PDF를 영상으로 만드는 방법을 개선한다고 발표했습니다. 만들 영상의 유형, 길이, 모양을 더 세밀하게 조절할 수 있고, Vids가 문서의 이미지를 영상으로 바로 가져와 결과물이 원본 내용과 더 비슷하게 보이게 됩니다. [1]",
+    "[유형과 길이] 영상 유형은 요약(summary), 피치(pitch), 단계별 가이드(step-by-step guide) 중에서 고르거나, 문서 텍스트를 영상 대본으로 쓸 수 있습니다. 길이는 30초, 1분, 2~3분 중에서 선택합니다. [1]",
+    "[시각 스타일과 이미지] 시각 스타일은 3D 일러스트, 그래픽 팝(graphic pop), 미드센추리 미니멀리즘 같은 업데이트된 스타일 중에서 고르거나 직접 참고 이미지를 올릴 수 있습니다. 문서나 PDF에 있는 관련 이미지는 Vids가 자동으로 영상에 추가합니다. [1]",
+    "[제공 방식과 일정] 이 기능은 Google Vids와 Google Docs 양쪽에서 사용할 수 있으며, 관리자 제어와 사용자 설정은 없습니다. Rapid Release와 Scheduled Release 도메인 모두 2026년 12월 10일부터 순차 제공(기능이 보이기까지 최대 15일)을 시작했습니다. [1]"
+  ],
+  "impact": [
+    "문서나 PDF로 정리한 프로젝트 업데이트, 사용법, 한 장짜리 소개 자료를 짧은 영상으로 바꾸려는 사용자라면 유형·길이·스타일을 목적에 맞게 고를 수 있습니다. 발표에는 팀 업데이트 공유, 교육용 단계별 영상, 영업·마케팅용 피치 영상이 활용 예로 제시되었습니다. [1]",
+    "순차 제공 중이므로 아직 일부 계정에서는 보이지 않을 수 있습니다. 문서의 이미지가 자동으로 들어가므로, 공유 전에 영상에 포함된 이미지와 내용이 의도와 맞는지 확인하는 것이 좋습니다. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "Google Workspace Updates — Turn Google Docs and PDFs into higher-quality, customizable videos with Google Vids",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html",
+      "publishedAt": "2026-12-17"
+    }
+  ],
+  "visual": [
+    "workspace-vids-doc-pdf-options",
+    "workspace-vids-rollout"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
