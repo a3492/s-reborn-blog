@@ -1,0 +1,42 @@
+{
+  "title": "Claude 업데이트 — Quick write 받아쓰기 베타, Claude Data 인증 쿼리·실시간 공유 정식 제공, Smart Reports MCP 베타, Enterprise Frontier Safeguards 베타",
+  "description": "Claude 변경 기록의 2026년 12월 17일 항목 네 건, 즉 다른 앱에 말로 입력하는 Quick write 베타, Claude Data의 인증 쿼리·실시간 공유 정식 제공, Enterprise 관리자용 Smart Reports MCP 베타, 플랫폼 고객사 대상 Enterprise Frontier Safeguards 베타를 정리합니다.",
+  "date": "2026-12-18",
+  "officialDate": "2026-12-17",
+  "tool": "Claude",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "Claude Desktop에서 다른 앱의 커서 위치에 말로 글을 입력하는 Quick write 받아쓰기는 변경 기록에 안내되어 있지 않았습니다. [1]",
+    "Claude Data의 인증 쿼리(certified queries)와 실시간 공유(live sharing)는 베타 단계였습니다. [1]",
+    "Claude Enterprise 관리자가 일반 채팅에서 조직의 Claude 사용 현황을 묻는 Smart Reports MCP와, Claude 기반 제품을 만드는 회사가 조건을 충족하는 고객에게 제공하는 Enterprise Frontier Safeguards는 안내되어 있지 않았습니다. [1]"
+  ],
+  "after": [
+    "[Quick write 받아쓰기] 2026년 12월 17일 Claude 변경 기록은 Quick write가 베타로 순차 제공된다고 안내했습니다. macOS, Windows, Linux(X11)용 Claude Desktop에서 다른 앱에 말로 입력하면, 말한 내용이 커서가 있는 위치에 입력됩니다. 시작하려면 Claude Desktop의 Settings > Desktop app에서 Quick write 아래의 Dictate anywhere를 켜고, macOS에서는 요청 시 손쉬운 사용(Accessibility)과 마이크 접근을 허용합니다. macOS에서는 Right Command, Windows와 Linux에서는 Right Ctrl을 누른 채 평소처럼 말하면 됩니다. Clean up dictation은 기본으로 켜져 있어 말하는 도중 스스로 고쳐 말할 수 있고, 끄면 말한 그대로 입력됩니다. Free, Pro, Max, Ultra 요금제에서 베타로 제공되며, Claude 기기 정책이 적용된 컴퓨터에서는 관리자가 켜기 전까지 꺼져 있습니다. [1]",
+    "[Claude Data 인증 쿼리·실시간 공유] Claude Data의 인증 쿼리와 실시간 공유가 베타를 마치고 정식 제공됩니다. 데이터 팀은 승인한 공식 쿼리를 인증해 새 대시보드가 다시 쓰도록 할 수 있고, 인증 쿼리로 만든 차트에는 배지가 표시됩니다. Team 요금제에서는 두 기능이 모두 기본으로 켜져 있습니다. 대부분의 Enterprise 조직에서는 인증 쿼리가 2027년 1월 6일 기본으로 켜지고, 실시간 공유는 Enterprise에서 기본으로 꺼진 상태를 유지하며, 베타 기간에 실시간 공유를 켠 조직은 켜진 상태를 유지합니다. [1]",
+    "[실시간 공유의 범위] 실시간 공유를 쓰면 공유된 대시보드를 여는 조직 구성원은 기반 데이터 소스에 접근 권한이 없더라도 공유한 사람의 연결을 통한 결과를 보게 됩니다. 적용 범위는 대시보드에 필요한 쿼리로 한정됩니다. 두 기능은 Team과 Enterprise 요금제의 Claude Data에서 웹·데스크톱·모바일로 제공되며, 데이터 웨어하우스나 CRM 같은 데이터 커넥터가 필요합니다. 관리자는 Organization settings > Artifacts에서 Claude Data를 켜거나 끌 수 있고, 실시간 공유는 같은 곳에서 따로 설정합니다. [1]",
+    "[Smart Reports MCP] Smart Reports MCP가 조건을 충족하는 Claude Enterprise 조직에 베타로 제공됩니다. 관리자는 일반 채팅에서 Claude에게 조직이 Claude를 어떻게 쓰는지 묻고, 그 답을 CRM 같은 자체 커넥터의 데이터와 비교할 수 있습니다. Owner가 Organization settings > Organization > Capabilities > Analytics에서 Smart Reports MCP를 켜면, 사용하려는 각 사용자가 자신의 Settings > Capabilities에서 켭니다. 켠 뒤 조직의 사용 데이터가 보이기까지 며칠이 걸릴 수 있습니다. 기본으로 꺼져 있으며, Owner, admin, Analytics 접근 권한이 있는 사용자 지정 역할이 사용할 수 있습니다. [1]",
+    "[Enterprise Frontier Safeguards] Claude 기반 제품을 만드는 회사는 Enterprise Frontier Safeguards(EFS)로 조건을 충족하는 고객에게 데이터 무보존(zero data retention, ZDR)을 제공할 수 있으며, 베타로 제공됩니다. 고객은 ZDR과 함께, 정교한 오용 탐지를 돕기 위한 자동 안전 모니터링이 적용된 상태에서 Claude의 성능이 높은 모델에 접근할 수 있다고 안내되었습니다. Claude Platform, Claude Platform on AWS, Amazon Bedrock, Claude on Google Cloud에서 베타이며 Microsoft Foundry 지원은 곧 제공될 예정입니다. EFS ZDR을 제공할 자격을 갖춘 회사에는 시작 방법 안내가 전달됩니다. [1]"
+  ],
+  "impact": [
+    "Quick write는 베타이므로 지원 환경과 동작이 바뀔 수 있습니다. 정리 기능이 기본으로 켜져 있어, 이름·수치·전문 용어를 정확히 입력해야 할 때는 Clean up dictation을 끄거나 입력된 문장을 다시 확인하는 것이 좋습니다. 조직에서 관리하는 컴퓨터라면 관리자 설정을 먼저 확인하세요. [1]",
+    "실시간 공유는 대시보드 열람자가 기반 데이터 소스 권한 없이도 공유자의 연결로 결과를 볼 수 있게 하므로, Enterprise 관리자는 기본값과 조직의 데이터 접근 정책을 함께 살펴보는 것이 좋습니다. Enterprise의 인증 쿼리 기본 활성화 예정일은 2027년 1월 6일입니다. [1]",
+    "Smart Reports MCP는 Enterprise 관리 기능이며 기본으로 꺼져 있습니다. 사용 데이터 반영에 며칠이 걸릴 수 있고, 답변은 CRM 등 자체 데이터와 대조해 확인하는 것이 좋습니다. [1]",
+    "Enterprise Frontier Safeguards는 Claude를 제품에 넣는 회사와 그 고객을 위한 플랫폼 기능이며 베타입니다. 자동 안전 모니터링이 함께 안내되었지만, 이는 오용 탐지를 돕는 장치로 설명된 것이므로 안전성이 보장된다는 의미로 받아들이지 않는 것이 좋습니다. 적용 가능 여부는 해당 회사의 안내를 확인하세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "Claude Changelog — Dictate with quick write; Claude Data certified queries and live sharing GA; Smart Reports MCP beta; Enterprise Frontier Safeguards beta (December 17, 2026)",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "publishedAt": "2026-12-17"
+    }
+  ],
+  "visual": [
+    "claude-dec17-quick-write",
+    "claude-dec17-data-reports-efs"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
