@@ -1,0 +1,36 @@
+{
+  "title": "ChatGPT, Apple Watch에서 dot 메시지·답장·음성 통화, iPhone에서 미리 알림·연락처·홈·알람 앱 연결",
+  "description": "OpenAI ChatGPT 릴리스 노트의 2026년 12월 17일 발표를 기준으로, Apple Watch용 ChatGPT 앱에서 dot의 메시지를 확인하고 답장하거나 음성 통화를 거는 기능과, iPhone에서 ChatGPT가 미리 알림·연락처·홈·알람 앱과 연결되는 기능을 정리합니다.",
+  "date": "2026-12-19",
+  "officialDate": "2026-12-17",
+  "tool": "ChatGPT",
+  "tool_former_names": [],
+  "change_types": ["기능추가"],
+  "before": [
+    "이번 발표 전 Apple Watch용 ChatGPT 앱에서 dot의 메시지를 보거나 답장하고 음성 통화를 할 수 있다는 안내는 릴리스 노트에 없었습니다. [1]",
+    "iPhone에서 ChatGPT가 미리 알림, 연락처, 홈, 알람 앱과 연결되어 연락처 조회, 미리 알림 생성, 조명 끄기, 알람 설정을 한다는 안내도 이번 발표 전에는 없었습니다. [1]"
+  ],
+  "after": [
+    "[Apple Watch] 2026년 12월 17일 OpenAI는 새 Apple Watch용 ChatGPT 앱에서 dot의 메시지를 보고, 입력하거나 받아쓰기로 답장하고, 앱 안에서 dot과 음성 통화를 시작할 수 있다고 발표했습니다. 채팅, 받아쓰기, 음성 통화 단축어를 워치 페이스에 추가할 수도 있습니다. [1]",
+    "[연결 방식과 조건] iPhone으로 한 번 로그인하면 워치가 Wi-Fi나 셀룰러로 스스로 연결할 수 있어, 휴대폰을 두고 나가도 걸으면서 ChatGPT로 dot과 대화할 수 있습니다. 활성화된 dot, watchOS 26 이상, 페어링된 iPhone의 최신 ChatGPT 앱이 필요합니다. 일반 ChatGPT 대화는 Apple Watch에서 사용할 수 없습니다. [1]",
+    "[Apple Watch 제공 범위] 대상 ChatGPT Plus, Pro, Business 사용자(18세 이상)에게 전 세계적으로 제공됩니다. Enterprise, Edu, Healthcare 워크스페이스와 싱글 사인온(SSO)이 필요한 워크스페이스에서는 사용할 수 없습니다. 일반 다중 인증은 되지만 Advanced Account Security를 켠 상태에서는 로그인할 수 없으며, OpenAI는 더 많은 사용자에게 제공할 수 있도록 작업 중이라고 밝혔습니다. [1]",
+    "[iPhone 앱 연결] iPhone의 ChatGPT Plus와 Pro 사용자는 ChatGPT에게 연락처를 찾아 내일 전화하라고 미리 알림을 만들거나, 거실 조명을 끄거나, 알람을 설정해 달라고 요청할 수 있습니다. ChatGPT에서 설정한 알람은 Alarms 플러그인 설정에서 관리하며 시계 앱에는 표시되지 않습니다. 시작하려면 dot이나 ChatGPT에게 연결을 요청하거나, ChatGPT의 플러그인 디렉터리에서 앱을 골라 요청하는 권한을 확인하면 됩니다. [1]"
+  ],
+  "impact": [
+    "Apple Watch를 쓰는 Plus·Pro·Business 사용자는 휴대폰 없이도 dot의 메시지를 확인하고 답장할 수 있습니다. 다만 일반 ChatGPT 대화는 워치에서 쓸 수 없고, SSO를 쓰는 조직 계정이나 Enterprise 등 일부 워크스페이스에서는 제공되지 않으므로 계정 조건을 먼저 확인하세요. [1]",
+    "iPhone에서 미리 알림·홈·알람을 ChatGPT에 연결하면 앱 권한을 허용하게 됩니다. 연결할 때 플러그인이 요청하는 권한을 살펴보고, 필요한 앱만 연결하는 것이 좋습니다. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "OpenAI Help Center — ChatGPT release notes (December 17, 2026: Your dot on Apple Watch, Use Reminders, Contacts, Home and Alarms on iPhone)",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-17"
+    }
+  ],
+  "visual": [
+    "chatgpt-dec17-dot-watch",
+    "chatgpt-dec17-iphone-plugins"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}

@@ -1,0 +1,35 @@
+{
+  "title": "ChatGPT Voice — Live 1.2 적용, Plus·Pro 모바일 앱의 카메라·화면 공유, 새 음성 추가",
+  "description": "OpenAI ChatGPT 릴리스 노트의 2026년 12월 18일 발표를 기준으로, ChatGPT Voice에 Live 1.2가 적용되고 Plus·Pro 사용자가 iOS·Android 앱에서 대화 중 카메라나 화면을 공유할 수 있게 된 변경과 새 음성 추가를 정리합니다.",
+  "date": "2026-12-19",
+  "officialDate": "2026-12-18",
+  "tool": "ChatGPT",
+  "tool_former_names": [],
+  "change_types": ["기능추가", "인터페이스"],
+  "before": [
+    "이번 발표 전 ChatGPT Voice에 Live 1.2가 적용된다는 안내는 릴리스 노트에 없었습니다. [1]",
+    "Voice로 대화하는 중에 카메라나 화면을 보여 주며 질문하는 기능도 이번 발표 전에는 안내되지 않았습니다. [1]"
+  ],
+  "after": [
+    "[Live 1.2] 2026년 12월 18일 OpenAI는 ChatGPT Voice에 Live 1.2를 롤아웃한다고 발표했습니다. Free와 Go에서는 웹, 데스크톱, iOS·Android 앱의 ChatGPT에서 음성만으로 대화할 때 사용할 수 있습니다. Plus와 모든 Pro 요금제에서는 Live 1.2가 Work의 음성에도 적용됩니다. [1]",
+    "[카메라·화면 공유] Plus와 Pro에서는 Chat 또는 Work에서 대화하는 동안 카메라나 화면을 공유할 수 있습니다. 공유는 iOS와 Android의 ChatGPT 앱에서만 가능하며, 예를 들어 메뉴를 넘기며 보여 주고 채식 메뉴를 찾아 달라고 요청할 수 있다고 안내되었습니다. 사용하려면 ChatGPT 앱을 최신 버전으로 업데이트해야 합니다. [1]",
+    "[새 음성] Free와 Go를 포함한 대상 요금제에 새 음성이 추가됩니다. [1]"
+  ],
+  "impact": [
+    "음성으로 대화하면서 눈앞의 물건이나 화면 내용을 함께 보여 주고 싶은 Plus·Pro 사용자는 모바일 앱을 최신 버전으로 업데이트한 뒤 사용할 수 있습니다. 웹과 데스크톱에서는 공유 기능을 쓸 수 없다고 안내되었습니다. [1]",
+    "카메라나 화면을 공유할 때는 화면에 개인정보나 다른 사람의 정보가 함께 보이지 않는지 먼저 확인하는 것이 좋습니다. 요금제별 제공 범위는 공식 릴리스 노트를 확인하세요. [1]"
+  ],
+  "official_sources": [
+    {
+      "title": "OpenAI Help Center — ChatGPT release notes (December 18, 2026: Live 1.2, video, and screen sharing in ChatGPT Voice)",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-18"
+    }
+  ],
+  "visual": [
+    "chatgpt-dec18-voice-live",
+    "chatgpt-dec18-voice-share"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
