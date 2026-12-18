@@ -42,6 +42,7 @@ export function searchableTags(tags: readonly string[] = []): string {
 
 /** Match historical product names without changing public tag labels. */
 export const TOOL_TAG_ALIASES = new Map([
+	['chatgpt', 'chatgpt'],
 	['claude', 'claude'],
 	['notebooklm', 'gemini-notebook'],
 	['gemini notebook', 'gemini-notebook'],
