@@ -3,6 +3,10 @@ on:
   push:
     paths:
       - 'public/tutorials/**'
+      - 'public/mdai-insight/**'
+      - 'content/mdai-insight/**'
+      - 'scripts/render-mdai-article.mjs'
+      - 'scripts/qa-mdai-browser.mjs'
       - 'public/downloads/crm-scenarios/**'
       - 'public/assets/sreborn-theme-*'
       - 'src/pages/**'
@@ -18,6 +22,10 @@ on:
   pull_request:
     paths:
       - 'public/tutorials/**'
+      - 'public/mdai-insight/**'
+      - 'content/mdai-insight/**'
+      - 'scripts/render-mdai-article.mjs'
+      - 'scripts/qa-mdai-browser.mjs'
       - 'public/downloads/crm-scenarios/**'
       - 'public/assets/sreborn-theme-*'
       - 'src/pages/**'
@@ -63,3 +71,17 @@ jobs:
           test -s dist/assets/sreborn-theme-init.js
           test -s dist/assets/sreborn-theme-tokens.css
           test "$(find dist/downloads/crm-scenarios -maxdepth 1 -name 'PP??-??.txt' | wc -l)" -ge 12
+
+      - name: MDAI browser quality gate
+        if: ${{ hashFiles('public/mdai-insight/cron-ai-agents/index.html') != '' }}
+        run: |
+          test -s dist/mdai-insight/cron-ai-agents/index.html
+          npx playwright install --with-deps chromium
+          npm run preview -- --host 127.0.0.1 --port 4321 > /tmp/mdai-preview.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:4321/mdai-insight/cron-ai-agents/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/qa-mdai-browser.mjs
