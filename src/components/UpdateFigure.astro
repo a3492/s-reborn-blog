@@ -1134,7 +1134,7 @@ const {kind}=Astro.props;
 <text x="112" y="230" font-size="14">API 키·Console 로그인 세션을 확인 후 복사</text>
 </svg>
 <figcaption>직접 제작한 개념도. 12월 14~18일에 추가되어 12월 19일 변경 기록에 정리된 기능입니다.</figcaption>
-</figure> : kind==='claude-dec19-admin-controls' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+</figure> : kind==='claude-dec19-admin-controls' | 'claude-dec21-models-3d-duet' | 'claude-dec21-api-admin' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
 <svg viewBox="0 0 420 252" role="img" aria-label="관리자용 변경: 자체 LLM 게이트웨이를 쓰는 조직의 기기 관리 기반 회사 계정 로그인, 웹 Claude Code의 개인 클라우드 환경 끄기, pluginRedirects로 검증된 플러그인 사본 전환, 3P Claude Desktop의 브라우저 로그인 이어가기.">
 <rect class="editorial-box" x="12" y="12" width="396" height="228" rx="8"/>
 <text x="210" y="38" text-anchor="middle" font-size="17">관리자용 Claude Code 설정 추가</text>
@@ -1149,6 +1149,38 @@ const {kind}=Astro.props;
 <text x="118" y="192" font-size="14">브로커 실패 시 브라우저에서 로그인 계속</text>
 </svg>
 <figcaption>직접 제작한 개념도. 세부 설정 조건은 Claude 공식 변경 기록을 확인하세요.</figcaption>
+</figure> : kind==='claude-dec21-models-3d-duet' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 252" role="img" aria-label="2026년 12월 21일 Claude 이용자용 변경: Claude Opus 5.6과 Sonnet 5.6 출시, 설명으로 3D 모델을 설계하는 Claude 3D Builds 베타, Claude Duet 설정에서 모델과 effort 수준 선택.">
+<rect class="editorial-box" x="12" y="12" width="396" height="228" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">12월 21일 Claude 이용자용 변경</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="82" font-size="14">모델</text>
+<text x="112" y="82" font-size="14">Opus 5.6 · Sonnet 5.6 출시</text>
+<text class="editorial-note" x="26" y="124" font-size="14">3D Builds</text>
+<text x="112" y="124" font-size="14">설명·스케치로 3D 모델 설계 (베타)</text>
+<text class="editorial-note" x="26" y="166" font-size="14">내보내기</text>
+<text x="112" y="166" font-size="14">STL·3MF 프린팅 · STEP CAD</text>
+<text class="editorial-note" x="26" y="208" font-size="14">Claude Duet</text>
+<text x="112" y="208" font-size="14">설정에서 모델과 effort 수준 선택</text>
+</svg>
+<figcaption>직접 제작한 개념도. 제공 요금제와 화면은 Claude 공식 변경 기록을 확인하세요.</figcaption>
+</figure> : kind==='claude-dec21-api-admin' ? <figure class="editorial-figure" data-editorial-figure data-update-figure={kind}>
+<svg viewBox="0 0 420 252" role="img" aria-label="2026년 12월 21일 Claude 개발자·관리자용 변경: Sonnet 5.6의 thinking 항상 켜짐, 구조화 출력의 스키마 불일치 종료 사유, thinking 요약의 일괄 전달, Opus 5.6의 기본 데이터 보존, Admin API의 Claude Academy 수강 기록 조회.">
+<rect class="editorial-box" x="12" y="12" width="396" height="228" rx="8"/>
+<text x="210" y="38" text-anchor="middle" font-size="17">개발자·관리자용 변경</text>
+<path class="editorial-rule" d="M26 50h368"/>
+<text class="editorial-note" x="26" y="76" font-size="14">Sonnet 5.6</text>
+<text x="124" y="76" font-size="14">thinking 항상 켜짐</text>
+<text class="editorial-note" x="26" y="110" font-size="14">구조화 출력</text>
+<text x="124" y="110" font-size="14">스키마 불일치 시 새 종료 사유</text>
+<text class="editorial-note" x="26" y="144" font-size="14">thinking 요약</text>
+<text x="124" y="144" font-size="14">스트리밍 대신 한 번에 전달</text>
+<text class="editorial-note" x="26" y="178" font-size="14">Opus 5.6</text>
+<text x="124" y="178" font-size="14">기본적으로 데이터 보존 요구</text>
+<text class="editorial-note" x="26" y="212" font-size="14">Admin API</text>
+<text x="124" y="212" font-size="14">Academy 수강 기록 읽기</text>
+</svg>
+<figcaption>직접 제작한 개념도. 5.6 모델로 옮기기 전에 공식 마이그레이션 안내를 확인하세요.</figcaption>
 </figure> : null}
 <style>
 .editorial-figure{--figure-accent:var(--site-mint-text);margin:1.25rem 0;padding:.65rem 0;border-block:1px solid var(--site-border);color:var(--site-text);background:var(--site-bg)}
