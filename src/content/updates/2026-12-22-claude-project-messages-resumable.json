@@ -1,0 +1,52 @@
+{
+  "title": "Claude 업데이트 — 프로젝트끼리 메시지 주고받기 베타, 이어서 쓰는 Resumable Messages",
+  "description": "Claude 공식 변경 기록과 Claude Platform 변경 기록의 2026년 12월 22일 항목을 기준으로, 한 프로젝트가 다른 프로젝트에 메시지를 보내는 베타 기능과, API에서 중단된 응답을 이어 가는 Resumable Messages 베타, Claude Tag 묶음의 자격 증명·도메인 관리, Enterprise 비용·사용량 보고서의 변경을 정리합니다.",
+  "date": "2026-12-23",
+  "officialDate": "2026-12-22",
+  "tool": "Claude",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가",
+    "인터페이스"
+  ],
+  "before": [
+    "이번 발표 전에는 프로젝트가 사용자의 다른 프로젝트에 메시지를 보내는 기능이 Claude 변경 기록에 없었습니다. [1]",
+    "Claude Platform에서는 응답이 길이 한도나 서버 시간 초과 등으로 중간에 멈추면, 멈춘 지점부터 이어 가도록 재개 토큰을 돌려주는 방식이 이번 베타 이전에는 안내되지 않았습니다. [2]",
+    "Claude Enterprise의 비용·사용량 보고서에서 model, product, context_window 값이 비어 있을 수 있다는 안내도 이번 항목에서 새로 나왔습니다. [2]"
+  ],
+  "after": [
+    "[프로젝트 간 메시지] 프로젝트를 여러 개 쓰는 경우, 한 프로젝트가 다른 프로젝트에 메시지를 보내도록 할 수 있게 되었습니다. 한 프로젝트가 다른 프로젝트에 처음 메시지를 보낼 때 허용 여부를 묻으며, ‘Allow once’와 ‘Always allow’ 중에서 고를 수 있습니다. 프로젝트 설정에서 해당 프로젝트의 메시지 기능을 끌 수 있습니다. [1]",
+    "[제공 범위] 프로젝트 간 메시지는 Claude 앱에서 Pro, Max, Ultra 요금제에 베타로 제공되며, 베타 기간 중 바뀔 수 있습니다. [1]",
+    "[Resumable Messages 베타] Claude Platform에 Resumable Messages가 베타로 추가되었습니다. 응답이 출력 한도, 서버 시간 초과, 또는 pause_turn으로 멈추면 재개 토큰을 돌려줄 수 있습니다. 클라이언트가 완성된 블록과 토큰을 다시 보내면 Claude가 멈춘 곳에서 이어 갑니다. [2]",
+    "[Claude Tag API] Claude Tag API가 Claude Tag 묶음의 서비스 자격 증명과 허용·차단 도메인을 관리할 수 있게 되었습니다. 해당 엔드포인트는 Claude Enterprise 조직에 베타로 제공되며, write:claude_tag 권한이 있는 기존 Enterprise Admin API 키로 변경할 수 있습니다. [2]",
+    "[비용·사용량 보고서] Claude Enterprise 비용·사용량 보고서의 Usage and Cost Analytics API와 Claude Enterprise Analytics API에서 model, product, context_window 값이 비어 있을 수 있습니다. 연동은 이 값을 받아들이도록 수정해야 합니다. 보고서는 월이 끝난 뒤가 아니라 월중에 일부 비용을 보여 주며, 새로운 청구가 생긴 것은 아니라고 안내되었습니다. 이전에 저장한 보고서와 합계가 다를 수 있어 해당 월을 다시 요청해 저장한 행을 바꾸라고 안내되었습니다. [2]"
+  ],
+  "impact": [
+    "여러 프로젝트를 나눠 쓰는 Pro, Max, Ultra 사용자는 한 프로젝트에서 다른 프로젝트의 내용을 메시지로 물을 수 있습니다. 처음 연결할 때 한 번만 허용할지 계속 허용할지 고르고, 원하지 않으면 프로젝트 설정에서 메시지 기능을 끌 수 있습니다. 베타이므로 동작이 바뀔 수 있습니다. [1]",
+    "API로 긴 응답을 받는 개발자는 응답이 중간에 멈췄을 때 재개 토큰으로 이어서 받는 방식을 검토할 수 있습니다. 베타 헤더가 필요합니다. [2]",
+    "Claude Enterprise 관리자는 Tag 묶음의 자격 증명과 도메인을 API로 관리할 수 있는지, 그리고 비용·사용량 연동이 비어 있는 model, product, context_window 값을 처리하는지 확인하는 것이 좋습니다. [2]"
+  ],
+  "official_sources": [
+    {
+      "title": "Claude — Projects can now message each other",
+      "url": "https://claude.com/changelog/projects-can-message-each-other",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "title": "Claude Platform — Release notes (December 22, 2026)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "title": "Claude Help Center — Release notes",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "publishedAt": "2026-12-22"
+    }
+  ],
+  "visual": [
+    "claude-dec22-project-messages",
+    "claude-dec22-platform-resume"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
