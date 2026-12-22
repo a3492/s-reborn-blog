@@ -45,6 +45,7 @@ export const TOOL_TAG_ALIASES = new Map([
 	['chatgpt', 'chatgpt'],
 	['claude', 'claude'],
 	['claudecode', 'claude'],
+	['perplexity', 'perplexity'],
 	['notebooklm', 'gemini-notebook'],
 	['gemini notebook', 'gemini-notebook'],
 	['gemini-notebook', 'gemini-notebook'],
