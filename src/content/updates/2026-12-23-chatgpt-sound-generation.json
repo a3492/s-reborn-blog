@@ -1,0 +1,45 @@
+{
+  "title": "ChatGPT·Codex 업데이트 — 프로젝트에 효과음·배경음·연주곡·음성 추가",
+  "description": "OpenAI의 2026년 12월 23일 ChatGPT 변경 기록을 기준으로, 텍스트로 효과음·배경음·연주곡·음성을 만들어 Codex와 ChatGPT Work의 프로젝트에 겹쳐 넣는 기능과 이용 범위를 정리합니다.",
+  "date": "2026-12-25",
+  "officialDate": "2026-12-23",
+  "tool": "ChatGPT",
+  "tool_former_names": [],
+  "change_types": [
+    "기능추가"
+  ],
+  "before": [
+    "이번 발표 전 ChatGPT 변경 기록에는 텍스트 프롬프트로 효과음, 배경음, 연주곡, 음성을 만들어 프로젝트에 겹쳐 넣는 기능이 없었습니다. [1]",
+    "이전 음성 관련 안내는 ChatGPT Voice의 대화, 영상·화면 공유, 읽어 주기 음성처럼 대화와 읽기에 초점이 있었습니다. 영상·애니메이션·게임 같은 프로젝트에 소리를 새로 만들어 넣는 흐름은 이번 항목에서 소개되었습니다. [1]"
+  ],
+  "after": [
+    "[소리 생성] Codex와 ChatGPT의 Work에서 텍스트 프롬프트로 효과음, 배경음, 연주곡, 음성을 만들고 겹쳐 넣을 수 있게 되었습니다. 기존 프로젝트에 소리를 더하거나 새로 만들 수 있습니다. [1]",
+    "[요청 예시] 장면 전체에 조용한 빗소리를 넣고 문이 열릴 때 삐걱 소리를 넣어 달라고 요청하는 방식이 안내되었습니다. 결과를 바꾸려면 무엇을 어떻게 바꿀지 글로 설명합니다. [1, 2]",
+    "[제공 범위] 웹과 데스크톱의 유료 ChatGPT 요금제에 전 세계로 순차 제공됩니다. ChatGPT에서는 Work를 쓰고 높은 추론을 켜야 하며, Instant에서는 사용할 수 없습니다. 대상 사용자에게는 기본으로 켜져 있다고 안내되어 있습니다. [1, 2]",
+    "[API] 이 소리 생성 기능은 현재 API로는 제공되지 않습니다. [1, 2]",
+    "[지원하지 않는 작업] 단독 노래, 가사, 노래 부르기는 지원하지 않습니다. 특정 아티스트 스타일의 음악, 음성 복제, 올린 오디오 편집, 배경 소음 제거, 오디오 클립을 참고 자료로 쓰는 것도 지원하지 않습니다. 소리 생성은 텍스트 프롬프트로 새 오디오를 만들며 오디오 입력은 받지 않습니다. [2]"
+  ],
+  "impact": [
+    "프로젝트에 소리를 넣으려는 사용자는 웹 또는 데스크톱의 Codex나 ChatGPT Work에서, ChatGPT라면 높은 추론을 켠 상태로 원하는 소리와 재생 시점을 글로 적어 요청할 수 있습니다. [1, 2]",
+    "대화용 음성이나 읽어 주기와는 다른 기능입니다. 만든 소리는 프로젝트 안에서 확인하고, 요청한 시점과 분위기에 맞는지 직접 들어 보는 것이 좋습니다. [1, 2]",
+    "관리형 워크스페이스에서는 관리자에게 이용 가능 여부를 확인하라는 안내가 있습니다. API 연동으로 같은 기능을 쓸 수는 없습니다. [1, 2]"
+  ],
+  "official_sources": [
+    {
+      "title": "OpenAI Help Center — ChatGPT Release Notes (December 23, 2026)",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "title": "OpenAI Help Center — Generating sound in ChatGPT and Codex",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "publishedAt": null
+    }
+  ],
+  "visual": [
+    "chatgpt-dec23-sound-layers",
+    "chatgpt-dec23-sound-scope"
+  ],
+  "related_post_ids": [],
+  "draft": false
+}
